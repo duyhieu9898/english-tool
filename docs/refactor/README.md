@@ -4,6 +4,8 @@ LingoMe hướng tới một **khóa tự học tiếng Anh hoàn chỉnh, đi�
 
 ## Tiếp tục ở phiên sau
 
+Khi cân nhắc điều chỉnh app cho người học, đọc [nhật ký trải nghiệm cá nhân](../personal/README.md) để hiểu cảm nhận gần đây và những thay đổi theo thời gian.
+
 Đọc [việc ưu tiên cho phiên tới](./PLAN.md#bước-tiếp-theo) và [bảng 10 phương pháp](./PLAN.md#roadmap-phương-pháp-học), rồi đối chiếu với [quyết định mới nhất](./DECISIONS.md). Bản web tại commit `eaec8b4` thử hai buổi nghe và đọc. Ưu tiên A1–A2. Phiên tới nghiên cứu phương pháp học và khảo sát các ứng dụng bên ngoài. Sau khi tổng hợp kết quả mới thiết kế giáo án mẫu A1.1. Bản đồ B1–B2 giữ định hướng dài hạn.
 
 ## Định hướng đã chốt
