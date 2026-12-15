@@ -1,6 +1,6 @@
 # Technical Decisions (ADR)
 
-> Finalized decisions. AI must NOT change or question these.
+> Decision history from the JSON-storage phase. The current server uses MongoDB. See the [active refactor decision log](./refactor/DECISIONS.md).
 
 ## 1. Data Strategy
 - **Vocabulary**: Single centralized file `oxford_classified.json` (5000 words). Do NOT split.

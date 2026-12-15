@@ -1,6 +1,6 @@
 # LingoMe - System Architecture
 
-> System diagrams, data flow, and module maps for the LingoMe project.
+> Historical architecture notes from the JSON-storage phase. The current server uses MongoDB. See the [refactor status and current code references](./refactor/PLAN.md#hiện-tại).
 
 ## 1. High-Level Overview
 

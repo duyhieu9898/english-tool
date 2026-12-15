@@ -1,0 +1,75 @@
+[
+  {
+    "id": "the-little-red-key",
+    "topic": "fiction",
+    "title": "The Little Red Key",
+    "titleVi": "Chiếc chìa khóa đỏ",
+    "level": "A1",
+    "audio": "listening/a1/the-little-red-key.mp3",
+    "audioType": "synthetic"
+  },
+  {
+    "id": "the-first-flight",
+    "topic": "true-stories",
+    "title": "The First Flight",
+    "titleVi": "Chuyến bay đầu tiên",
+    "level": "A1",
+    "audio": "listening/a1/the-first-flight.mp3",
+    "audioType": "synthetic"
+  },
+  {
+    "id": "why-do-we-have-a-doorbell",
+    "topic": "everyday-curiosities",
+    "title": "Why Do We Have a Doorbell?",
+    "titleVi": "Vì sao nhà có chuông cửa?",
+    "level": "A1",
+    "audio": "listening/a1/why-do-we-have-a-doorbell.mp3",
+    "audioType": "synthetic"
+  },
+  {
+    "id": "where-are-my-glasses",
+    "topic": "psychology",
+    "title": "Where Are My Glasses?",
+    "titleVi": "Kính của tôi đâu rồi?",
+    "level": "A1",
+    "audio": "listening/a1/where-are-my-glasses.mp3",
+    "audioType": "synthetic"
+  },
+  {
+    "id": "long-before-electric-lights",
+    "topic": "history",
+    "title": "Long Before Electric Lights",
+    "titleVi": "Rất lâu trước khi có đèn điện",
+    "level": "A1",
+    "audio": "listening/a1/long-before-electric-lights.mp3",
+    "audioType": "synthetic"
+  },
+  {
+    "id": "a-map-in-your-pocket",
+    "topic": "technology",
+    "title": "A Map in Your Pocket",
+    "titleVi": "Tấm bản đồ trong túi",
+    "level": "A1",
+    "audio": "listening/a1/a-map-in-your-pocket.mp3",
+    "audioType": "synthetic"
+  },
+  {
+    "id": "a-day-and-a-night",
+    "topic": "science",
+    "title": "A Day and a Night",
+    "titleVi": "Một ngày và một đêm",
+    "level": "A1",
+    "audio": "listening/a1/a-day-and-a-night.mp3",
+    "audioType": "synthetic"
+  },
+  {
+    "id": "voa-hello-im-anna",
+    "title": "Hello, I'm Anna!",
+    "titleVi": "Xin chào, mình là Anna!",
+    "level": "A1",
+    "audio": "listening/a1/voa-hello-im-anna.mp3",
+    "source": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-2-hello/3113733.html",
+    "audioType": "human-dialogue",
+    "sourceName": "VOA Learning English"
+  }
+]

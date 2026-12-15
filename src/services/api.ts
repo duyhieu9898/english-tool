@@ -1,4 +1,5 @@
 import http from './http';
+import { readLegacyListeningAttempt } from './legacyListening';
 import {
   Lesson,
   VocabWord,
@@ -12,6 +13,9 @@ import {
   AppStats,
   AppSettings,
   ReviewResult,
+  LearningAssignment,
+  LearningAttempt,
+  LearningPlan,
 } from '../types';
 
 const USER_COLLECTIONS = [
@@ -32,6 +36,20 @@ const ensureArray = <T>(data: unknown): T[] => {
 };
 
 export const api = {
+  getLearningPlan: () =>
+    http.post<LearningPlan>('/learning/plan', { legacyAttempt: readLegacyListeningAttempt() })
+      .then((response) => response.data),
+  startCurriculumUnit: (unitId: string) =>
+    http.put<{ taskId: string }>(`/learning/plan/units/${encodeURIComponent(unitId)}`).then((response) => response.data),
+  getTodayLearning: () =>
+    http.post<LearningAssignment>('/learning/today', { legacyAttempt: readLegacyListeningAttempt() })
+      .then((response) => response.data),
+  getLearningTask: (taskId: string) =>
+    http.get<LearningAssignment>(`/learning/tasks/${encodeURIComponent(taskId)}`).then((response) => response.data),
+  submitLearningAttempt: (taskId: string, attemptId: string, answers: Record<string, string>) =>
+    http.put<LearningAttempt>(`/learning/tasks/${encodeURIComponent(taskId)}/attempts/${encodeURIComponent(attemptId)}`, { answers })
+      .then((response) => response.data),
+
   // --- Lessons ---
   getLessonsByLevel: (level: string) =>
     http.get<Lesson[]>(`/lessons?level=${level}`).then((r) => ensureArray<Lesson>(r.data)),

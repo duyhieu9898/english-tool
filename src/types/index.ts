@@ -6,6 +6,68 @@ export interface VocabWord {
   phonetic?: string;
 }
 
+export interface LearningTask {
+  id: string;
+  studyDate: string;
+  timezone: string;
+  episodeId: string;
+  revision: number;
+  title: string;
+  skill: 'reading' | 'listening';
+  passage?: string;
+  translation?: string;
+  warmup: string[];
+  questions: {
+    id: string;
+    prompt: string;
+    options: { id: string; label: string }[];
+  }[];
+}
+
+export interface LearningAttempt {
+  id: string;
+  source: string;
+  submittedAt: string;
+  answers: Record<string, string>;
+  results: Record<string, {
+    objective: string;
+    correct: boolean;
+    correctOptionId: string;
+    explanation: string;
+  }>;
+  score: number;
+  total: number;
+}
+
+export interface LearningAssignment {
+  task: LearningTask;
+  attempts: LearningAttempt[];
+  legacyTaskId?: string;
+}
+
+export interface CurriculumUnit {
+  id: string;
+  episodeId: string;
+  title: string;
+  skill: LearningTask['skill'];
+  taskId?: string;
+  startedOn?: string;
+  completedOn?: string;
+  firstScore?: { score: number; total: number };
+}
+
+export interface LearningPlan {
+  localDate: string;
+  timezone: string;
+  isStudyDay: boolean;
+  state: 'ready' | 'in-progress' | 'done-today' | 'rest-day' | 'finished';
+  completedToday: number;
+  completedThisWeek: number;
+  units: CurriculumUnit[];
+  nextUnitId?: string;
+  legacyTaskId?: string;
+}
+
 export interface Lesson {
   id: string; // e.g. "a1/people-family"
   slug: string;

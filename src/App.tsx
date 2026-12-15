@@ -12,6 +12,8 @@ const VocabSession = lazy(() => import('./pages/vocabulary/VocabSession').then(m
 const GrammarDetail = lazy(() => import('./pages/grammar/GrammarDetail').then(m => ({ default: m.GrammarDetail })));
 const ReadingDetail = lazy(() => import('./pages/reading/ReadingDetail').then(m => ({ default: m.ReadingDetail })));
 const ListeningDetail = lazy(() => import('./pages/listening/ListeningDetail').then(m => ({ default: m.ListeningDetail })));
+const PodcastPage = lazy(() => import('./pages/listening/podcast/PodcastPage').then(m => ({ default: m.PodcastPage })));
+const AssignedReadingPage = lazy(() => import('./pages/learning/AssignedReadingPage').then(m => ({ default: m.AssignedReadingPage })));
 const DailyReview = lazy(() => import('./pages/review/DailyReview').then(m => ({ default: m.DailyReview })));
 const GeneralReview = lazy(() => import('./pages/review/GeneralReview').then(m => ({ default: m.GeneralReview })));
 const ProgressPage = lazy(() => import('./pages/progress/ProgressPage').then(m => ({ default: m.ProgressPage })));
@@ -42,6 +44,7 @@ function App() {
           <Routes>
             <Route element={<AppLayout />}>
               <Route path="/" element={<Dashboard />} />
+              <Route path="/learning/reading/:taskId" element={<AssignedReadingPage />} />
 
               <Route path="/vocabulary" element={<LevelSelector moduleType="vocabulary" title="Vocabulary" description="Select your difficulty to start the vocabulary quest." />} />
               <Route path="/vocabulary/:level" element={<LessonSelector moduleType="vocabulary" />} />
@@ -56,6 +59,7 @@ function App() {
               <Route path="/reading/:level/:lessonId" element={<ReadingDetail />} />
 
               <Route path="/listening" element={<LevelSelector moduleType="listening" title="Listening" description="Sharpen your ears with dictation practice and audio comprehension." />} />
+              <Route path="/listening/podcasts" element={<PodcastPage />} />
               <Route path="/listening/:level" element={<LessonSelector moduleType="listening" />} />
               <Route path="/listening/:level/:lessonId" element={<ListeningDetail />} />
 

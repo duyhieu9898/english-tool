@@ -1,0 +1,50 @@
+{
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 2.233,
+      "en": "You go to a friend's house.",
+      "vi": "Bạn đến nhà một người bạn."
+    },
+    {
+      "start": 2.233,
+      "end": 6.65,
+      "en": "You can knock on the door, but your friend may not hear you.",
+      "vi": "Bạn có thể gõ cửa, nhưng bạn của bạn có thể không nghe thấy."
+    },
+    {
+      "start": 6.65,
+      "end": 10.648,
+      "en": "Your friend is in the kitchen. The kitchen is far from the door.",
+      "vi": "Bạn của bạn đang ở trong bếp. Bếp ở xa cửa."
+    },
+    {
+      "start": 10.648,
+      "end": 13.531,
+      "en": "You press a small button next to the door.",
+      "vi": "Bạn nhấn một nút nhỏ bên cạnh cửa."
+    },
+    {
+      "start": 13.531,
+      "end": 16.287,
+      "en": "A bell rings inside the house.",
+      "vi": "Một chiếc chuông reo bên trong nhà."
+    },
+    {
+      "start": 16.287,
+      "end": 18.846,
+      "en": "Now your friend knows you are there.",
+      "vi": "Giờ thì bạn ấy biết bạn đã đến."
+    }
+  ],
+  "glossary": {
+    "doorbell": "chuông cửa",
+    "knock": "gõ",
+    "hear": "nghe thấy",
+    "kitchen": "nhà bếp",
+    "far from": "xa",
+    "press": "nhấn",
+    "button": "nút bấm",
+    "rings": "reo"
+  }
+}

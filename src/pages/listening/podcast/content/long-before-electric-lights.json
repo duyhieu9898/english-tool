@@ -1,0 +1,43 @@
+{
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 2.918,
+      "en": "Today you can turn on a light at night.",
+      "vi": "Ngày nay bạn có thể bật đèn vào ban đêm."
+    },
+    {
+      "start": 2.918,
+      "end": 7.044,
+      "en": "Long ago, many people used candles at home.",
+      "vi": "Ngày xưa, nhiều người dùng nến ở nhà."
+    },
+    {
+      "start": 7.044,
+      "end": 10.474,
+      "en": "One small candle only gives a little light.",
+      "vi": "Một cây nến nhỏ chỉ cho một chút ánh sáng."
+    },
+    {
+      "start": 10.474,
+      "end": 14.658,
+      "en": "If you want to read, you need to sit near the candle.",
+      "vi": "Nếu muốn đọc, bạn cần ngồi gần cây nến."
+    },
+    {
+      "start": 14.658,
+      "end": 18.865,
+      "en": "Think about your home tonight. How many lights can you turn on?",
+      "vi": "Hãy nghĩ về nhà bạn tối nay. Bạn có thể bật được bao nhiêu đèn?"
+    }
+  ],
+  "glossary": {
+    "turn on": "bật",
+    "at night": "vào ban đêm",
+    "long ago": "ngày xưa",
+    "candles": "nến",
+    "a little": "một chút",
+    "near": "gần",
+    "tonight": "tối nay"
+  }
+}

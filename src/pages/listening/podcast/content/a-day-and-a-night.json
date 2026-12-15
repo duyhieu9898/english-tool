@@ -1,0 +1,43 @@
+{
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 4.509,
+      "en": "When you see the sun in the sky, it is daytime where you are.",
+      "vi": "Khi bạn thấy mặt trời trên bầu trời, nơi bạn ở đang là ban ngày."
+    },
+    {
+      "start": 4.509,
+      "end": 6.905,
+      "en": "The Earth turns slowly.",
+      "vi": "Trái Đất quay chậm."
+    },
+    {
+      "start": 6.905,
+      "end": 10.276,
+      "en": "One side of the Earth gets light from the sun.",
+      "vi": "Một phía của Trái Đất nhận ánh sáng từ mặt trời."
+    },
+    {
+      "start": 10.276,
+      "end": 12.661,
+      "en": "It is dark on the other side.",
+      "vi": "Phía còn lại thì tối."
+    },
+    {
+      "start": 12.661,
+      "end": 17.286,
+      "en": "When it is night for you, it can be day for someone far away.",
+      "vi": "Khi chỗ bạn là ban đêm, với một người ở xa có thể đang là ban ngày."
+    }
+  ],
+  "glossary": {
+    "daytime": "ban ngày",
+    "earth": "Trái Đất",
+    "turns": "quay",
+    "side": "phía, bên",
+    "light": "ánh sáng",
+    "dark": "tối",
+    "far away": "ở xa"
+  }
+}

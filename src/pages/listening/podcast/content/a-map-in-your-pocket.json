@@ -1,0 +1,43 @@
+{
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 3.859,
+      "en": "Lan wants to find a cafe in a new town.",
+      "vi": "Lan muốn tìm một quán cà phê ở một thị trấn mới."
+    },
+    {
+      "start": 3.859,
+      "end": 6.534,
+      "en": "She opens a map on her phone.",
+      "vi": "Cô ấy mở bản đồ trên điện thoại."
+    },
+    {
+      "start": 6.534,
+      "end": 9.812,
+      "en": "A blue dot shows where she is.",
+      "vi": "Một chấm màu xanh cho biết cô ấy đang ở đâu."
+    },
+    {
+      "start": 9.812,
+      "end": 12.579,
+      "en": "The cafe is near the train station.",
+      "vi": "Quán cà phê ở gần nhà ga."
+    },
+    {
+      "start": 12.579,
+      "end": 16.961,
+      "en": "The phone shows her the way. She can walk there in five minutes.",
+      "vi": "Điện thoại chỉ đường cho cô ấy. Cô ấy có thể đi bộ đến đó trong năm phút."
+    }
+  ],
+  "glossary": {
+    "map": "bản đồ",
+    "pocket": "túi áo hoặc túi quần",
+    "town": "thị trấn",
+    "dot": "dấu chấm",
+    "shows": "cho biết, hiển thị",
+    "train station": "nhà ga",
+    "the way": "đường đi"
+  }
+}

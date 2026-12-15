@@ -1,0 +1,49 @@
+{
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 2.733,
+      "en": "Mina finds a red key in the park.",
+      "vi": "Mina tìm thấy một chiếc chìa khóa đỏ trong công viên."
+    },
+    {
+      "start": 2.733,
+      "end": 5.593,
+      "en": "She sees a small box under a tree.",
+      "vi": "Cô ấy nhìn thấy một chiếc hộp nhỏ dưới gốc cây."
+    },
+    {
+      "start": 5.593,
+      "end": 8.349,
+      "en": "The red key opens the box.",
+      "vi": "Chiếc chìa khóa đỏ mở được chiếc hộp."
+    },
+    {
+      "start": 8.349,
+      "end": 10.513,
+      "en": "There is a photo inside.",
+      "vi": "Bên trong có một tấm ảnh."
+    },
+    {
+      "start": 10.513,
+      "end": 15.184,
+      "en": "In the photo, a boy is standing next to the same tree.",
+      "vi": "Trong ảnh, một cậu bé đang đứng cạnh chính cái cây đó."
+    },
+    {
+      "start": 15.184,
+      "end": 19.217,
+      "en": "Mina looks at the back of the photo. The boy is her dad!",
+      "vi": "Mina nhìn mặt sau tấm ảnh. Cậu bé là bố của cô ấy!"
+    }
+  ],
+  "glossary": {
+    "key": "chìa khóa",
+    "finds": "tìm thấy",
+    "under": "bên dưới",
+    "opens": "mở được",
+    "inside": "bên trong",
+    "next to": "bên cạnh",
+    "the back of": "mặt sau của"
+  }
+}

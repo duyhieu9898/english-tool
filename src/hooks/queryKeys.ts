@@ -5,6 +5,11 @@
  */
 
 export const queryKeys = {
+  learning: {
+    plan: () => ['learning', 'plan'] as const,
+    today: () => ['learning', 'today'] as const,
+    task: (id: string) => ['learning', 'task', id] as const,
+  },
   // ── Content (read-only) ───────────────────────────────────────────────
   lessons: {
     all: () => ['lessons'] as const,

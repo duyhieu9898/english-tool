@@ -100,11 +100,11 @@ export const LessonSelector: React.FC<LessonSelectorProps> = ({ moduleType }) =>
   const navigate = useNavigate();
   const config = MODULE_CONFIG[moduleType];
 
-  const { data: rawLessons = [], isLoading } = config.hook(level);
+  const { data: rawLessons, isLoading, isError, refetch } = config.hook(level);
   const { data: progressData = [] } = useLessonProgressAll();
 
   const lessons = React.useMemo(() => {
-    return (rawLessons as Array<Lesson | GrammarLesson | ReadingLesson | ListeningLesson>)
+    return ((rawLessons ?? []) as Array<Lesson | GrammarLesson | ReadingLesson | ListeningLesson>)
       .map((l) => {
         const isVocab = moduleType === 'vocabulary';
         const isGrammar = moduleType === 'grammar';
@@ -161,9 +161,22 @@ export const LessonSelector: React.FC<LessonSelectorProps> = ({ moduleType }) =>
         <h1 className="text-5xl font-black uppercase tracking-tight text-black dark:text-white leading-none">
           World {level}
         </h1>
-        <div className="inline-block mt-3 px-3 py-1 bg-black text-white dark:bg-white dark:text-black font-bold uppercase rounded-md transform -skew-x-12">
-          {lessons.length} Stages Available
-        </div>
+        {isError && rawLessons === undefined ? (
+          <div className="mt-4 space-y-3">
+            <p role="alert" className="font-medium">Couldn’t load the lesson list.</p>
+            <button
+              type="button"
+              onClick={() => void refetch()}
+              className="rounded-lg bg-black px-4 py-2 font-bold text-white dark:bg-white dark:text-black"
+            >
+              Try again
+            </button>
+          </div>
+        ) : (
+          <div className="inline-block mt-3 px-3 py-1 bg-black text-white dark:bg-white dark:text-black font-bold uppercase rounded-md transform -skew-x-12">
+            {lessons.length} Stages Available
+          </div>
+        )}
       </div>
 
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 pt-4">

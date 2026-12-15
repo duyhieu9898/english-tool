@@ -1,5 +1,5 @@
 import React from 'react';
-import { useNavigate } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 import { BookType, Book, BookOpen, Headphones, Stars, Zap, Flame, Crown, Diamond } from 'lucide-react';
 import { PageContainer } from '../layout/PageContainer';
 
@@ -40,6 +40,19 @@ export const LevelSelector: React.FC<LevelSelectorProps> = ({ moduleType, title,
         </h1>
         <p className="text-gray-600 dark:text-gray-400 text-lg font-medium">{description}</p>
       </div>
+
+      {moduleType === 'listening' && (
+        <Link
+          to="/listening/podcasts"
+          className="mt-5 flex items-center gap-3 rounded-xl border-2 border-black bg-lime-200 px-4 py-3 text-black hover:bg-lime-300 dark:border-lime-300 dark:bg-lime-950 dark:text-white dark:hover:bg-lime-900"
+        >
+          <Headphones aria-hidden="true" className="w-6 h-6 shrink-0" />
+          <span>
+            <strong className="block">Nghe theo chủ đề</strong>
+            <span className="text-sm">Bài nghe A1 có phụ đề Anh–Việt</span>
+          </span>
+        </Link>
+      )}
 
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-8">
         {levels.map((level) => {

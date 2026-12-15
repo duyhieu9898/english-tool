@@ -2,10 +2,8 @@ import React from 'react';
 import { useNavigate } from 'react-router-dom';
 import {
   useStats,
-  useSettings,
   useWordProgressAll,
   useAllSessionProgress,
-  useAllStudyLogs,
   useLessons,
   useLessonProgressAll,
   useGrammarLessons,
@@ -14,10 +12,10 @@ import {
 } from '../hooks/useApi';
 import { Card } from '../components/ui/Card';
 import { Button } from '../components/ui/Button';
-import { ProgressBar } from '../components/ui/ProgressBar';
 import { PageContainer } from '../components/layout/PageContainer';
 import { QuickNavCard, QuickNavItem } from '../components/common/QuickNavCard';
 import { Flame, Play, Clock, BookType, Book, Map, Sparkles, Headphones } from 'lucide-react';
+import { TodayPlanCard } from './learning/TodayPlanCard';
 
 const NAV_ITEMS_CONFIG = [
   {
@@ -55,33 +53,22 @@ export const Dashboard: React.FC = () => {
   const navigate = useNavigate();
 
   const { data: stats, isLoading: isLoadingStats } = useStats();
-  const { data: settings, isLoading: isLoadingSettings } = useSettings();
   const { data: wordProgress = [], isLoading: isLoadingWP } = useWordProgressAll();
   const { data: vocabLessons = [] } = useLessons();
   const { data: grammarLessons = [] } = useGrammarLessons();
   const { data: readingLessons = [] } = useReadingLessons();
   const { data: listeningLessons = [] } = useListeningLessons();
-  const { data: studyLogs = [], isLoading: isLoadingLogs } = useAllStudyLogs();
   const { data: sessions = [], isLoading: isLoadingSessions } = useAllSessionProgress();
   const { data: lessonProgress = [], isLoading: isLoadingLP } = useLessonProgressAll();
 
   const isLoading =
     isLoadingStats ||
-    isLoadingSettings ||
     isLoadingWP ||
-    isLoadingLogs ||
     isLoadingSessions ||
     isLoadingLP;
 
   const today = new Date().toISOString().split('T')[0];
   const dueWords = wordProgress.filter((p) => p.nextReview <= today);
-  const dailyGoal = settings?.dailyGoal ?? 20;
-
-  const todayLog = studyLogs.find((l) => l.date === today);
-  const todayLearned = todayLog?.wordsLearned ?? 0;
-  const todayReviewed = todayLog?.wordsReviewed ?? 0;
-  const todayTotal = todayLearned + todayReviewed;
-
   const completedListening = lessonProgress.filter((l) => l.type === 'listening').length;
 
   const contentMap = React.useMemo(() => {
@@ -122,15 +109,20 @@ export const Dashboard: React.FC = () => {
     [stats, completedListening],
   );
 
-  if (isLoading)
+  if (isLoading) {
     return (
-      <div className="flex items-center justify-center min-h-[400px]">
-        <div className="w-12 h-12 border-4 border-black dark:border-white border-t-transparent animate-spin rounded-full" />
-      </div>
+      <PageContainer className="space-y-6 md:space-y-8">
+        <TodayPlanCard />
+        <div className="flex items-center justify-center min-h-[400px]">
+          <div className="w-12 h-12 border-4 border-black dark:border-white border-t-transparent animate-spin rounded-full" />
+        </div>
+      </PageContainer>
     );
+  }
 
   return (
     <PageContainer className="space-y-6 md:space-y-8">
+      <TodayPlanCard />
       {/* Welcome & Streak */}
       <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
         <div>
@@ -149,26 +141,6 @@ export const Dashboard: React.FC = () => {
           </div>
         </Card>
       </div>
-
-      {/* Daily Goal Bar */}
-      <Card padding="lg">
-        <div className="flex justify-between items-end mb-2">
-          <div>
-            <h2 className="text-lg font-bold flex items-center gap-2">
-              <BookType className="w-5 h-5 text-blue-500" /> Daily Goal
-            </h2>
-            {todayReviewed > 0 && (
-              <p className="text-[12px] uppercase font-black text-gray-400 tracking-tighter ml-7">
-                + {todayReviewed} words
-              </p>
-            )}
-          </div>
-          <span className="text-sm font-bold text-gray-500">
-            {todayTotal}/{dailyGoal} words
-          </span>
-        </div>
-        <ProgressBar progress={Math.min((todayTotal / dailyGoal) * 100, 100)} />
-      </Card>
 
       {/* Continue Learning */}
       {activeSession && contentMap[activeSession.id] && (

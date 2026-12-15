@@ -11,6 +11,7 @@
 import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query';
 import { api } from '../services/api';
 import { queryKeys } from './queryKeys';
+import type { LearningAssignment } from '../types';
 import type {
   VocabWord,
   Lesson,
@@ -21,6 +22,46 @@ import type {
   AppSettings,
   ReviewResult,
 } from '../types';
+
+export const useLearningPlan = () => useQuery({
+  queryKey: queryKeys.learning.plan(),
+  queryFn: api.getLearningPlan,
+  staleTime: 0,
+});
+
+export function useStartCurriculumUnit() {
+  const client = useQueryClient();
+  return useMutation({
+    mutationFn: api.startCurriculumUnit,
+    onSuccess: () => client.invalidateQueries({ queryKey: queryKeys.learning.plan() }),
+  });
+}
+
+export const useLearningAssignment = (taskId?: string, enabled = true) =>
+  useQuery({
+    queryKey: taskId ? queryKeys.learning.task(taskId) : queryKeys.learning.today(),
+    queryFn: () => taskId ? api.getLearningTask(taskId) : api.getTodayLearning(),
+    enabled,
+    staleTime: 0,
+  });
+
+export function useSubmitLearningAttempt(taskId: string) {
+  const client = useQueryClient();
+  return useMutation({
+    mutationFn: ({ attemptId, answers }: { attemptId: string; answers: Record<string, string> }) =>
+      api.submitLearningAttempt(taskId, attemptId, answers),
+    onSuccess: (attempt) => {
+      void client.invalidateQueries({ queryKey: queryKeys.learning.plan() });
+      for (const key of [queryKeys.learning.task(taskId), queryKeys.learning.today()]) {
+        client.setQueryData<LearningAssignment>(key, (current) => {
+          if (!current || current.task.id !== taskId || current.attempts.some(({ id }) => id === attempt.id)) return current;
+          return { ...current, attempts: [...current.attempts, attempt] };
+        });
+        void client.invalidateQueries({ queryKey: key });
+      }
+    },
+  });
+}
 
 // ── Lessons ────────────────────────────────────────────────────────────────
 export const useLessons = (level?: string) =>

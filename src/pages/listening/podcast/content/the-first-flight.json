@@ -1,0 +1,49 @@
+{
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 3.093,
+      "en": "Orville and Wilbur Wright are brothers.",
+      "vi": "Orville và Wilbur Wright là anh em."
+    },
+    {
+      "start": 3.093,
+      "end": 6.499,
+      "en": "They want to build a plane that can fly.",
+      "vi": "Họ muốn chế tạo một chiếc máy bay có thể bay được."
+    },
+    {
+      "start": 6.499,
+      "end": 9.882,
+      "en": "They work for years and try many times.",
+      "vi": "Họ làm việc trong nhiều năm và thử rất nhiều lần."
+    },
+    {
+      "start": 9.882,
+      "end": 14.402,
+      "en": "In December nineteen oh three, Orville gets on the plane.",
+      "vi": "Vào tháng 12 năm 1903, Orville lên máy bay."
+    },
+    {
+      "start": 14.402,
+      "end": 17.715,
+      "en": "The plane is in the air for twelve seconds.",
+      "vi": "Chiếc máy bay ở trên không trong mười hai giây."
+    },
+    {
+      "start": 17.715,
+      "end": 22.689,
+      "en": "It is a very short flight. It is also a big day for the brothers.",
+      "vi": "Đó là một chuyến bay rất ngắn. Đó cũng là một ngày trọng đại đối với hai anh em."
+    }
+  ],
+  "glossary": {
+    "brothers": "anh em trai",
+    "build": "chế tạo",
+    "plane": "máy bay",
+    "for years": "trong nhiều năm",
+    "gets on": "lên phương tiện",
+    "in the air": "ở trên không",
+    "flight": "chuyến bay"
+  }
+}

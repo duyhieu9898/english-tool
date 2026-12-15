@@ -1,0 +1,49 @@
+{
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 3.534,
+      "en": "Ben comes home and takes off his glasses.",
+      "vi": "Ben về nhà và tháo kính ra."
+    },
+    {
+      "start": 3.534,
+      "end": 7.88,
+      "en": "At the same time, he talks to his sister on the phone.",
+      "vi": "Cùng lúc đó, anh ấy nói chuyện điện thoại với chị gái."
+    },
+    {
+      "start": 7.88,
+      "end": 11.356,
+      "en": "Two minutes later, he wants to read a book.",
+      "vi": "Hai phút sau, anh ấy muốn đọc sách."
+    },
+    {
+      "start": 11.356,
+      "end": 14.716,
+      "en": "He cannot remember where he put his glasses.",
+      "vi": "Anh ấy không nhớ đã để kính ở đâu."
+    },
+    {
+      "start": 14.716,
+      "end": 16.74,
+      "en": "They are on the kitchen table.",
+      "vi": "Chiếc kính ở trên bàn bếp."
+    },
+    {
+      "start": 16.74,
+      "end": 20.947,
+      "en": "Ben was thinking about the phone call. He did not look at the table.",
+      "vi": "Lúc đó Ben đang nghĩ về cuộc gọi. Anh ấy đã không nhìn vào cái bàn."
+    }
+  ],
+  "glossary": {
+    "takes off": "tháo ra",
+    "glasses": "kính mắt",
+    "at the same time": "cùng lúc đó",
+    "on the phone": "qua điện thoại",
+    "later": "sau đó",
+    "remember": "nhớ",
+    "put": "đặt, để"
+  }
+}
