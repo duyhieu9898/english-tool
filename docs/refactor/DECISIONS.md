@@ -25,3 +25,11 @@
 ## QĐ-06 · Hoàn thiện web trước khi gửi thông báo
 
 **2026-12-15 · Đã chốt phạm vi.** Trạng thái buổi học trên server là dữ liệu dùng chung cho web và phần nhắc học về sau. Telegram, cơ chế gửi và liên kết hồ sơ vẫn thuộc kế hoạch. Chốt nội dung, giờ gửi, tần suất và các trường hợp bỏ qua trước khi tích hợp. [Điểm nối cho nhắc học](./LEARNING_DATA.md#nhịp-học-học-bù-và-học-tiếp)
+
+## QĐ-07 · Biên soạn theo tiến độ học
+
+**2026-12-15 · Ưu tiên A1 và A2.** Chọn chương mẫu ở A1 để người học dùng ngay, thay cho ứng viên A2.2 trong QĐ-02. Giữ bản đồ 32 chương làm định hướng dài hạn. Chỉ soạn chi tiết B1 khi người học hoàn thành A2 và B2 khi hoàn thành B1. Kết quả cuối mỗi cấp giúp điều chỉnh giáo án cấp sau. [Phạm vi biên soạn](./PLAN.md#phạm-vi-biên-soạn)
+
+## QĐ-08 · Nghiên cứu trước khi thiết kế giáo án mẫu
+
+**2026-12-15 · Đã chốt.** Phiên kế tiếp rà bằng chứng về phương pháp học và cách các ứng dụng triển khai chúng. Dùng kết quả để thiết kế A1.1, sau đó tìm học liệu còn thiếu và refactor web theo nhu cầu của giáo án. Thứ tự này giúp xác định tiêu chí chọn bài và đo hiệu quả trước khi mở rộng kho. [Phạm vi và đầu ra phiên nghiên cứu](./PLAN.md#bước-tiếp-theo)

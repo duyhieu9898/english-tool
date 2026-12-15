@@ -87,7 +87,33 @@ Mặc định đề xuất **5 buổi mỗi tuần, 25–35 phút mỗi buổi**
 
 **Ví dụ cá nhân hóa.** Nếu đọc đang ở B1, nghe ở A2, viết ở A2 và nói tạm ở A1, cùng chủ đề đổi lịch có thể giao chuỗi email dài hơn để đọc, lời nhắn ngắn rõ để nghe, mẫu email xác nhận để viết và hội thoại hỏi–đáp ngắn để nói. Khi có bằng chứng lặp lại từ bài mới, app đề xuất tăng độ khó từng kỹ năng. Người học có quyền chỉnh đề xuất.
 
+### Lộ trình nghe cá nhân từ hội thoại ngắn đến podcast dài
+
+Người học có nhiều thời gian nghe hơn thời gian nhìn màn hình. Giữ buổi chính để luyện cả bốn kỹ năng, ưu tiên đọc hiểu. Dành thêm một luồng nghe tự chọn để thưởng thức truyện và khám phá kiến thức bằng tiếng Anh. Có thể nghe hằng ngày, kể cả ngày nghỉ. Mỗi tập cần có một câu chuyện đáng theo dõi hoặc một câu hỏi mà người nghe muốn biết lời giải.
+
+| Giai đoạn tham khảo | Thời lượng mỗi tập đề xuất | Cách nghe |
+| --- | --- | --- |
+| A1 | 30 giây đến 2 phút | Một cảnh, một ý. Nghe chậm khi cần, tra theo câu với phụ đề Anh–Việt rồi nghe lại lúc rảnh. Ghép nhiều đoạn quen thành danh sách dài. |
+| A2 | 3–7 phút | Theo một truyện ngắn hoặc một câu hỏi đời thường qua vài đoạn nối tiếp. Thử kể lại ý chính bằng tiếng Việt. |
+| B1 | 8–15 phút | Theo dõi một câu chuyện có nguyên nhân và kết quả. Ghi nhớ một điều mới và thử diễn đạt bằng tiếng Anh. |
+| B2 và xa hơn | 20–45 phút hoặc dài hơn | Chọn podcast gốc theo sở thích, theo dõi lập luận, phân biệt dữ kiện và ý kiến, tra lại đoạn khó theo chương. |
+
+Có thể thử bước đệm 2–3 phút giữa A1 và A2. Mục tiêu xa là tự nghe podcast, phỏng vấn hoặc audiobook dài 60–120 phút theo sở thích. Thời lượng là thông số thử cho cá nhân. Khi theo được mạch của vài tập mới cùng độ khó và kể lại được một chi tiết mà ít cần nhìn màn hình, thử tăng độ dài trước, giữ tốc độ và chủ đề quen. Nếu thường xuyên mất mạch, chia nhỏ tập hoặc đọc bản tóm tắt trước khi nghe lại. Ghi riêng số phút nghe thêm và mức hiểu ở bài mới.
+
+Ví dụ cùng một chủ đề có thể bắt đầu bằng cảnh hai người bấm chuông cửa, tiếp đến là truyện một vị khách bất ngờ, rồi một tập tìm hiểu cách con người báo có khách trước khi có điện. Với bài kiến thức, lưu nguồn tham khảo và phân biệt phần kể hư cấu với thông tin đã kiểm chứng.
+
 ## 4. Xếp lớp, mốc và tiêu chí đánh giá
+
+### Thử nghiệm cá nhân trong 28 ngày đầu
+
+**Đề xuất cho giáo án A1.** Với khoảng 25–35 phút mỗi buổi, người học có hiểu thêm thông tin trong bài mới, nhớ sau một tuần và tự dùng được cụm đã học không? Hai buổi hiện có dùng để luyện. Cần chuẩn bị đề riêng trước khi bắt đầu đo.
+
+- **Đầu kỳ và ngày 28** dùng hai bộ bài chưa từng luyện. Mỗi bộ gồm hai đoạn đọc và hai đoạn nghe A1, mỗi đoạn có một câu ý chính và ba câu chi tiết. Giữ tương đương độ dài, tốc độ, mục tiêu và dạng câu hỏi. Ghi riêng điểm lượt đầu đọc /8 và nghe /8, thời gian đọc và số lần nghe. Cho nghe tối đa hai lần, mở phụ đề, bản dịch và tra từ sau khi nộp. Ghi rõ nếu điều kiện thay đổi.
+- **Trong tuần** chọn 3–5 cụm hữu ích từ bài chính. Thử tự nhớ lại sau 2 ngày và 7 ngày trước khi xem gợi ý. Ví dụ, sau bài Anna, nghe một người khác giới thiệu nơi ở rồi viết hoặc nói hai câu về nhà mình. Ghi số cụm dùng đúng trong câu mới trên tổng số đã thử. Hai khoảng ôn là lịch thử có thể điều chỉnh. [Kim và Webb, 2022](https://onlinelibrary.wiley.com/doi/10.1111/lang.12479)
+- **Cuối tuần** ghi số ngày học, số buổi, tổng phút tập trung và phút nghe nền riêng. Rà thời gian dành cho tiếp nhận nội dung, tự diễn đạt, học có chủ đích và luyện trôi chảy với bài dễ. Bốn nhóm này có thể xuất hiện trong cùng một buổi. [Nation, 2007](https://www.wgtn.ac.nz/lals/resources/paul-nations-resources/paul-nations-publications/publications/documents/2007-Four-strands.pdf)
+- **Cuối kỳ** đối chiếu kết quả với thời gian đã bỏ ra. Nếu điểm giữ ổn định và đọc nhanh hơn hoặc cần ít lượt nghe hơn, kiểm tra lại dấu hiệu này ở bộ bài mới tiếp theo. Nếu chỉ tăng điểm khi làm lại, thay một lượt lặp bằng tình huống mới. Nếu quên nhiều sau 7 ngày, giảm số cụm mới và tăng lần tự nhớ. Mỗi kỳ thử một thay đổi. Với 8 câu mỗi kỹ năng, chênh một câu cần thêm bằng chứng trước khi đổi độ khó.
+
+### Các mốc toàn khóa
 
 | Mốc | Bài làm và cách dùng kết quả |
 | --- | --- |
@@ -108,6 +134,12 @@ Mặc định đề xuất **5 buổi mỗi tuần, 25–35 phút mỗi buổi**
 - Gắn bài British Council theo cấp và kỹ năng bằng liên kết. Giáo trình cho người mới của VOA có thể cung cấp tư liệu A1–A2 sau khi rà độ khó. VOA cho phép dùng nội dung Learning English của họ có ghi nguồn và nêu ngoại lệ với nội dung của hãng tin bên thứ ba. [British Council LearnEnglish](https://learnenglish.britishcouncil.org/free-resources) · [VOA Let's Learn English 1](https://learningenglish.voanews.com/p/5644.html) · [Điều kiện dùng tư liệu VOA](https://learningenglish.voanews.com/p/6861.html)
 - Thêm tài liệu cá nhân theo chủ đề, ví dụ tài liệu phần mềm, email mẫu và bài nói. Mỗi nguồn lưu URL, nhà cung cấp, quyền sử dụng, cấp đề xuất, mục tiêu, thời lượng và việc cần làm. Giữ một bài gốc tương đương cho nhiệm vụ bắt buộc có liên kết ngoài.
 - Chương có thể xuất bản khi từng buổi có nội dung mở được, đáp án hoặc rubric, phản hồi mẫu, bài kiểm tra với nội dung mới và một lượt ôn. Mốc yêu cầu audio hoặc transcript đã nghe rà, câu hỏi có đáp án rõ, bài viết/nói có ví dụ minh họa rubric và mục tiêu chương được kiểm tra trực tiếp.
+
+### Nguồn nghe đã khảo sát
+
+- **VOA Let’s Learn English Level 1.** Trong lần rà nguồn trước, ghi nhận 52/52 bài có MP3 riêng ở phần Conversation. Phân loại sơ bộ khoảng 51 bài hội thoại, bài 24 thiên về Anna kể chuyện. Đây là thống kê về hình thức thu âm. Cần nghe rà từng bài trước khi xếp vào giáo án. [Danh sách khóa học](https://learningenglish.voanews.com/p/5644.html)
+- **Bài đã tích hợp vào Hôm nay.** “Hello, I’m Anna!” dùng MP3 hội thoại gốc khoảng 48 giây và lời thoại VOA. LingoMe căn thời gian từng câu và thêm bản dịch Việt. [Bài gốc](https://learningenglish.voanews.com/a/lets-learn-english-lesson-2-hello/3113733.html) · [Phụ đề trong app](../src/pages/listening/podcast/content/voa-hello-im-anna.json)
+- **Mở rộng chủ đề.** Ưu tiên giọng người thật kèm lời thoại có thể đối chiếu. Khi thiếu bản thu phù hợp, có thể biên soạn kịch bản theo cấp độ và dùng giọng tổng hợp có nhãn. Với chủ đề khám phá kiểu Oddly Normal, giữ câu hỏi thú vị cho người trưởng thành, dùng ngôn ngữ vừa sức và lưu nguồn kiến thức.
 
 ## 6. Triển khai trên app
 

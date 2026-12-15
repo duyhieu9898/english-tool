@@ -2,6 +2,10 @@
 
 LingoMe hướng tới một **khóa tự học tiếng Anh hoàn chỉnh, điều chỉnh được theo năng lực và sở thích của người học**. App cần trả lời được hôm nay học gì, người học đã tiến bộ ở kỹ năng nào và bước tiếp theo là gì. Mục tiêu sử dụng là đọc tài liệu độc lập, nghe hiểu, viết để xử lý việc thực tế, nói để trao đổi, rồi luyện thi khi có mục tiêu chứng chỉ cụ thể.
 
+## Tiếp tục ở phiên sau
+
+Đọc [việc ưu tiên cho phiên tới](./PLAN.md#bước-tiếp-theo) và [bảng 10 phương pháp](./PLAN.md#roadmap-phương-pháp-học), rồi đối chiếu với [quyết định mới nhất](./DECISIONS.md). Bản web tại commit `eaec8b4` thử hai buổi nghe và đọc. Ưu tiên A1–A2. Phiên tới nghiên cứu phương pháp học và khảo sát các ứng dụng bên ngoài. Sau khi tổng hợp kết quả mới thiết kế giáo án mẫu A1.1. Bản đồ B1–B2 giữ định hướng dài hạn.
+
 ## Định hướng đã chốt
 
 - **Giáo trình A1–B2 là đường học chính.** Đầu ra từng chương mô tả việc người học làm được. Đọc hiểu được ưu tiên, cả bốn kỹ năng được luyện từ đầu. A1 là mức làm việc hiện tại của thư viện nghe và là mặc định cho hồ sơ cá nhân ở giai đoạn này.

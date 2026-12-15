@@ -6,7 +6,7 @@ Cập nhật ngày **2026-12-15**. [Định hướng sản phẩm](./README.md) 
 
 | Hạng mục | Trạng thái và bằng chứng |
 | --- | --- |
-| Giáo trình A1–B2 | **Đã có bản đồ.** 32 chương, kết quả đầu ra cho bốn kỹ năng và tiêu chí đánh giá. Biên soạn đầy đủ học liệu và kiểm tra từng chương là việc tiếp theo của tuyến nội dung. [Giáo trình](../CURRICULUM_A1_B2.md) |
+| Giáo trình A1–B2 | **Đã có bản đồ.** 32 chương, kết quả đầu ra cho bốn kỹ năng và tiêu chí đánh giá. Ưu tiên A1 và A2. B1 và B2 giữ ở mức bản đồ cho đến khi hoàn thành cấp liền trước. [Giáo trình](../CURRICULUM_A1_B2.md) |
 | Thư viện nghe A1 | **Đã kiểm tra local.** Bảy bài ngắn bằng giọng tổng hợp và một hội thoại VOA thu âm. Có phụ đề Anh–Việt đồng bộ, tra từ, tua theo câu và chỉnh tốc độ. [Trình phát](../../src/pages/listening/podcast/PodcastPage.tsx) · [Danh mục bài](../../src/pages/listening/podcast/catalog.json) |
 | Nền tảng app hiện tại | **Đang dùng trong code.** Có Dashboard, từ vựng, ngữ pháp, đọc, nghe chép chính tả, ôn từ và tiến độ hoàn thành bài. Frontend React, API Express, dữ liệu bài và tiến độ qua MongoDB/Mongoose. [Điều hướng](../../src/App.tsx) · [API](../../backend/server.js) · [Schema nội dung](../../backend/models/ContentModels.js) · [Schema tiến độ](../../backend/models/UserModels.js) |
 | Hôm nay · lộ trình thử A1 | **Đã triển khai trên web.** Dashboard giao hai buổi liên tiếp, nghe VOA rồi đọc “My Cozy Home”. Buổi đang dở giữ nguyên qua ngày. Có thể chọn học tiếp trong cùng ngày. API chấm và giữ từng lượt, hồ sơ dùng cookie của trình duyệt. [Thiết kế Hôm nay](./LEARNING_DATA.md#nhịp-học-học-bù-và-học-tiếp) · [API học tập](../../backend/routes/learning.js) |
@@ -23,12 +23,50 @@ Bản xem trước local từng chạy riêng frontend, làm API bài học khô
 - Kiểm thử API bao phủ đổi ngày Việt Nam, tiếp tục cùng buổi sau nhiều ngày vắng, tạo nhiệm vụ đồng thời, mở khóa bài đọc sau VOA, hoàn thành hai buổi trong cùng ngày, giữ điểm lượt đầu và mở kết quả bản thử trước.
 - `npm test -- --run` đạt 60 kiểm thử. `npm run build` và lint các phần frontend đã sửa trong lát cắt Hôm nay chạy thành công. Phạm vi kiểm tra là môi trường local.
 
+## Phạm vi biên soạn
+
+1. **A1** — Hoàn thiện một chương mẫu đủ bốn kỹ năng, học thử và điều chỉnh trước khi mở rộng các chương còn lại. Ưu tiên đọc hiểu và bổ sung chuỗi nghe theo sở thích.
+2. **A2** — Rà học liệu sẵn có để chuẩn bị chuyển cấp. Dùng kết quả cuối A1 để chọn độ khó, lượng ôn và thời lượng nghe cho giáo án A2.
+3. **B1 và B2** — Bắt đầu soạn chi tiết B1 sau khi hoàn thành A2, rồi soạn B2 sau khi hoàn thành B1. Mỗi lần chuyển cấp, xem bài cuối cấp trên tình huống mới và kết quả từng kỹ năng để xác định nội dung cần củng cố.
+
 ## Bước tiếp theo
 
-Ưu tiên xây **nền giao bài và lịch sử lượt làm**. [Đề xuất chi tiết và tiêu chí nghiệm thu](./LEARNING_DATA.md#6-phạm-vi-xây-nền-đầu-tiên)
+**Phiên tới · Nghiên cứu phương pháp và ứng dụng học tiếng Anh.** Tập trung vào người Việt ở A1, ưu tiên đọc hiểu, nghe còn chậm nhưng có nhiều thời gian nghe truyện và podcast. Phạm vi phiên này là nghiên cứu và tổng hợp, chưa viết code.
 
-1. Thêm lịch sử trên Progress cho bài nghe và đọc của lộ trình thử. Kiểm tra theo ngày học, phiên bản bài và điều kiện làm.
-2. Rà kho bài và nối với mục tiêu của chương mẫu. **A2.2 – Đổi lịch hẹn** vẫn là một ứng viên kiểm thử cả bốn kỹ năng. Hồ sơ cá nhân tiếp tục mặc định A1. [Quyết định về mức khởi điểm](./DECISIONS.md#qđ-02--mức-khởi-điểm-và-chương-kiểm-thử)
+1. Rà nghiên cứu về đầu vào vừa sức, tự nhớ lại, ôn cách quãng, đọc và nghe mở rộng, nói nhại, học qua nhiệm vụ, Four Strands và luyện điểm yếu. Ghi nguồn, đối tượng nghiên cứu, kết quả và giới hạn khi áp dụng ở A1.
+2. Khảo sát Duolingo và Busuu về lộ trình, LingQ và Language Reactor về đọc nghe và phụ đề, Anki về ôn tập, Pimsleur và ELSA Speak về nghe nói, BBC và VOA Learning English về cách biên soạn bài. Ghi rõ tính năng quan sát được, nguồn và phần còn cần kiểm chứng.
+3. Tổng hợp thành bảng đề xuất cho LingoMe. Với từng phương pháp, ghi bằng chứng, ví dụ từ sản phẩm, cách thử trong A1.1 và chỉ số đánh giá. Phân biệt kết quả nghiên cứu với giả thuyết cần thử trên người học.
+
+**Hoàn thành phiên nghiên cứu khi** có đề xuất có nguồn cho cách chia 30 phút, tỷ lệ học mới và ôn trong tuần, cách dùng một bài nghe cho bốn kỹ năng, tiêu chí làm chủ kiến thức và dữ liệu tối thiểu cần lưu. Ghi rõ câu hỏi còn mở trước khi chuyển sang giáo án.
+
+### Sau nghiên cứu · Thiết kế chương A1.1 Làm quen
+
+Đề xuất bắt đầu từ chương đầu để người học có thể theo đúng thứ tự. Dùng [đầu ra A1.1](../CURRICULUM_A1_B2.md#a1--xử-lý-thông-tin-đơn-giản-trong-đời-sống) và rà kho theo từng mục tiêu. VOA có thể dùng cho phần hỏi quê quán. “My Cozy Home” phù hợp hơn với A1.4.
+
+- [ ] Lập bảng 5 buổi đọc, nghe, viết, nói và dùng lại trong tình huống mới. Mỗi buổi ghi mục tiêu, thời lượng, ID bài dùng lại hoặc học liệu cần soạn, việc người học làm và kết quả cần lưu.
+- [ ] Chọn 3–5 cụm để thử nhớ lại sau 2 và 7 ngày. Soạn một tình huống mới để kiểm tra khả năng tự giới thiệu và hỏi lại thông tin.
+- [ ] Chốt danh sách học liệu còn thiếu và chọn buổi đầu tiên để triển khai trên web.
+
+**Hoàn thành giáo án mẫu khi** có thể đọc giáo án và biết mỗi ngày học gì, cách tự kiểm tra và phần nào app còn thiếu. Sau mỗi phiên, cập nhật mục này, các hàng bị ảnh hưởng và bằng chứng đã kiểm tra. Giữ một đầu việc chính cho phiên kế tiếp.
+
+## Roadmap phương pháp học
+
+Màu phản ánh mức hỗ trợ trong app. Hiệu quả cá nhân sẽ được đánh giá qua [thử nghiệm 28 ngày](../CURRICULUM_A1_B2.md#thử-nghiệm-cá-nhân-trong-28-ngày-đầu). Xanh nghĩa là đã có nền tảng dùng được, vàng là đã có một phần, đỏ là đang ở mức thiết kế.
+
+| Phương pháp | Hiện trạng | Mốc tiếp theo và cách kiểm tra |
+| --- | --- | --- |
+| Giáo trình CEFR | 🟢 Có bản đồ 32 chương | 1 · Mỗi đầu ra A1.1 có hoạt động luyện và cách kiểm tra trong tình huống mới. |
+| Nội dung theo sở thích | 🟢 Có 7 chủ đề | 2 · Nghe liên tục một chuỗi bài ngắn, đóng rồi mở lại đúng vị trí. |
+| Học linh hoạt | 🟢 Hai buổi giữ tiến độ qua ngày | 2 · Từ Progress mở lại từng lượt theo ngày, bài và phiên bản, phân biệt lượt đầu và làm lại. |
+| Tự nhớ lại | 🟡 Chủ yếu trắc nghiệm | 2 · Tự viết hoặc nói lời giới thiệu trước khi xem mẫu và lưu được câu trả lời. |
+| Nội dung vừa sức | 🟡 Có phụ đề và tra cứu | 2 · Ghi nhận mức hiểu lần đầu và trợ giúp đã dùng, cho chọn đoạn dễ hơn nếu mất mạch. |
+| Ôn cách quãng | 🟡 Đã có ở từ vựng | 3 · Giao lại cụm từ đã học trong câu mới sau 2 và 7 ngày, kể cả khi người học bỏ lỡ lịch ôn. |
+| Ghi nhớ dài hạn | 🔴 Chưa đo | 3 · Đối chiếu số cụm tự dùng đúng sau 7 và 28 ngày với lần đầu, kèm số cụm đã thử. |
+| Hiệu quả theo thời gian | 🔴 Chưa đo | 3 · Chuẩn bị hai đề tương đương trước ngày đầu. Sau 28 ngày so kết quả bài mới với phút học tập trung, ghi riêng phút nghe nền. |
+| Luyện điểm yếu | 🔴 Chưa triển khai | 4 · Tìm lỗi lặp ở nhiều bài, giao bài luyện đúng lỗi và kiểm tra lại bằng câu mới. |
+| Điều chỉnh theo năng lực | 🔴 Chưa triển khai | 4 · Đề xuất một thay đổi theo kỹ năng, chỉ rõ lượt làm dùng làm căn cứ và cho người học điều chỉnh. |
+
+**Thứ tự triển khai** bắt đầu bằng nghiên cứu phương pháp và ứng dụng, sau đó đến giáo án mẫu (1), học trọn chương trên web và lưu bằng chứng (2), thử nghiệm 28 ngày (3), đến điều chỉnh giáo án theo dữ liệu (4). Các mốc này áp dụng cho chương mẫu A1. Các giai đoạn bên dưới bao quát toàn sản phẩm.
 
 Dashboard đã chuyển Daily Goal sang buổi học theo giáo trình. Nhắc trong app dựa vào trạng thái buổi. Telegram là bước sau, dùng chung trạng thái server. Nội dung, thời điểm và tần suất nhắc cần được thống nhất trước khi xây phần gửi. [Điểm nối cho nhắc học](./LEARNING_DATA.md#nhịp-học-học-bù-và-học-tiếp)
 
@@ -36,7 +74,7 @@ Dashboard đã chuyển Daily Goal sang buổi học theo giáo trình. Nhắc t
 
 | Giai đoạn | Phạm vi | Nghiệm thu qua luồng người học |
 | --- | --- | --- |
-| 0 · Kiểm kê và chuẩn hóa | Đối chiếu bài hiện có với 32 chương, soạn chương mẫu và bộ tình huống kiểm tra riêng, rà audio và quyền dùng học liệu liên kết. | Chỉ rõ bài nào dùng lại, bài nào cần bổ sung và bằng chứng cần nộp trong chương mẫu. |
+| 0 · Kiểm kê và chuẩn hóa | Đối chiếu bài hiện có với chương mẫu A1, soạn chương mẫu và bộ tình huống kiểm tra riêng, rà audio và quyền dùng học liệu liên kết. | Chỉ rõ bài nào dùng lại, bài nào cần bổ sung và bằng chứng cần nộp trong chương mẫu. |
 | 1 · Lộ trình và Hôm nay | Thêm lịch theo ngày học, trạng thái buổi, liên kết đến bài hiện có và bài nghe theo chủ đề. Lấy ngày học theo múi giờ hồ sơ. `Asia/Ho_Chi_Minh` là mặc định đề xuất cho hồ sơ này. | Mở đúng bài, hoàn thành rồi trở về lộ trình. Tải lại, dời lịch, qua nửa đêm và gửi lại thao tác hoàn thành đều cho kết quả nhất quán. |
 | 2 · Đủ bốn kỹ năng | Thêm bài nghe hiểu có câu hỏi, viết nháp và sửa, ghi âm và nghe lại, nhiệm vụ nói theo tình huống. Lưu kết quả theo từng lần làm. | Hoàn thành trọn một chương, mở lại cả bài hiện tại và bài cũ, thấy phản hồi và việc nên luyện lại. |
 | 3 · Xếp lớp và đánh giá | Xếp mức riêng bốn kỹ năng, báo cáo theo mốc, lịch thích ứng và điều chỉnh thủ công. | Hồ sơ có mức lệch giữa các kỹ năng nhận đúng độ khó. Hai mốc cùng dạng có thể đối chiếu và dẫn tới một điều chỉnh lịch cụ thể. |
@@ -54,6 +92,5 @@ Dashboard đã chuyển Daily Goal sang buổi học theo giáo trình. Nhắc t
 
 ## Câu hỏi mở
 
-- Sau khi rà kho bài, dùng A2.2 làm chương kiểm thử như dự kiến hay chọn một chương A1 để thử trực tiếp với hồ sơ hiện tại?
 - Khi nào cần đưa danh mục nghe từ tệp trong repo lên công cụ biên tập hoặc MongoDB? Thư viện thử hiện tải lời thoại theo từng bài.
 - Lưu bài nói ở đâu trong môi trường triển khai chính thức? Kỳ thi và điểm đích nào phù hợp khi bắt đầu nhánh chứng chỉ?

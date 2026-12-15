@@ -60,11 +60,11 @@ Một bài có thể được dùng trong nhiều chương và cũng có thể m
 
 ### Ghi một lượt làm và đọc lại
 
-- Khi bắt đầu bài được giao, API trả một `attemptId`. Lưu nháp theo ID chỉ khi cần khôi phục giữa bài. Nếu bản đầu chỉ nộp cuối bài, nói rõ phạm vi đó trong giao diện và nghiệm thu.
-- Khi nộp bài có đáp án cố định, server xác thực hồ sơ và phiên bản nội dung, kiểm tra câu trả lời, chấm và lưu kết quả. Khóa nộp theo `attemptId` và cập nhật có điều kiện từ nháp sang đã nộp. Gửi lại cùng lượt trả về kết quả đã lưu. Lượt làm lại được tạo có chủ đích với ID mới.
-- Dùng lượt đã nộp để tính trạng thái nhiệm vụ và hiển thị trên Dashboard, thay vì ghi thêm một trạng thái hoàn thành dễ lệch khi một trong hai thao tác thất bại. Giao nhiệm vụ hằng ngày cần khóa duy nhất theo hồ sơ, ngày gốc và vị trí giao để tải lại hoặc mở hai tab vẫn đọc ra cùng công việc.
-- Lưu ngày giờ thực tế theo UTC và ngày học theo múi giờ tại thời điểm đó. Trang lịch sử có thể lọc theo thời gian, kỹ năng hoặc chương và mở được chính lượt làm.
-- Trước khi thay localStorage của bài VOA, hỗ trợ nhận lại lượt đầu đã có khi hợp lệ, ghi nguồn **bản thử local** và giữ đúng ngày nộp gốc. Chuyển đổi chỉ khi phiên bản câu hỏi khớp. Bản ghi từ kho cũ vẫn có giá trị *đã hoàn thành* hoặc *đã ôn*. Khi không có chi tiết, báo *chưa đủ dữ liệu để đánh giá*.
+- Dashboard gọi `POST /learning/plan` để xem lộ trình. Khi chọn học, `PUT /learning/plan/units/:unitId` trả `taskId` ổn định theo hồ sơ và ID buổi. Ngày mở buổi được lưu ở `studyDate`. API `/learning/today` phục vụ bản VOA cũ theo ngày.
+- `GET /learning/tasks/:taskId` trả bài và lịch sử theo hồ sơ. Trình duyệt lưu nháp lựa chọn lượt đầu theo nhiệm vụ và phiên bản. Khi nộp, trình duyệt tạo UUID cho `attemptId` và dùng lại khi thử gửi lại trong cùng biểu mẫu.
+- `PUT /learning/tasks/:taskId/attempts/:attemptId` kiểm tra đáp án, chấm theo phiên bản và lưu một lần cho mỗi cặp ID nhiệm vụ và lượt. Làm lại tạo UUID mới. Server tính ngày hoàn thành từ lần nộp đầu theo giờ Việt Nam. Số lượt làm lại không làm tăng số buổi.
+- Kết quả VOA cũ trong localStorage được nhập khi hợp lệ, giữ thời điểm nộp và nguồn `legacy-browser`. Kết quả cũ được xem riêng với tiến độ hai buổi mới.
+- Chưa ghi thời gian tập trung, lượt nghe và mức trợ giúp. Khi báo cáo cần để các trường thiếu ở trạng thái chưa biết. [API](../../backend/routes/learning.js) · [Biểu mẫu](../../src/pages/learning/AssignedQuiz.tsx) · [Kiểm thử](../../backend/__tests__/routes/learning.test.js)
 
 ## 4. Từ nhật ký sang đánh giá có thể kiểm tra
 
