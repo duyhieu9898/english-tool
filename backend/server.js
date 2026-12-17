@@ -1,3 +1,5 @@
+import speechRouter from './routes/speech.js';
+import authRouter, { requireAuth } from './routes/auth.js';
 import express from 'express';
 import cors    from 'cors';
 import fs      from 'fs';
@@ -32,7 +34,9 @@ app.use((req, res, next) => {
   next();
 });
 
-// Health check
+app.use('/auth', authRouter);
+app.use(requireAuth);
+
 app.get('/health', (req, res) => res.json({ status: 'ok', timestamp: new Date().toISOString() }));
 
 app.use('/lessons',     lessonsRouter);
@@ -41,6 +45,7 @@ app.use('/reading',     readingRouter);
 app.use('/listening',   listeningRouter);
 app.use('/learning',    learningRouter);
 app.use('/activityLog', activityLogRouter);
+app.use('/speech', speechRouter);
 app.use('/tts',         ttsRouter);
 app.use('/',            userDataRouter);
 

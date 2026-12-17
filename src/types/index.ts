@@ -69,6 +69,7 @@ export interface LearningPlan {
 }
 
 export interface Lesson {
+  estimatedMinutes?: number;
   id: string; // e.g. "a1/people-family"
   slug: string;
   level: string; // "a1", "a2", "b1", "b2", "c1"
@@ -101,6 +102,7 @@ export interface GrammarQuestion {
 }
 
 export interface GrammarLesson {
+  estimatedMinutes?: number;
   id: string;
   slug: string;
   level: string;
@@ -130,6 +132,7 @@ export interface ListeningQuestion {
 }
 
 export interface ListeningLesson {
+  estimatedMinutes?: number;
   id: string;
   slug: string;
   level: string;
@@ -139,6 +142,8 @@ export interface ListeningLesson {
 }
 
 export interface ReadingLesson {
+  estimatedMinutes?: number;
+  practiceMinutes?: number;
   id: string;
   slug: string;
   level: string;

@@ -1,5 +1,4 @@
 import { test, expect } from '@playwright/test';
-import { E2E_SELECTORS } from './e2e-constants';
 
 test.describe('Review Modules (Functional - Mocked)', () => {
   test.describe('Daily Review', () => {
@@ -11,9 +10,7 @@ test.describe('Review Modules (Functional - Mocked)', () => {
 
       await page.goto('/review');
 
-      await expect(page.getByTestId(E2E_SELECTORS.COMPLETION_TITLE)).toBeVisible();
-      await page.getByTestId(E2E_SELECTORS.RETURN_HOME_BTN).click();
-      await expect(page).toHaveURL('/');
+      await expect(page.getByText('Đã hết từ đến hạn')).toBeVisible();
     });
 
     test('should run review engine when words are pending', async ({ page }) => {
@@ -43,20 +40,24 @@ test.describe('Review Modules (Functional - Mocked)', () => {
 
       await page.goto('/review');
 
-      await expect(page.getByTestId(E2E_SELECTORS.REVIEW.BADGE)).toBeVisible();
-      await expect(page.getByTestId(E2E_SELECTORS.PROGRESS_LABEL)).toBeVisible();
+      await page.getByRole('link', { name: /Ôn 1 từ/ }).click();
+      await expect(page.getByText('Từ 1/1')).toBeVisible();
 
       // Submit incorrect answer
-      const input = page.getByTestId(E2E_SELECTORS.REVIEW.INPUT);
+      const input = page.getByLabel('Từ tiếng Anh', { exact: true });
       await input.fill('wrong_answer');
+      await page.getByRole('button', { name: 'Tra từ', exact: true }).click();
+      await page.getByRole('searchbox').fill('apple');
+      await page.keyboard.press('Escape');
+      await expect(input).toHaveValue('wrong_answer');
+      await input.focus();
       await page.keyboard.press('Enter');
 
-      await expect(page.getByTestId(E2E_SELECTORS.ERROR_CONTAINER)).toBeVisible();
-      await expect(page.getByTestId(E2E_SELECTORS.FEEDBACK_STATUS)).toBeVisible();
+      await expect(page.getByText(/Cần ôn thêm/)).toBeVisible();
 
-      // Continue
-      await page.keyboard.press('Enter');
-      await expect(input).toHaveValue('');
+      await page.reload();
+      await page.getByRole('button', { name: 'Xem kết quả' }).click();
+      await expect(page.getByText('Đúng 0/1 từ')).toBeVisible();
     });
   });
 
@@ -75,9 +76,9 @@ test.describe('Review Modules (Functional - Mocked)', () => {
 
       await page.goto('/review/general');
 
-      await expect(page.getByTestId(E2E_SELECTORS.COMPLETION_TITLE)).toBeVisible();
-      await page.getByTestId(E2E_SELECTORS.RETURN_HOME_BTN).click();
-      await expect(page).toHaveURL(/\/vocabulary$/, { timeout: 10000 });
+      await expect(page.getByText('Chưa có từ để ôn tổng hợp')).toBeVisible();
+      await page.getByText('Mở bộ từ →').click();
+      await expect(page).toHaveURL(/\/library\?tab=vocab$/, { timeout: 10000 });
     });
 
     test('should run boss battle engine when enemies exist', async ({ page }) => {
@@ -109,14 +110,13 @@ test.describe('Review Modules (Functional - Mocked)', () => {
 
       await page.goto('/review/general');
 
-      await expect(page.getByTestId(E2E_SELECTORS.REVIEW.BADGE)).toBeVisible();
+      await expect(page).toHaveURL(/review\/words\?mode=general/);
 
-      const input = page.getByTestId(E2E_SELECTORS.REVIEW.INPUT);
+      const input = page.getByLabel('Từ tiếng Anh', { exact: true });
       await input.fill('wrong_boss_answer');
       await page.keyboard.press('Enter');
 
-      await expect(page.getByTestId(E2E_SELECTORS.ERROR_CONTAINER)).toBeVisible();
-      await expect(page.getByTestId(E2E_SELECTORS.FEEDBACK_STATUS)).toBeVisible();
+      await expect(page.getByText(/Cần ôn thêm/)).toBeVisible();
     });
   });
 });

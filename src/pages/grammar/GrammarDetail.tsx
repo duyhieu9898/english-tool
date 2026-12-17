@@ -1,20 +1,36 @@
+import { Card } from '@/components/ui/Card';
+import { Notice } from '@/components/ui/Notice';
+import Markdown from 'react-markdown';
+import { useQuizDraft } from '@/hooks/useQuizDraft';
+import { StudyBar, PracticeResult } from '@/components/layout/StudyBar';
+import { libraryBack, skillList } from '@/libraryRoutes';
+import { PracticeError } from '@/pages/library/PracticeError';
 import React, { useState, useCallback } from 'react';
-import { useParams, useNavigate } from 'react-router-dom';
+import { useParams, useLocation } from 'react-router-dom';
 import { useGrammarLesson } from '@/hooks/useApi';
 import { useQuizFlow } from '@/hooks/useQuizFlow';
-import { ArrowLeft, BookOpen, CheckCircle2, ChevronRight, Check, Star } from 'lucide-react';
+import { BookOpen, CheckCircle2, ChevronRight, Check } from 'lucide-react';
 import { PageDetail } from '@/components/layout/PageDetailContainer';
 import { Button } from '@/components/ui/Button';
 import { QuizOption } from '@/components/common/QuizOption';
 
+function GrammarMarkdown({ children }: { children: string }) {
+  return (
+    <div className="space-y-3 wrap-break-word [&_a]:text-accent [&_a]:underline [&_blockquote]:border-l-2 [&_blockquote]:pl-3 [&_h1]:font-bold [&_h2]:font-bold [&_h3]:font-bold [&_ol]:list-decimal [&_ol]:pl-6 [&_ul]:list-disc [&_ul]:pl-6 [&_pre]:overflow-x-auto">
+      <Markdown skipHtml>{children}</Markdown>
+    </div>
+  );
+}
+
 export const GrammarDetail: React.FC = () => {
   const { level, lessonId } = useParams<{ level: string; lessonId: string }>();
-  const navigate = useNavigate();
 
-  const { data: lesson } = useGrammarLesson(lessonId!);
+  const back = libraryBack(useLocation().state, skillList('grammar', level));
+
+  const { isError, refetch, data: lesson } = useGrammarLesson(lessonId!);
 
   const [mode, setMode] = useState<'THEORY' | 'QUIZ' | 'COMPLETED'>('THEORY');
-  const [selectedOption, setSelectedOption] = useState<string | null>(null);
+
   const [showExplanation, setShowExplanation] = useState(false);
 
   const onComplete = useCallback(() => setMode('COMPLETED'), []);
@@ -32,11 +48,16 @@ export const GrammarDetail: React.FC = () => {
     onComplete,
   });
 
+  const { selectedOption, setSelectedOption } = useQuizDraft(
+    'grammar.' + lessonId,
+    currentQuestionIndex,
+  );
+  if (isError) return <PracticeError back={back} retry={() => void refetch()} />;
   if (!lesson)
     return (
-      <div className="p-8 flex items-center justify-center min-h-screen bg-[#f4f4f0] dark:bg-gray-950">
-        <div className="w-12 h-12 border-4 border-black dark:border-white border-t-transparent animate-spin rounded-full" />
-      </div>
+      <PageDetail className="mx-auto w-full max-w-4xl">
+        <Notice state="loading">Loading activity…</Notice>
+      </PageDetail>
     );
 
   const handleStartQuiz = () => {
@@ -67,53 +88,50 @@ export const GrammarDetail: React.FC = () => {
 
   return (
     <PageDetail className="max-w-4xl w-full mx-auto">
-      <div className="mb-4 sm:mb-6 flex justify-between items-center sticky top-0 md:static z-20 py-2 -mx-4 px-4 md:mx-0 md:px-0 md:py-0 bg-[#f4f4f0]/90 dark:bg-gray-950/90 backdrop-blur-xs md:bg-transparent">
-        <Button
-          variant="outline"
-          size="sm"
-          onClick={() => navigate(`/grammar/${level}`)}
-        >
-          <ArrowLeft className="w-5 h-5 mr-2 stroke-3" /> Retreat
-        </Button>
-      </div>
-
+      <StudyBar
+        rest={mode !== 'COMPLETED'}
+        back={back}
+        title={lesson.title}
+        progress={
+          mode === 'QUIZ'
+            ? 'Question ' + (currentQuestionIndex + 1) + '/' + lesson.practice.length
+            : mode === 'COMPLETED'
+              ? 'Completed'
+              : 'Grammar'
+        }
+      />
       <div className="flex-1 flex flex-col relative">
         {mode === 'THEORY' && (
           <div>
-            <h1 className="text-3xl md:text-4xl font-black uppercase tracking-tight text-black dark:text-white leading-none mb-4">
-              {lesson.title}
-            </h1>
-            <p className="text-xl font-bold text-gray-500 dark:text-gray-400 mb-8 border-b-4 border-black dark:border-gray-700 pb-6">
+            <h1 className="text-heading font-bold mb-4">{lesson.title}</h1>
+            <p className="text-xl font-bold text-muted mb-8 border-b border-divider pb-6">
               {lesson.description}
             </p>
 
             <div className="prose dark:prose-invert max-w-none">
-              <h3 className="text-2xl font-black uppercase tracking-tight text-black dark:text-white flex items-center gap-3 mb-6">
+              <h3 className="text-2xl font-bold tracking-tight text-ink flex items-center gap-3 mb-6">
                 <BookOpen className="w-6 h-6 stroke-3" /> Theory
               </h3>
-              <p className="text-lg font-medium leading-relaxed mb-8">{lesson.theory}</p>
+              <div className="mb-8 text-lg font-medium leading-relaxed"><GrammarMarkdown>{lesson.theory}</GrammarMarkdown></div>
 
               {lesson.structures.length > 0 && (
                 <>
-                  <h3 className="text-2xl font-black uppercase tracking-tight text-black dark:text-white mb-6">
+                  <h3 className="text-2xl font-bold tracking-tight text-ink mb-6">
                     Structures
                   </h3>
                   <div className="space-y-6 mb-10">
                     {lesson.structures.map((st, i) => (
-                      <div
-                        key={i}
-                        className="bg-yellow-100 dark:bg-yellow-300 p-4 rounded-2xl border-4 border-black dark:border-gray-700 shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] dark:shadow-[4px_4px_0px_0px_rgba(0,0,0,0.5)]"
-                      >
-                        <div className="font-black text-xl text-black dark:text-white mb-2 uppercase">
+                      <Card key={i} padding="sm" className="border-2 border-divider bg-soft">
+                        <div className="font-bold text-xl text-ink mb-2 uppercase">
                           {st.name}
                         </div>
-                        <code className="text-blue-700 dark:text-blue-300 font-bold text-lg block mb-3 bg-white dark:bg-black p-3 border-2 border-black rounded-xl">
+                        <code className="text-accent font-bold text-lg block mb-3 bg-canvas p-3 border-2 border-divider rounded-control">
                           {st.formula}
                         </code>
-                        <div className="text-gray-700 dark:text-gray-300 font-medium italic">
+                        <div className="text-muted font-medium italic">
                           "{st.example}"
                         </div>
-                      </div>
+                      </Card>
                     ))}
                   </div>
                 </>
@@ -121,25 +139,24 @@ export const GrammarDetail: React.FC = () => {
 
               {lesson.tips.length > 0 && (
                 <>
-                  <h3 className="text-2xl font-black uppercase tracking-tight text-black dark:text-white mb-6">
-                    Tips & Tricks
+                  <h3 className="text-2xl font-bold tracking-tight text-ink mb-6">
+                    Tips
                   </h3>
-                  <ul className="list-disc pl-6 space-y-3 font-medium text-lg text-gray-700 dark:text-gray-300 mb-8">
+                  <ul className="list-disc pl-6 space-y-3 font-medium text-lg text-muted mb-8">
                     {lesson.tips.map((tip, i) => (
-                      <li key={i}>{tip}</li>
+                      <li key={i}><GrammarMarkdown>{tip}</GrammarMarkdown></li>
                     ))}
                   </ul>
                 </>
               )}
             </div>
 
+            {!lesson.practice?.length && (
+              <Notice state="empty">There are no practice questions for this lesson.</Notice>
+            )}
             <div className="mt-6 md:mt-12 flex justify-end">
-              <Button
-                variant="black"
-                size="md"
-                onClick={handleStartQuiz}
-              >
-                Practice Quiz <ChevronRight className="w-6 h-6 stroke-3 ml-2" />
+              <Button variant="primary" size="md" onClick={handleStartQuiz}>
+                {lesson.practice?.length ? 'Start practice' : 'Finish lesson'} <ChevronRight className="w-6 h-6 stroke-3 ml-2" />
               </Button>
             </div>
           </div>
@@ -147,16 +164,16 @@ export const GrammarDetail: React.FC = () => {
 
         {mode === 'QUIZ' && lesson.practice[currentQuestionIndex] && (
           <div className="p-6 flex flex-col h-full">
-            <div className="flex justify-between items-center mb-4 border-b-4 border-black dark:border-gray-700 pb-4">
-              <span className="text-sm font-black text-black dark:text-white tracking-widest uppercase bg-lime-300 dark:bg-lime-600 px-3 py-1 rounded-lg border-2 border-black">
-                PRACTICE QUIZ
+            <div className="flex justify-between items-center mb-4 border-b border-divider pb-4">
+              <span className="text-sm font-bold text-ink tracking-widest uppercase bg-highlight px-3 py-1 rounded-lg border border-divider">
+                Practice
               </span>
-              <span className="text-xl font-black text-black dark:text-white">
+              <span className="text-xl font-bold text-ink">
                 {currentQuestionIndex + 1} / {lesson.practice.length}
               </span>
             </div>
 
-            <h2 className="text-3xl font-black mb-10 text-black dark:text-white leading-tight">
+            <h2 className="text-3xl font-bold mb-10 text-ink leading-tight">
               {lesson.practice[currentQuestionIndex].question}
             </h2>
 
@@ -176,32 +193,27 @@ export const GrammarDetail: React.FC = () => {
             <div className="mt-6">
               {!showExplanation ? (
                 <Button
-                  variant="black"
-                  size="lg"
+                  variant="primary"
+                  size="md"
                   fullWidth
                   disabled={!selectedOption}
                   onClick={checkAnswer}
                 >
-                  Check Answer <Check className="w-6 h-6 stroke-3 ml-2" />
+                  Check <Check className="w-6 h-6 stroke-3 ml-2" />
                 </Button>
               ) : (
                 <div className="space-y-6">
-                  <div className="p-4 bg-lime-300 dark:bg-lime-600 text-black dark:text-white rounded-2xl border-4 border-black">
-                    <div className="font-black text-2xl mb-2 flex items-center gap-2">
-                      <CheckCircle2 className="w-8 h-8 fill-black text-lime-300 dark:fill-white dark:text-lime-600" />{' '}
-                      EXACTLY!
+                  <div className="p-4 bg-highlight text-ink rounded-panel border-2 border-divider">
+                    <div className="font-bold text-2xl mb-2 flex items-center gap-2">
+                      <CheckCircle2 className="w-8 h-8 text-positive" />{' '}
+                      Correct
                     </div>
                     <div className="font-medium text-lg">
-                      {lesson.practice[currentQuestionIndex].explanation}
+                      <GrammarMarkdown>{lesson.practice[currentQuestionIndex].explanation}</GrammarMarkdown>
                     </div>
                   </div>
-                  <Button
-                    variant="primary"
-                    size="lg"
-                    fullWidth
-                    onClick={nextQuestion}
-                  >
-                    Next Question <ChevronRight className="w-6 h-6 stroke-3 ml-2" />
+                  <Button variant="primary" size="md" fullWidth onClick={nextQuestion}>
+                    Next question <ChevronRight className="w-6 h-6 stroke-3 ml-2" />
                   </Button>
                 </div>
               )}
@@ -210,32 +222,9 @@ export const GrammarDetail: React.FC = () => {
         )}
 
         {mode === 'COMPLETED' && (
-          <div className="p-6 md:p-12 flex flex-col items-center justify-center text-center h-full space-y-8 animate-in fade-in zoom-in duration-500">
-            <div className="inline-flex items-center justify-center w-32 h-32 rounded-full border-4 border-black bg-lime-300 dark:bg-lime-500 shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] mb-4 animate-bounce">
-              <Star className="w-16 h-16 text-black fill-current" />
-            </div>
-
-            <div>
-              <h1 className="text-4xl md:text-6xl font-black uppercase tracking-tighter text-black dark:text-white leading-none mb-4">
-                STAGE CLEARED!
-              </h1>
-              <p className="text-xl font-bold text-gray-600 dark:text-gray-400 uppercase tracking-widest">
-                Grammar Mastered
-              </p>
-            </div>
-
-            <div className="pt-8 w-full max-w-sm">
-              <Button
-                variant="black"
-                size="lg"
-                fullWidth
-                onClick={() => navigate(`/grammar/${level}`)}
-               className="text-lime-400!"
-              >
-                Return to Map <ArrowLeft className="w-6 h-6 rotate-180 ml-2" />
-              </Button>
-            </div>
-          </div>
+          <PracticeResult back={back}>
+            You practiced {lesson.practice.length} grammar questions.
+          </PracticeResult>
         )}
       </div>
     </PageDetail>

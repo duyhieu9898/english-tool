@@ -67,14 +67,14 @@ export function AssignedQuiz({
         <div>
           <h2 className="text-xl font-black">{reading ? 'Kiểm tra đọc hiểu' : 'Kiểm tra nghe hiểu'}</h2>
           <p className="mt-1 text-sm text-gray-600 dark:text-gray-300">
-            {attempt ? 'Đối chiếu từng câu với đáp án và giải thích.' : `${reading ? 'Đọc' : 'Nghe'} rồi chọn một đáp án cho mỗi câu.`}
+            {attempt ? 'Đối chiếu từng câu với đáp án và giải thích.' : `${reading ? 'Reading' : 'Nghe'} rồi chọn một đáp án cho mỗi câu.`}
           </p>
         </div>
         {questions.map(({ id, prompt, options }, index) => (
           <fieldset key={id} className="space-y-2" disabled={Boolean(attempt) || submitting}>
             <legend className="font-bold">{index + 1}. {prompt}</legend>
             {options.map(({ id: optionId, label }) => (
-              <label key={optionId} className="flex items-center gap-2 rounded-lg border border-gray-200 px-3 py-2 dark:border-gray-700">
+              <label key={optionId} className="flex items-center gap-2 rounded-lg border-2 border-gray-200 px-3 py-2 dark:border-gray-700">
                 <input
                   type="radio"
                   name={id}
@@ -96,7 +96,7 @@ export function AssignedQuiz({
         {error && <p role="alert">{error}</p>}
         {!attempt && (
           <Button type="submit" disabled={!complete || submitting}>
-            {submitting ? 'Đang nộp…' : reading ? 'Nộp bài đọc' : 'Nộp bài nghe'}
+            {submitting ? 'Submitting…' : reading ? 'Nộp bài đọc' : 'Nộp bài nghe'}
           </Button>
         )}
       </form>

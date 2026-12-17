@@ -1,316 +1,232 @@
-import React, { useState, useEffect } from 'react';
-import { useNavigate } from 'react-router-dom';
-import confetti from 'canvas-confetti';
-import {
-  useWordProgressAll,
-  useDeleteWordProgressMutation,
-  useFinishSessionMutation,
-} from '@/hooks/useApi';
-import { WordProgress, ReviewResult } from '@/types';
-import { CheckSquare, ArrowRight, Sparkles, Star, ArrowLeft } from 'lucide-react';
-import { useTTS } from '@/hooks/useTTS';
-import { useKeyboard } from '@/hooks/useKeyboard';
-import { sounds } from '@/services/sounds';
-import { shuffleArray } from '@/utils/array';
-import { LessonMeaning } from '@/components/vocabulary/LessonMeaning';
-import { PageDetail } from '@/components/layout/PageDetailContainer';
-import { Badge } from '@/components/ui/Badge';
-import { AnswerInput } from '@/components/common/AnswerInput';
+import { ArrowRight, Bookmark, CalendarDays, Layers, Shuffle } from 'lucide-react';
+import { EstimatedDuration } from '@/components/ui/EstimatedDuration';
+import { Link } from 'react-router-dom';
+import { useState } from 'react';
+import { useCurriculum } from '@/hooks/useCurriculum';
+import { useWordProgressAll } from '@/hooks/useApi';
+import { Card } from '@/components/ui/Card';
+import { Notice } from '@/components/ui/Notice';
+import { reviewUrl } from '@/navigation';
+import { dateKey, phrases, store } from '../library/storage';
+import { dueWords, resumeRound } from './rounds';
 
-export const DailyReview: React.FC = () => {
-  const navigate = useNavigate();
-  const { data: progress = [], isLoading } = useWordProgressAll();
-
-  // Derive due words directly — no state needed
-  const dueWords = React.useMemo(() => {
-    if (isLoading) return [];
-    const today = new Date().toISOString().split('T')[0];
-    return progress.filter((p) => p.nextReview <= today).sort((a, b) => a.level - b.level);
-  }, [progress, isLoading]);
-
-  console.log('dueWords', dueWords);
-
-  // isCompleted is the only flag we need beyond loading
-  const [isCompleted, setIsCompleted] = useState(false);
-
-  const [sessionResults, setSessionResults] = useState<{ count: number } | null>(null);
-
-  const handleComplete = (reviews: ReviewResult[]) => {
-    // Set completion state immediately with count to avoid flicker and data clearing issues
-    setSessionResults({ count: reviews.filter((r) => r.isCorrect).length });
-    setIsCompleted(true);
-  };
-
-  if (isLoading) {
-    return (
-      <div className="p-8 flex items-center justify-center min-h-screen bg-[#f4f4f0] dark:bg-gray-950">
-        <div className="w-12 h-12 border-4 border-black dark:border-white border-t-transparent animate-spin rounded-full" />
-      </div>
-    );
-  }
-
+const link =
+  'inline-flex min-h-11 items-center rounded-control bg-soft px-4 py-2 font-bold text-accent';
+export function DailyReview() {
+  const course = useCurriculum();
+  const words = useWordProgressAll();
+  const due = dueWords(words.data ?? [], dateKey());
+  const scheduled = [...(course.data?.reviews ?? [])].sort((a, b) => a.due.localeCompare(b.due));
+  const ready = scheduled.filter((r) => r.available && !r.result);
+  const later = scheduled.filter((r) => !r.available && !r.result);
+  const done = scheduled.filter((r) => r.result);
+  const savedWords = resumeRound(false);
+  const [saved, setSaved] = useState(phrases);
+  const [failed, setFailed] = useState(false);
   return (
-    <PageDetail>
-      <div className="h-full flex items-center justify-center w-full mx-auto relative">
-        {/* No words due today */}
-        {!isCompleted && dueWords.length === 0 && (
-          <div className="text-center space-y-8 animate-in fade-in zoom-in duration-500 flex flex-col items-center">
-            <div className="inline-flex items-center justify-center w-32 h-32 rounded-full border-4 border-black bg-blue-300 dark:bg-blue-500 shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] mb-8">
-              <CheckSquare className="w-16 h-16 text-black" strokeWidth={2.5} />
-            </div>
-            <div>
-              <h1 
-                data-testid="e2e-completion-title"
-                className="text-4xl md:text-6xl font-black uppercase tracking-tighter text-black dark:text-white leading-none mb-4"
-              >
-                ALL CAUGHT UP!
-              </h1>
-              <p className="text-lg md:text-xl font-bold text-gray-500 dark:text-gray-400 uppercase tracking-widest">
-                No Reviews Pending
-              </p>
-            </div>
-            <div className="pt-8 w-full max-w-sm">
-              <button
-                data-testid="e2e-return-home-btn"
-                onClick={() => navigate('/')}
-                className="w-full flex items-center justify-center gap-3 bg-black text-white dark:bg-white dark:text-black py-3 px-6 md:py-4 md:px-8 rounded-2xl font-black text-lg md:text-xl uppercase tracking-wider border-4 border-transparent hover:-translate-y-1 hover:shadow-[4px_4px_0px_0px_rgba(0,0,0,0.5)] active:translate-y-0 active:shadow-none transition-all"
-              >
-                Return Home <ArrowLeft className="w-5 h-5 md:w-6 md:h-6 rotate-180 stroke-3" />
-              </button>
-            </div>
-          </div>
-        )}
-
-        {/* Review engine */}
-        {!isCompleted && dueWords.length > 0 && (
-          <DailyReviewEngine words={dueWords} onComplete={handleComplete} />
-        )}
-
-        {/* Mission clear */}
-        {isCompleted && (
-          <div className="text-center space-y-8 animate-in fade-in zoom-in duration-500 flex flex-col items-center">
-            <div className="inline-flex items-center justify-center w-32 h-32 rounded-full border-4 border-black bg-lime-300 dark:bg-lime-500 shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] mb-4 animate-bounce">
-              <Star className="w-16 h-16 fill-black text-black" strokeWidth={2.5} />
-            </div>
-            <div>
-              <h1 
-                data-testid="e2e-completion-title"
-                className="text-4xl md:text-6xl font-black uppercase tracking-tighter text-black dark:text-white leading-none mb-4"
-              >
-                MISSION CLEAR!
-              </h1>
-              <p className="text-lg md:text-xl font-bold text-gray-500 dark:text-gray-400 uppercase tracking-widest">
-                Defeated {sessionResults?.count ?? dueWords.length} words
-              </p>
-            </div>
-            <div className="pt-8 w-full max-w-sm">
-              <button
-                data-testid="e2e-return-home-btn"
-                onClick={() => navigate('/')}
-                className="w-full flex items-center justify-center gap-3 bg-black text-lime-400 dark:bg-white dark:text-black py-3 px-6 md:py-4 md:px-8 rounded-2xl font-black text-lg md:text-xl uppercase tracking-wider border-4 border-transparent hover:-translate-y-1 hover:shadow-[4px_4px_0px_0px_rgba(0,0,0,0.5)] active:translate-y-0 active:shadow-none transition-all"
-              >
-                Return Home <ArrowLeft className="w-5 h-5 md:w-6 md:h-6 rotate-180 stroke-3" />
-              </button>
-            </div>
-          </div>
-        )}
-      </div>
-    </PageDetail>
-  );
-};
-
-// ── Engine ─────────────────────────────────────────────────────────────────
-const DailyReviewEngine: React.FC<{
-  words: WordProgress[];
-  onComplete: (r: ReviewResult[]) => void;
-}> = ({ words, onComplete }) => {
-  const [queue, setQueue] = useState<WordProgress[]>(() => shuffleArray([...words]));
-  const [currentIndex, setCurrentIndex] = useState(0);
-  const [inputValue, setInputValue] = useState('');
-  const [showError, setShowError] = useState(false);
-
-  const { speak } = useTTS();
-  const finishMutation = useFinishSessionMutation();
-  const deleteWordProgress = useDeleteWordProgressMutation();
-  const reviewsRef = React.useRef<ReviewResult[]>([]);
-  const inputRef = React.useRef<HTMLInputElement>(null);
-
-  const currentWord = queue[currentIndex];
-
-  useEffect(() => {
-    inputRef.current?.focus();
-  }, [currentIndex, showError]);
-
-  const handleMastered = () => {
-    if (!currentWord) return;
-    sounds.correct();
-    // Confetti for mastering a word early
-    confetti({
-      particleCount: 50,
-      spread: 40,
-      origin: { y: 0.8 },
-      colors: ['#000000', '#bef264', '#fde047', '#f87171'],
-    });
-    deleteWordProgress.mutate(currentWord.id);
-    advance();
-  };
-
-  const advance = () => {
-    setShowError(false);
-    setInputValue('');
-    if (currentIndex < queue.length - 1) {
-      setCurrentIndex((prev) => prev + 1);
-    } else {
-      confetti({
-        particleCount: 150,
-        spread: 70,
-        origin: { y: 0.6 },
-        colors: ['#000000', '#bef264', '#fde047', '#f87171'],
-      });
-      onComplete(reviewsRef.current);
-    }
-  };
-
-  const handleSubmit = async () => {
-    if (!currentWord || showError || !inputValue.trim()) return;
-
-    const isCorrect = inputValue.trim().toLowerCase() === currentWord.term.toLowerCase();
-    const today = new Date().toISOString().split('T')[0];
-
-    // Save result to DB immediately
-    finishMutation.mutate({
-      clientDate: today,
-      reviews: [
-        {
-          term: currentWord.term,
-          lessonId: currentWord.lessonId,
-          isCorrect,
-          isGeneralReview: false,
-        },
-      ],
-    });
-
-    if (isCorrect) {
-      sounds.correct();
-      speak(currentWord.term);
-
-      if (currentWord.level === 4 || currentWord.level === 5) {
-        // Will graduate on backend
-        confetti({
-          particleCount: 50,
-          spread: 40,
-          origin: { y: 0.8 },
-          colors: ['#000000', '#bef264', '#fde047', '#f87171'],
-        });
-      }
-
-      reviewsRef.current.push({
-        term: currentWord.term,
-        lessonId: currentWord.lessonId,
-        isCorrect: true,
-        isGeneralReview: false,
-      });
-
-      advance();
-    } else {
-      sounds.incorrect();
-      setShowError(true);
-      speak(currentWord.term);
-
-      // Re-insert word randomly in the remaining queue
-      setQueue((prev) => {
-        const next = [...prev];
-        const remainingOptions = next.length - (currentIndex + 1);
-        // Randomly insert anywhere in the rest of the queue
-        const insertAt = currentIndex + 1 + Math.floor(Math.random() * (remainingOptions + 1));
-        next.splice(insertAt, 0, currentWord);
-        return next;
-      });
-
-      reviewsRef.current.push({
-        term: currentWord.term,
-        lessonId: currentWord.lessonId,
-        isCorrect: false,
-        isGeneralReview: false,
-      });
-    }
-  };
-
-  useKeyboard({
-    '3': (e) => {
-      e.preventDefault();
-      handleMastered();
-    },
-    Enter: (e) => {
-      e.preventDefault();
-      if (showError) advance();
-      else handleSubmit();
-    },
-  });
-
-  if (!currentWord) return null;
-
-  return (
-    <div className="w-full max-w-md mx-auto relative flex flex-col items-center justify-center px-4 py-6 bg-white dark:bg-gray-800 rounded-3xl border-4 border-black dark:border-white shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] dark:shadow-[8px_8px_0px_0px_rgba(255,255,255,1)] text-center transition-all duration-300">
-      <div 
-        data-testid="e2e-review-badge"
-        className="text-black dark:text-white font-black text-sm uppercase tracking-widest flex items-center gap-2 bg-orange-300 dark:bg-orange-600 px-4 py-2 rounded-xl border-2 border-black transform -skew-x-12 absolute -top-6"
+    <div className="mx-auto max-w-6xl px-4 py-6 sm:px-8 lg:py-10">
+      <h1 className="mb-5 text-heading font-bold tracking-tight">Review</h1>
+      <section
+        aria-labelledby="vocabulary-review"
+        className="rounded-panel bg-navy p-5 text-white sm:p-7"
       >
-        <Sparkles className="w-5 h-5" /> DAILY REVIEW: LVL {currentWord.level}
-      </div>
-      <Badge 
-        data-testid="e2e-progress-label"
-        data-current-stage={currentIndex + 1}
-        className="ml-auto mb-4"
-      >
-        STAGE {currentIndex + 1} / {queue.length}
-      </Badge>
-
-      <LessonMeaning term={currentWord.term} lessonId={currentWord.lessonId} />
-
-      {showError ? (
-        <div className="w-full mt-8 flex flex-col items-center animate-in zoom-in duration-200" data-testid="e2e-error-container">
-          <div 
-            data-testid="e2e-feedback-status"
-            className="text-red-500 font-black text-2xl uppercase tracking-wide mb-2"
-          >
-            Incorrect!
+        <div className="flex flex-wrap items-center justify-between gap-x-8 gap-y-5">
+          <div className="flex min-w-0 items-start gap-3 sm:gap-4">
+            <span className="grid size-11 shrink-0 place-items-center rounded-control bg-white/10 text-action">
+              <Layers size={22} aria-hidden />
+            </span>
+            <div className="min-w-0">
+              <h2 id="vocabulary-review" className="text-2xl font-bold">
+                Vocabulary review
+              </h2>
+              {savedWords ? (
+                <p className="mt-1 text-sm text-white/80">
+                  {savedWords.results.length} of {savedWords.queue.length} words answered
+                </p>
+              ) : (
+                words.data && (
+                  <p className="mt-1 text-sm text-white/80">
+                    {due.length === 1
+                      ? '1 word due today'
+                      : due.length
+                        ? due.length + ' words due today'
+                        : 'No words due today'}
+                  </p>
+                )
+              )}
+            </div>
           </div>
-          <div className="text-5xl font-black lowercase mb-8 text-black dark:text-white">
-            {currentWord.term}
-          </div>
-          <button
-            data-testid="e2e-feedback-action-btn"
-            onClick={advance}
-            className="w-full flex items-center justify-center gap-2 bg-black text-white dark:bg-white dark:text-black py-2 px-4 rounded-xl font-black text-xl uppercase tracking-wider border-4 border-transparent hover:-translate-y-1 hover:shadow-[4px_4px_0px_0px_rgba(0,0,0,0.5)] active:translate-y-0 active:shadow-none transition-all"
-          >
-            Got it <ArrowRight className="w-6 h-6 stroke-3" />
-          </button>
-        </div>
-      ) : (
-        <div className="w-full mt-8 flex flex-col items-center">
-          <AnswerInput
-            ref={inputRef}
-            data-testid="e2e-review-input"
-            value={inputValue}
-            onChange={(e) => setInputValue(e.target.value)}
-            placeholder="Enter word"
-            aria-label="Enter word translation"
-            variant="yellow"
-            size="md"
-            className="mb-2!"
-          />
-          <div className="flex gap-3 w-full justify-center -mb-3">
-            <button
-              onClick={handleMastered}
-              title="I already mastered this word (Keyboard: 3)"
-              className="min-h-[44px] px-3 py-2 text-gray-400 dark:text-gray-500 hover:text-black dark:hover:text-white font-bold text-xs uppercase tracking-widest transition-colors flex items-center gap-1.5"
+          {savedWords ? (
+            <Link
+              className="inline-flex min-h-11 items-center gap-2 rounded-control bg-action px-4 text-sm font-bold text-navy hover:brightness-95"
+              to="/review/words"
             >
-              <CheckSquare className="w-3 h-3" /> I already mastered this
-            </button>
-          </div>
+              Resume review <ArrowRight size={17} aria-hidden />
+            </Link>
+          ) : words.isError ? (
+            <Notice state="error" onRetry={() => void words.refetch()}>
+              Could not load vocabulary.
+            </Notice>
+          ) : words.isPending ? (
+            <p role="status" className="text-sm text-white/80">
+              Loading vocabulary…
+            </p>
+          ) : (
+            !!due.length && (
+              <div className="flex flex-wrap items-center gap-2">
+                {[5, 10, due.length]
+                  .filter((n, i, a) => n > 0 && n <= due.length && a.indexOf(n) === i)
+                  .map((n, i) => (
+                    <Link
+                      key={n}
+                      className={`inline-flex min-h-11 flex-wrap items-center gap-2 rounded-control px-3 py-2 text-sm font-semibold ${i === 0 ? 'bg-action text-navy hover:brightness-95' : 'bg-white/10 text-white hover:bg-white/20'}`}
+                      to={'/review/words?count=' + n}
+                    >
+                      <span>Review {n} words</span>
+                      <EstimatedDuration minutes={Math.ceil(n * 0.3)} />
+                    </Link>
+                  ))}
+              </div>
+            )
+          )}
         </div>
-      )}
+      </section>
+      <div className="mt-5 grid items-start gap-5 lg:grid-cols-[1.2fr_1fr]">
+        <section aria-labelledby="chapter-review" className="min-w-0">
+          <Card className="space-y-4 border-2 border-divider">
+            <h2 id="chapter-review" className="flex items-center gap-3 text-xl font-bold">
+              <span className="grid size-9 shrink-0 place-items-center rounded-control bg-highlight text-positive">
+                <CalendarDays size={18} aria-hidden />
+              </span>
+              Chapter review
+            </h2>
+            {course.isError ? (
+              <Notice state="error" onRetry={() => void course.refetch()}>
+                Could not load the review schedule.
+              </Notice>
+            ) : !course.data ? (
+              <Notice state="loading">Loading your reviews…</Notice>
+            ) : (
+              <>
+                {ready.map((r) => (
+                  <Link
+                    className="block rounded-control bg-highlight p-4 font-bold text-positive"
+                    key={r.sessionKey + '-' + r.offset}
+                    to={reviewUrl(r.sessionKey ?? 'A1.1.s3', r.offset)}
+                  >
+                    {r.title} · +{r.offset} days →
+                    <span className="mt-1 flex flex-wrap items-center gap-2 font-normal">
+                      <span>Due {r.due.split('-').reverse().join('/')}</span>
+                      <EstimatedDuration minutes={10} />
+                    </span>
+                  </Link>
+                ))}
+                {!ready.length && (
+                  <p>
+                    {scheduled.length
+                      ? 'No chapter reviews due today.'
+                      : 'Finish session 6 of A1.1 to unlock your first review.'}
+                  </p>
+                )}
+                {!!later.length && (
+                  <details>
+                    <summary className="cursor-pointer py-2 font-semibold text-accent">
+                      Upcoming · {later.length} reviews
+                    </summary>
+                    {later.map((r) => (
+                      <p className="py-2" key={r.sessionKey + '-' + r.offset}>
+                        {r.due.split('-').reverse().join('/')} · {r.title} · +{r.offset} days
+                      </p>
+                    ))}
+                  </details>
+                )}
+                {!!done.length && (
+                  <details>
+                    <summary className="cursor-pointer py-2 font-semibold text-accent">
+                      Reviewed · {done.length} reviews
+                    </summary>
+                    {done.map((r) => (
+                      <Link
+                        className="block py-3"
+                        key={r.sessionKey + '-' + r.offset}
+                        to={reviewUrl(r.sessionKey ?? 'A1.1.s3', r.offset)}
+                      >
+                        {r.title} · +{r.offset} days →
+                      </Link>
+                    ))}
+                  </details>
+                )}
+                <Link to="/curriculum" className="block font-semibold text-accent">
+                  View curriculum →
+                </Link>
+              </>
+            )}
+          </Card>
+        </section>
+        <section aria-labelledby="independent-practice">
+          <Card className="divide-y divide-divider border-2 border-divider">
+            <h2 id="independent-practice" className="pb-3 text-xl font-bold">
+              Independent practice
+            </h2>
+            <div className="space-y-2 py-4">
+              <h3 className="flex items-center gap-3 font-bold">
+                <span className="grid size-9 shrink-0 place-items-center rounded-control bg-orange-100 text-orange-800 dark:bg-orange-950 dark:text-orange-200">
+                  <Shuffle size={19} aria-hidden />
+                </span>
+                Mixed review
+              </h3>
+              <p className="text-muted">
+                Practice up to 20 learned words outside your scheduled reviews.
+              </p>
+              <Link className={link} to="/review/words?mode=general">
+                {resumeRound(true) ? 'Resume review' : 'Mixed review'} →
+              </Link>
+            </div>
+            <div className="space-y-2 pt-4">
+              <h3 className="flex items-center gap-3 font-bold">
+                <span className="grid size-9 shrink-0 place-items-center rounded-control bg-violet-100 text-violet-800 dark:bg-violet-950 dark:text-violet-200">
+                  <Bookmark size={19} aria-hidden />
+                </span>
+                Saved phrases ({saved.length})
+              </h3>
+              {saved.length ? (
+                <>
+                  <Link className={link + ' flex-wrap gap-2'} to="/review/phrases">
+                    <span>Review saved phrases</span>
+                    <EstimatedDuration minutes={Math.ceil(saved.length * 0.3)} />
+                  </Link>
+                  <details>
+                    <summary className="cursor-pointer py-2 font-semibold text-accent">
+                      Manage saved phrases
+                    </summary>
+                    {saved.map((p) => (
+                      <div key={p.text} className="border-t border-divider py-3 break-words">
+                        <strong>{p.text}</strong> · {p.meaning}
+                        <p className="text-muted">{p.source}</p>
+                        <button
+                          className="min-h-11 text-danger"
+                          onClick={() => {
+                            const next = saved.filter((x) => x !== p);
+                            if (store('phrases', next)) setSaved(next);
+                            else setFailed(true);
+                          }}
+                        >
+                          Remove
+                        </button>
+                      </div>
+                    ))}
+                  </details>
+                  {failed && <Notice state="error">Could not remove the phrase.</Notice>}
+                </>
+              ) : (
+                <Link className="block text-accent" to="/library">
+                  Save a phrase while listening or reading →
+                </Link>
+              )}
+            </div>
+          </Card>
+        </section>
+      </div>
     </div>
   );
-};
+}

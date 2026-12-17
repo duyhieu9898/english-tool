@@ -1,3 +1,4 @@
+import {TimeBudget} from '@/components/TimeBudget'
 import React, { useState } from 'react';
 import {
   useSettings,
@@ -5,6 +6,10 @@ import {
   useResetAllDataMutation,
   useImportBackupMutation,
 } from '@/hooks/useApi';
+import { authSessionKey, useAuthSession, type AuthSession } from '@/services/auth';
+import { useQueryClient } from '@tanstack/react-query';
+import http from '@/services/http';
+import { Notice } from '@/components/ui/Notice';
 import { api } from '@/services/api';
 import { AppSettings } from '@/types';
 import { Card } from '@/components/ui/Card';
@@ -12,7 +17,6 @@ import { Button } from '@/components/ui/Button';
 import { PageContainer } from '@/components/layout/PageContainer';
 import {
   Settings,
-  Save,
   Moon,
   Sun,
   Volume2,
@@ -25,6 +29,10 @@ import {
 
 export const SettingsPage: React.FC = () => {
   const { data: settings, isLoading } = useSettings();
+  const auth = useAuthSession();
+  const queries = useQueryClient();
+  const [signingOut, setSigningOut] = useState(false);
+  const [signOutFailed, setSignOutFailed] = useState(false);
   const [localSettings, setLocalSettings] = useState<AppSettings>({
     id: 1,
     dailyGoal: 20,
@@ -41,21 +49,8 @@ export const SettingsPage: React.FC = () => {
   const resetMutation = useResetAllDataMutation();
   const importMutation = useImportBackupMutation();
 
-  const [savedOk, setSavedOk] = useState(false);
   const [showResetConfirm, setShowResetConfirm] = useState(false);
   const [pendingImportData, setPendingImportData] = useState<Record<string, unknown> | null>(null);
-
-  const handleSave = async () => {
-    setSavedOk(false);
-    try {
-      await updateMutation.mutateAsync(localSettings);
-      document.documentElement.classList.toggle('dark', localSettings.theme === 'dark');
-      setSavedOk(true);
-      setTimeout(() => setSavedOk(false), 2000);
-    } catch (err) {
-      console.error('Save failed:', err);
-    }
-  };
 
   const toggleTheme = async () => {
     if (!localSettings) return;
@@ -148,6 +143,38 @@ export const SettingsPage: React.FC = () => {
         <Settings className="w-8 h-8 text-blue-500" /> Settings
       </h1>
 
+      {auth.data?.username && (
+        <Card className="space-y-3">
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <h2 className="font-bold">Account</h2>
+              <p className="text-sm text-muted">{auth.data.username}</p>
+            </div>
+            <Button
+              type="button"
+              variant="outline"
+              disabled={signingOut}
+              onClick={async () => {
+                setSignOutFailed(false);
+                setSigningOut(true);
+                try {
+                  await http.post('/auth/logout', {});
+                  await queries.cancelQueries();
+                  queries.removeQueries({ predicate: (query) => query.queryKey[0] !== 'auth' });
+                  queries.setQueryData<AuthSession>(authSessionKey, { username: null });
+                } catch {
+                  setSignOutFailed(true);
+                } finally {
+                  setSigningOut(false);
+                }
+              }}
+            >
+              {signingOut ? 'Signing out…' : 'Sign out'}
+            </Button>
+          </div>
+          {signOutFailed && <Notice state="error">Could not sign out. Please try again.</Notice>}
+        </Card>
+      )}
       <Card padding="lg">
         <h2 className="text-xl font-bold mb-6">Preferences</h2>
 
@@ -186,51 +213,12 @@ export const SettingsPage: React.FC = () => {
             </button>
           </div>
 
-          <div className="flex flex-col sm:flex-row sm:items-end gap-3">
-            <div className="flex-1 max-w-[160px]">
-              <label
-                htmlFor="daily-goal-input"
-                className="block font-bold text-gray-900 dark:text-gray-100 mb-2 cursor-pointer"
-              >
-                Daily Goal (Words)
-              </label>
-              <input
-                id="daily-goal-input"
-                type="number"
-                min={1}
-                max={200}
-                value={localSettings.dailyGoal}
-                onChange={(e) =>
-                  setLocalSettings((s) => ({
-                    ...s,
-                    dailyGoal: Math.max(1, parseInt(e.target.value) || 1),
-                  }))
-                }
-                className="w-full h-10 px-3 text-sm bg-white dark:bg-gray-900 border-2 border-gray-200 dark:border-gray-800 rounded-lg focus:border-blue-500 dark:focus:border-blue-500 outline-none transition-colors font-bold"
-              />
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <strong>Daily study time</strong>
+              <p className="mt-1 text-sm text-muted">Change today's study time from Today or Progress.</p>
             </div>
-            <div className="flex items-center gap-3">
-              <Button
-                size="sm"
-                onClick={handleSave}
-                disabled={
-                  updateMutation.isPending || settings?.dailyGoal === localSettings.dailyGoal
-                }
-              >
-                {updateMutation.isPending ? (
-                  'Saving...'
-                ) : (
-                  <>
-                    <Save className="w-4 h-4 mr-1.5" /> Save Goal
-                  </>
-                )}
-              </Button>
-              {savedOk && (
-                <span className="text-sm font-bold text-green-600 dark:text-green-400 whitespace-nowrap">
-                  ✓ Saved!
-                </span>
-              )}
-            </div>
+            <TimeBudget defaults />
           </div>
         </div>
       </Card>
@@ -241,7 +229,7 @@ export const SettingsPage: React.FC = () => {
         </h2>
 
         <div className="space-y-6">
-          <div className="p-5 bg-blue-50 dark:bg-blue-900/10 rounded-xl border border-blue-100 dark:border-blue-900/30 flex flex-col sm:flex-row items-center justify-between gap-4">
+          <div className="p-5 bg-blue-50 dark:bg-blue-900/10 rounded-xl border-2 border-blue-100 dark:border-blue-900/30 flex flex-col sm:flex-row items-center justify-between gap-4">
             <div>
               <div className="font-bold text-blue-900 dark:text-blue-100 mb-1">Backup Data</div>
               <div className="text-sm text-blue-700/70 dark:text-blue-300">
@@ -258,7 +246,7 @@ export const SettingsPage: React.FC = () => {
             </Button>
           </div>
 
-          <div className="p-5 bg-red-50 dark:bg-red-900/10 rounded-xl border border-red-100 dark:border-red-900/30 flex flex-col sm:flex-row items-center justify-between gap-4">
+          <div className="p-5 bg-red-50 dark:bg-red-900/10 rounded-xl border-2 border-red-100 dark:border-red-900/30 flex flex-col sm:flex-row items-center justify-between gap-4">
             <div>
               <div className="font-bold text-red-900 dark:text-red-100 mb-1">Restore Data</div>
               <div className="text-sm text-red-700/70 dark:text-red-300">
@@ -282,7 +270,7 @@ export const SettingsPage: React.FC = () => {
           </div>
 
           {/* Reset All */}
-          <div className="p-5 bg-red-50 dark:bg-red-900/10 rounded-xl border border-red-100 dark:border-red-900/30 flex flex-col sm:flex-row items-center justify-between gap-4">
+          <div className="p-5 bg-red-50 dark:bg-red-900/10 rounded-xl border-2 border-red-100 dark:border-red-900/30 flex flex-col sm:flex-row items-center justify-between gap-4">
             <div>
               <div className="font-bold text-red-900 dark:text-red-100 mb-1">Reset User Data</div>
               <div className="text-sm text-red-700/70 dark:text-red-300">
@@ -314,7 +302,7 @@ export const SettingsPage: React.FC = () => {
               </div>
             </div>
 
-            <p className="text-sm text-gray-700 dark:text-gray-300 bg-red-50 dark:bg-red-900/20 border border-red-200 dark:border-red-800 rounded-xl p-3">
+            <p className="text-sm text-gray-700 dark:text-gray-300 bg-red-50 dark:bg-red-900/20 border-2 border-red-200 dark:border-red-800 rounded-xl p-3">
               All <strong>word progress</strong>, <strong>lesson progress</strong>,{' '}
               <strong>study streaks</strong>, and <strong>session data</strong> will be permanently
               deleted.
@@ -368,7 +356,7 @@ export const SettingsPage: React.FC = () => {
                 </p>
               </div>
             </div>
-            <p className="text-sm text-gray-700 dark:text-gray-300 bg-orange-50 dark:bg-orange-900/20 border border-orange-200 dark:border-orange-800 rounded-xl p-3">
+            <p className="text-sm text-gray-700 dark:text-gray-300 bg-orange-50 dark:bg-orange-900/20 border-2 border-orange-200 dark:border-orange-800 rounded-xl p-3">
               All current <strong>progress, streaks, and settings</strong> will be replaced by the
               backup file.
             </p>

@@ -26,29 +26,13 @@ export const ProgressSummaryCards = ({
       textClass: 'text-green-600 dark:text-green-400',
       labelClass: 'text-green-800/60 dark:text-green-200',
     },
-    {
-      value: stats?.currentStreak ?? 0,
-      label: 'Day Streak',
-      bgClass: 'bg-orange-50 dark:bg-orange-900/10 border-orange-100 dark:border-orange-900/30',
-      textClass: 'text-orange-600 dark:text-orange-400',
-      labelClass: 'text-orange-800/60 dark:text-orange-200',
-    },
-    {
-      value: stats?.totalStudyDays ?? 0,
-      label: 'Study Days',
-      bgClass: 'bg-teal-50 dark:bg-teal-900/10 border-teal-100 dark:border-teal-900/30',
-      textClass: 'text-teal-600 dark:text-teal-400',
-      labelClass: 'text-teal-800/60 dark:text-teal-200',
-    },
   ];
 
   return (
-    <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
+    <div className="grid grid-cols-2 gap-4">
       {summaryData.map((item, idx) => (
         <Card key={idx} className={`text-center ${item.bgClass}`}>
-          <div className={`text-4xl font-black mb-1 ${item.textClass}`}>
-            {item.value}
-          </div>
+          <div className={`text-4xl font-black mb-1 ${item.textClass}`}>{item.value}</div>
           <div className={`text-sm font-bold uppercase tracking-wide ${item.labelClass}`}>
             {item.label}
           </div>
@@ -99,9 +83,7 @@ export const CompletedModulesCard = ({
         {modulesData.map((mod, idx) => (
           <div key={idx} className="flex items-center justify-between">
             <div className="flex items-center gap-3">
-              <div className={`p-2 rounded-lg ${mod.iconBg}`}>
-                {mod.icon}
-              </div>
+              <div className={`p-2 rounded-lg ${mod.iconBg}`}>{mod.icon}</div>
               <span className="font-bold text-lg">{mod.label}</span>
             </div>
             <span className="text-2xl font-black">{mod.value}</span>

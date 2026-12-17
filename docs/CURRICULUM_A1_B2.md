@@ -1,10 +1,15 @@
 # Giáo trình tiếng Anh A1–B2 và kế hoạch triển khai LingoMe
 
+[Nghe và đọc theo sở thích](./refactor/FREE_LISTENING_READING.md) mở tự do từ đầu, không giới hạn giờ và không phụ thuộc vào chương hay từ vựng. Thời lượng dưới đây chỉ tính giáo trình.
+
 ## 1. Mục tiêu và cấu trúc
 
-LingoMe là khóa tự học cho người Việt muốn đọc tài liệu tiếng Anh độc lập, nghe hiểu nội dung thường gặp, viết để xử lý việc thực tế, nói để trao đổi và sau đó luyện một kỳ thi phù hợp. Đọc là ưu tiên mặc định. Nghe, viết và nói xuất hiện ngay từ A1.
+LingoMe là khóa tự học cho người Việt muốn đọc tài liệu tiếng Anh độc lập, nghe hiểu nội dung thường gặp, viết để xử lý việc thực tế, nói để trao đổi và sau đó luyện một kỳ thi phù hợp. Mục tiêu trước mắt là đọc và nghe hiểu được thông tin cần thiết. Luyện bốn kỹ năng ngay từ A1, chấp nhận lỗi nhỏ khi vẫn hiểu và truyền đạt đúng ý.
 
-- **Phạm vi đề xuất** gồm 32 chương cốt lõi, 8 chương mỗi cấp, từ A1 đến B2. Sau chương 4 có mốc giữa cấp. Sau chương 8 có bài cuối cấp. Một chương có khoảng 5 buổi lõi. Cấu trúc này dùng để biên soạn và xếp lịch. Thời gian đạt một cấp phụ thuộc vào kết quả kiểm tra, lượng đọc/nghe bổ sung và số buổi luyện lại.
+- **Thứ tự ưu tiên cá nhân** theo [QĐ-13](./refactor/DECISIONS.md#qđ-13--ưu-tiên-học-để-hiểu) là từ vựng → ngữ pháp đủ hiểu cơ bản → nghe → viết → nói. Dùng bài đọc ngắn để học từ và ngữ pháp, sau đó kiểm tra xem người học lấy được thông tin gì. Khi nghe khá hơn một chút, chuyển nghe lên trước ngữ pháp. Điều chỉnh tiếp sau khi có trải nghiệm thực tế.
+- **Chọn ngữ pháp theo tần suất gặp.** Các mục trong bảng chương là gợi ý gắn với chủ đề. Khi chọn bài, ưu tiên thì cơ bản và mẫu câu lặp lại nhiều trong văn bản, hội thoại thường dùng. Ví dụ, nếu thường gặp “I live” và “I lived”, tập nhận ra người nói đang kể về hiện tại hay quá khứ ngay khi cần, dù bài chia động từ đầy đủ nằm ở chương sau.
+
+- **Phạm vi đề xuất** gồm 38 chương, trong đó có 14 chương A1 và 8 chương mỗi cấp A2, B1, B2. A1 có mốc giữa cấp sau chương 7 và cuối cấp sau chương 14. Các cấp sau dùng mốc 4 và 8. Mỗi chương dự kiến có 5 buổi lõi và các lượt luyện, ôn, kiểm tra theo nhu cầu. Cấu trúc này dùng để biên soạn và xếp lịch. Thời gian đạt một cấp phụ thuộc vào kết quả kiểm tra, lượng đọc/nghe bổ sung và số buổi luyện lại.
 - **Đầu ra theo CEFR** được diễn đạt thành việc quan sát được, ví dụ đọc thông báo để tìm giờ và địa điểm, viết email để xác nhận lịch hoặc trao đổi để thống nhất một phương án. Trình tự chủ đề và ngữ pháp trong tài liệu này là thiết kế riêng của LingoMe. [CEFR Companion Volume và bộ mô tả](https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-descriptors)
 - **Bốn nhóm hoạt động theo Paul Nation** gồm đọc/nghe để hiểu ý, viết/nói để truyền ý, học có chủ đích về từ vựng–ngữ pháp–phát âm và luyện dùng trôi chảy nội dung đã quen. Rà sự cân bằng trên một chu kỳ học. Ưu tiên đọc bằng cách thêm buổi đọc tự chọn và dùng văn bản làm đầu vào thường xuyên cho bài viết và nói. Dùng ôn cách quãng cho từ, cụm và lỗi cần luyện lại. [The Four Strands](https://www.victoria.ac.nz/__data/assets/pdf_file/0019/1626121/2007-Four-strands.pdf) · [Tổng quan nghiên cứu về luyện tập cách quãng](https://onlinelibrary.wiley.com/doi/10.1111/lang.12479)
 
@@ -15,7 +20,15 @@ LingoMe là khóa tự học cho người Việt muốn đọc tài liệu tiế
 | B1 | Theo dõi ý chính và chi tiết trong bài phổ thông, email công việc hoặc hướng dẫn rõ ràng. | Theo dõi các ý chính của lời nói rõ về chủ đề quen thuộc và ghi lại việc cần làm. | Viết văn bản có trình tự, tóm tắt nội dung và giải thích lý do hoặc lựa chọn. | Kể lại, giải thích và duy trì trao đổi về tình huống quen thuộc, kể cả câu hỏi phát sinh. |
 | B2 | Đọc bài dài hơn, nhận diện lập luận, quan điểm, hàm ý và mức độ chắc chắn của nguồn. | Theo dõi lời nói dài hoặc thảo luận có lập luận, nhận ra quan điểm khi chủ đề tương đối quen. | Viết báo cáo hoặc lập luận rõ ràng, tổng hợp nhiều nguồn và điều chỉnh giọng điệu. | Trình bày có cấu trúc, bảo vệ quan điểm, xử lý phản biện và thương lượng phương án. |
 
-## 2. Bản đồ 32 chương
+### Thời lượng và cách đánh giá giáo trình
+
+Cambridge ước tính số giờ học có hướng dẫn tích lũy từ người mới bắt đầu. Các khoảng dùng để rà quy mô toàn khóa, từ A1 (90–100 giờ), A2 (180–200 giờ), B1 (350–400 giờ) đến B2 (500–600 giờ). Giờ tự học có nhiệm vụ chỉ so sánh gần đúng với giờ có hướng dẫn. [Cambridge English](https://support.cambridgeenglish.org/hc/en-gb/articles/202838506-Guided-learning-hours)
+
+Khung 38 chương × 5 buổi × 30 phút dự kiến có 95 giờ lõi toàn khóa. Riêng A1, khung 35 giờ nằm trong [danh mục 14 chương ưu tiên nghe](./refactor/A1_PROGRAM.md) gồm 87 giờ 30 phút chính và 4 giờ 50 phút tự chọn. Đã chia 169 buổi A1. Khi rà từng cấp, cộng thời lượng các hoạt động có học liệu, nhiệm vụ và cách kiểm tra cụ thể. Tính mỗi phút một lần, ghi riêng nghe nền và phân biệt dự toán với thời gian đã học thử.
+
+**Đánh giá độ đầy đủ.** So tổng giờ tích lũy với khoảng tham khảo cùng cấp. Nếu chênh nhiều, rà xem mục tiêu nào thiếu bài luyện, nội dung nào lặp ít giá trị và giải thích mức chênh. Ưu tiên đủ cơ hội đọc và nghe trên nhiều ngữ cảnh, ôn sau một thời gian và thử lại trên bài mới. Dùng kết quả thực hiện nhiệm vụ để quyết định chuyển cấp.
+
+## 2. Bản đồ 38 chương
 
 Mỗi hàng xác định nguyên liệu để biên soạn và bằng chứng học tập. Dùng cùng chủ đề cho bốn kỹ năng. Nhiệm vụ kiểm tra dùng văn bản, audio hoặc dữ kiện mới có yêu cầu tương đương bài đã luyện.
 
@@ -23,14 +36,43 @@ Mỗi hàng xác định nguyên liệu để biên soạn và bằng chứng h�
 
 | Chương | Đọc và nghe | Ngôn ngữ trọng tâm | Viết, nói và bằng chứng cuối chương |
 | --- | --- | --- | --- |
-| A1.1 Làm quen | Đọc thẻ tên và hồ sơ ngắn. Nghe chào hỏi, đánh vần tên và đọc số điện thoại. | *be*, đại từ chủ ngữ, *my/your*, câu hỏi *what/where*, chữ cái và số. | Điền hồ sơ, viết lời giới thiệu ngắn. Giới thiệu rồi hỏi lại tên, quê quán hoặc thông tin liên lạc. |
-| A1.2 Gia đình và người quen | Đọc chú thích ảnh gia đình. Nghe người nói mô tả quan hệ và ngoại hình cơ bản. | *have/has*, sở hữu cách, số nhiều, tính từ miêu tả. | Viết chú thích ảnh. Mô tả một người để người nghe chọn đúng ảnh và trả lời một câu hỏi. |
-| A1.3 Một ngày của tôi | Đọc lịch ngày. Nghe hội thoại về giờ mở cửa và thói quen. | Hiện tại đơn, *do/does*, *at/on*, trạng từ tần suất thông dụng, âm cuối ngôi thứ ba. | Viết lịch đơn giản. Hỏi đáp về một ngày điển hình và xác định một khung giờ chung. |
-| A1.4 Nhà cửa và khu phố | Đọc sơ đồ, biển báo và mô tả căn phòng. Nghe chỉ đường ngắn. | *there is/are*, giới từ vị trí, câu mệnh lệnh, *this/that*. | Viết tin nhắn chỉ vị trí. Hỏi và chỉ đường trên một bản đồ mới. **Mốc giữa cấp.** |
-| A1.5 Mua sắm và ăn uống | Đọc thực đơn, nhãn giá. Nghe gọi món, số lượng và tổng tiền. | *a/an/some*, danh từ đếm được, *how much*, *I’d like*, trọng âm số. | Viết đơn gọi món. Gọi món, hỏi giá và điều chỉnh khi món đã hết. |
-| A1.6 Đi lại | Đọc lịch xe, vé và biển hướng dẫn. Nghe thông báo giờ và điểm đi ngắn. | *from/to*, *when/which*, *can*, cách nói giờ và ngày. | Viết tin nhắn hẹn điểm gặp. Hỏi chuyến xe và xác nhận thời gian, điểm khởi hành. |
-| A1.7 Kế hoạch cuối tuần | Đọc dự báo ngắn và tin nhắn rủ đi chơi. Nghe người khác nói các lựa chọn. | *going to* ở mẫu câu đơn giản, *and/but*, cụm thời gian tương lai. | Viết lời rủ và câu trả lời. Cùng chọn hoạt động và chốt giờ. |
-| A1.8 Ngày đầu ở nơi mới | Đọc chương trình một ngày và biển báo. Nghe hướng dẫn hoặc lời nhắn ngắn. | Tái dùng mẫu hỏi đáp, giờ giấc, chỉ dẫn và lời nhờ lịch sự. | **Cuối A1.** Dùng bộ tình huống mới để điền biểu mẫu, nhắn lịch, hỏi đường và xác nhận thông tin. |
+| A1.1 Làm quen | Đọc thẻ tên và hồ sơ ngắn. Nghe chào hỏi, đánh vần tên và đọc số điện thoại. | *I/you/it, am/is/are, my/your, what/where, from*, dạng rút gọn, chữ và số. Nhận ra *a/an, the, and* trong câu. | Điền hồ sơ, viết lời giới thiệu ngắn. Giới thiệu rồi hỏi lại tên, quê quán hoặc thông tin liên lạc. |
+| A1.2 Gia đình và người quen | Đọc chú thích ảnh gia đình. Nghe người nói mô tả quan hệ và ngoại hình cơ bản. | *he/she/they, his/her, have/has, with*, số nhiều, sở hữu cách và tính từ. Nhận ra *me/him/her*. | Viết chú thích ảnh. Mô tả một người để người nghe chọn đúng ảnh và trả lời một câu hỏi. |
+| A1.3 Một ngày của tôi | Đọc lịch ngày. Nghe hội thoại về giờ mở cửa và thói quen. | *go, get, do, work, eat*. Hiện tại đơn, *do/does, don’t/doesn’t, at/on/in*, tần suất. Đối chiếu *every day* với *now* và *yesterday* qua *I’m working* và *I was at home*. | Viết lịch đơn giản. Hỏi đáp về một ngày điển hình và xác định một khung giờ chung. |
+| A1.4 Nhà cửa và khu phố | Đọc sơ đồ, biển báo và mô tả căn phòng. Nghe chỉ đường ngắn. | *home, room, street, near, next to, to/from, there is/are, this/that*. Chỉ đường và nhờ giúp với *can you…?*. | Viết tin nhắn chỉ vị trí. Hỏi và chỉ đường trên một bản đồ mới. |
+| A1.5 Đồ dùng và quần áo | Đọc mô tả đồ thất lạc. Nghe màu sắc, kích cỡ và chủ sở hữu. | *bag, phone, shirt, colour, size, this/these, a/an/the*. Nhận ra *whose, mine/yours* khi tìm chủ đồ vật. | Viết mô tả, hỏi và xác nhận đúng đồ vật giữa những món gần giống nhau. |
+| A1.6 Sở thích và khả năng | Đọc thông tin câu lạc bộ. Nghe sở thích và việc một người làm được. | *like, want, play, read, watch, can/can’t, like + -ing, and/but*. Nhận ra *I’m reading now*. | Viết lời giới thiệu sở thích, chọn hoạt động phù hợp với khả năng của hai người. |
+| A1.7 Mua sắm và ăn uống | Đọc thực đơn, nhãn giá. Nghe gọi món, số lượng và tổng tiền. | *buy, need, pay, price, food, water, some/any, how much, I’d like*, danh từ đếm được và trọng âm số. | Viết đơn gọi món. Gọi món, hỏi giá và điều chỉnh khi món đã hết. **Mốc giữa cấp** đọc thực đơn, nghe giờ và đường đến quán, chọn món trong ngân sách. |
+| A1.8 Học tập và công việc | Đọc thông báo lớp và tin việc làm ngắn. Nghe người khác kể việc thường làm. | *work, study, start, finish, job, class*. Ôn *do/does*. Đối chiếu *usually work* với *am working now*. | Viết hồ sơ ngắn, hỏi công việc và ghép người với nơi làm việc. |
+| A1.9 Đi lại | Đọc lịch xe, vé và biển hướng dẫn. Nghe thông báo giờ và điểm đi ngắn. | *leave, arrive, stop, train, bus, ticket, from/to, when/which, can*, giờ và ngày. | Viết tin nhắn hẹn điểm gặp. Hỏi chuyến xe và xác nhận thời gian, điểm khởi hành. |
+| A1.10 Điện thoại và lời nhắn | Nghe người gọi nói đang làm gì và nhờ chuyển lời. Đọc tin nhắn để xác nhận người nhận và giờ gọi lại. | *call, tell, ask, wait, now, later, please*. Hiện tại tiếp diễn, *can I, me/you/him/her/them*. | Viết lời nhắn cho đúng người, xin nhắc lại và xác nhận chi tiết. |
+| A1.11 Chuyện đã xảy ra | Đọc và nghe mẩu kể về hôm qua hoặc kỳ nghỉ. Phân biệt hiện tại và quá khứ. | *yesterday, last, was/were, went, had, did*. Nhận ra câu phủ định và câu hỏi với *did*. | Ghi ai đã đi đâu, làm gì và kể lại một việc bằng câu ngắn. |
+| A1.12 Kế hoạch cuối tuần | Đọc dự báo ngắn và tin nhắn rủ đi chơi. Nghe người khác nói các lựa chọn. | *meet, come, free, tomorrow, weekend, going to*, ôn *and/but*. Phân biệt lời rủ với kế hoạch đã chốt. | Viết lời rủ và câu trả lời. Cùng chọn hoạt động và chốt giờ. |
+| A1.13 Cơ thể và cảm giác | Đọc tin báo nghỉ. Nghe người mô tả bộ phận cơ thể, cảm giác và triệu chứng quen thuộc. | *feel, have, hurt, tired, sick, better*. Tái dùng hiện tại và quá khứ khi báo tình trạng. | Viết tin báo nghỉ và nói ngắn gọn mình cảm thấy thế nào. |
+| A1.14 Ngày đầu ở nơi mới | Đọc chương trình một ngày và biển báo. Nghe hướng dẫn hoặc lời nhắn ngắn. | Tổng hợp câu hỏi, giờ, chỉ dẫn, lời nhờ. Phân biệt việc đã xảy ra, đang diễn ra và dự định. | **Cuối A1.** Dùng bộ tình huống mới để điền biểu mẫu, nhắn lịch, hỏi đường và xác nhận thông tin. |
+
+### Ôn nối tiếp trong A1
+
+Xem [bảng từng từ và lịch ôn](./refactor/A1_VOCABULARY.md). Các từ trên là cụm trọng tâm để nhận ra khi đọc và nghe. Dùng ngay từ thông dụng khi gặp trong bài, kể cả khi phần luyện sâu nằm ở chương sau. Mỗi chương chọn hai nhóm, mỗi nhóm 3–5 cụm. Sau 2 và 7 ngày kể từ lần học, che mẫu rồi lấy thông tin từ câu khác hoặc tự dùng cụm. Ghi đúng/tổng trước trợ giúp và lỗi làm đổi nghĩa. Nếu trễ, ôn khi quay lại và ghi ngày thực tế. Lượt ôn đến hạn được tính trong 40 phút ôn đã dự trù cho chương gốc.
+
+Bảng dưới dùng phần vận dụng hoặc kiểm tra trong từng chương để kiểm lại sau khoảng dài hơn. Mốc theo chương và ngày có thể trùng, khi đó ghi một lượt. Nếu sai chi tiết quan trọng, chọn một câu khác cùng mục tiêu cho lần ôn kế tiếp.
+
+| Chương | Kiến thức gọi lại | Bằng chứng hiểu trên dữ kiện khác |
+| --- | --- | --- |
+| 1 | Khảo sát tên, số và lời chào đã biết | Nghe tên và chọn thẻ đúng. |
+| 2 | 1 · tên, đại từ, *be* | Đọc chú thích và chọn người được nhắc tới. |
+| 3 | 1–2 · số, người, *has* | Nghe lịch của hai người, ghi ai làm gì lúc nào. |
+| 4 | 1, 3 · địa chỉ, giờ | Đọc sơ đồ, nghe giờ hẹn và đánh dấu đúng nơi. |
+| 5 | 2, 4 · sở hữu, vị trí | Từ lời mô tả, chọn món đồ, chủ và chỗ để. |
+| 6 | 2–3 · tính từ, thói quen | Ghép người với câu lạc bộ theo sở thích và giờ rảnh. |
+| 7 | 1, 3–6 · số, giờ, đường đi, lựa chọn | Dùng thực đơn và lời hẹn mới để chọn đúng quán, giờ, món và giá. |
+| 8 | 1, 3, 6 · hồ sơ, thói quen, khả năng | Chọn lớp hoặc việc phù hợp với người và khung giờ. |
+| 9 | 3–4, 7 · giờ, vị trí, giá | Ghép vé với điểm đi, giờ và giá sau khi nghe thông báo. |
+| 10 | 1–2, 8–9 · tên, người nhận, việc đang làm, chuyến đi | Ghi lời nhắn đổi giờ cho đúng người. |
+| 11 | 3, 8–10 · thói quen, việc làm, di chuyển | Tách việc thường làm khỏi việc đã xảy ra hôm qua. |
+| 12 | 6–7, 9, 11 · sở thích, giá, đi lại, quá khứ | Đọc hai tin nhắn, tách chuyến cũ khỏi kế hoạch mới và chốt giờ. |
+| 13 | 2, 8, 10–11 · người, công việc, chuyển lời, thời điểm | Nghe tin báo nghỉ, ghi ai nghỉ hôm nay và tình trạng hôm qua. |
+| 14 | 1–13 · tổng hợp | Đọc hồ sơ và lịch mới, nghe thay đổi rồi nhắn lại đúng người, nơi, giờ và việc cần làm. |
 
 ### A2 · Giao dịch quen thuộc và kể lại sự việc
 
@@ -73,7 +115,7 @@ Mỗi hàng xác định nguyên liệu để biên soạn và bằng chứng h�
 
 ## 3. Từ giáo trình đến lịch học cá nhân
 
-Mặc định đề xuất **5 buổi mỗi tuần, 25–35 phút mỗi buổi**, cộng thêm đọc/nghe tự chọn. Cho chỉnh thời lượng, ngày học, trọng tâm và chủ đề. Một chương có thể trải qua nhiều tuần. Lịch hiển thị tiến độ theo ngày thực tế. Khi đổi ngày hoặc đổi múi giờ, buổi đã làm vẫn được tính đúng và bài còn lại có thể dời.
+Mục tiêu cá nhân là **ít nhất 30 phút mỗi ngày**. Có thể dùng buổi lõi, ôn tập hoặc đọc và nghe tự chọn. Người học tự quyết định tốc độ. Ưu tiên đọc hiểu và nghe hiểu, sau đó tăng luyện nói giao tiếp cơ bản. Luyện thi khi có mục tiêu chứng chỉ cụ thể. Cho chỉnh thời lượng, ngày học, trọng tâm và chủ đề. Một chương có thể trải qua nhiều tuần. Lịch hiển thị tiến độ theo ngày thực tế. Khi đổi ngày hoặc đổi múi giờ, buổi đã làm vẫn được tính đúng và bài còn lại có thể dời.
 
 | Buổi | Việc giao trên màn hình Hôm nay | Kết quả cần lưu |
 | --- | --- | --- |
@@ -130,16 +172,16 @@ Ví dụ cùng một chủ đề có thể bắt đầu bằng cảnh hai ngư�
 
 ## 5. Học liệu và điều kiện xuất bản chương
 
-- Dùng bài hiện có khi khớp mục tiêu. Giữ mã bài cũ và liên kết vào chương. Soạn bài gốc để lấp chỗ trống, nhất là nghe hiểu có câu hỏi, viết theo tình huống và hội thoại.
+- Dùng bài hiện có khi khớp mục tiêu. Giữ mã bài cũ và liên kết vào chương. Rà cả giáo trình, bộ bài tập và dịch vụ bên ngoài theo [quy tắc chọn nguồn](./refactor/README.md#chọn-học-liệu-và-dịch-vụ). Chỉ tự soạn phần bắt buộc còn thiếu sau khi rà.
 - Gắn bài British Council theo cấp và kỹ năng bằng liên kết. Giáo trình cho người mới của VOA có thể cung cấp tư liệu A1–A2 sau khi rà độ khó. VOA cho phép dùng nội dung Learning English của họ có ghi nguồn và nêu ngoại lệ với nội dung của hãng tin bên thứ ba. [British Council LearnEnglish](https://learnenglish.britishcouncil.org/free-resources) · [VOA Let's Learn English 1](https://learningenglish.voanews.com/p/5644.html) · [Điều kiện dùng tư liệu VOA](https://learningenglish.voanews.com/p/6861.html)
-- Thêm tài liệu cá nhân theo chủ đề, ví dụ tài liệu phần mềm, email mẫu và bài nói. Mỗi nguồn lưu URL, nhà cung cấp, quyền sử dụng, cấp đề xuất, mục tiêu, thời lượng và việc cần làm. Giữ một bài gốc tương đương cho nhiệm vụ bắt buộc có liên kết ngoài.
+- Thêm tài liệu cá nhân theo chủ đề, ví dụ tài liệu phần mềm, email mẫu và bài nói. Mỗi nguồn lưu URL, nhà cung cấp, quyền sử dụng, cấp đề xuất, mục tiêu, thời lượng và việc cần làm. Chọn một bài có sẵn tương đương làm phương án dự phòng cho nhiệm vụ bắt buộc có liên kết ngoài.
 - Chương có thể xuất bản khi từng buổi có nội dung mở được, đáp án hoặc rubric, phản hồi mẫu, bài kiểm tra với nội dung mới và một lượt ôn. Mốc yêu cầu audio hoặc transcript đã nghe rà, câu hỏi có đáp án rõ, bài viết/nói có ví dụ minh họa rubric và mục tiêu chương được kiểm tra trực tiếp.
 
 ### Nguồn nghe đã khảo sát
 
 - **VOA Let’s Learn English Level 1.** Trong lần rà nguồn trước, ghi nhận 52/52 bài có MP3 riêng ở phần Conversation. Phân loại sơ bộ khoảng 51 bài hội thoại, bài 24 thiên về Anna kể chuyện. Đây là thống kê về hình thức thu âm. Cần nghe rà từng bài trước khi xếp vào giáo án. [Danh sách khóa học](https://learningenglish.voanews.com/p/5644.html)
 - **Bài đã tích hợp vào Hôm nay.** “Hello, I’m Anna!” dùng MP3 hội thoại gốc khoảng 48 giây và lời thoại VOA. LingoMe căn thời gian từng câu và thêm bản dịch Việt. [Bài gốc](https://learningenglish.voanews.com/a/lets-learn-english-lesson-2-hello/3113733.html) · [Phụ đề trong app](../src/pages/listening/podcast/content/voa-hello-im-anna.json)
-- **Mở rộng chủ đề.** Ưu tiên giọng người thật kèm lời thoại có thể đối chiếu. Khi thiếu bản thu phù hợp, có thể biên soạn kịch bản theo cấp độ và dùng giọng tổng hợp có nhãn. Với chủ đề khám phá kiểu Oddly Normal, giữ câu hỏi thú vị cho người trưởng thành, dùng ngôn ngữ vừa sức và lưu nguồn kiến thức.
+- **Mở rộng chủ đề.** Ưu tiên giọng người thật kèm lời thoại có thể đối chiếu. Nếu chưa có bản thu, tìm nguồn khác hoặc đổi chủ đề tự chọn. Chỉ tạo audio khi bắt buộc, ưu tiên kịch bản có sẵn được phép dùng và ghi nhãn giọng tổng hợp. Với chủ đề khám phá kiểu Oddly Normal, giữ câu hỏi thú vị cho người trưởng thành, dùng ngôn ngữ vừa sức và lưu nguồn kiến thức.
 
 ## 6. Triển khai trên app
 
@@ -151,4 +193,4 @@ Thư viện nghe tự chọn hiện nằm ở **Listening → Nghe theo chủ đ
 
 Khi thêm bài vào danh mục, ghi `audioType` theo cách tạo audio. Dùng `human-dialogue` cho **Hội thoại thu âm**, `human-narration` cho **Người thật đọc** như truyện kể hoặc bài viết đọc thành tiếng, và `synthetic` cho **Giọng tổng hợp** kể cả khi kịch bản có nhiều vai. Với audio từ nguồn ngoài, ghi `sourceName` và liên kết `source` đến bài gốc.
 
-Để thêm một bài, đặt MP3 trong [thư mục audio](../public/listening/a1/), thêm thông tin bài vào [danh mục](../src/pages/listening/podcast/catalog.json) và tạo tệp JSON cùng ID theo [mẫu lời thoại](../src/pages/listening/podcast/content/the-little-red-key.json). Mỗi câu có `start` và `end` tính bằng giây trên file audio gốc, cùng hai dòng `en` và `vi`. Xếp câu theo thời gian, giữ mốc của các câu liền nhau khớp nhau và đặt kết thúc của câu cuối gần thời lượng file. Mục `glossary` lưu nghĩa tiếng Việt theo ngữ cảnh cho các từ và cụm cần tra. App tải lời thoại của bài đang mở, nên các bài khác có thể dài hơn và được thêm mà không sửa trình phát.
+Với bài chỉ liên kết, dùng URL nguồn trong giáo án. Khi cần đưa bài vào trình phát và có quyền lưu nội dung, đặt MP3 trong [thư mục audio](../public/listening/a1/), thêm thông tin bài vào [danh mục](../src/pages/listening/podcast/catalog.json) và tạo tệp JSON cùng ID theo [mẫu lời thoại](../src/pages/listening/podcast/content/the-little-red-key.json). Mỗi câu có `start` và `end` tính bằng giây trên file audio gốc, cùng hai dòng `en` và `vi`. Xếp câu theo thời gian, giữ mốc của các câu liền nhau khớp nhau và đặt kết thúc của câu cuối gần thời lượng file. Mục `glossary` lưu nghĩa tiếng Việt theo ngữ cảnh cho các từ và cụm cần tra. App tải lời thoại của bài đang mở, nên các bài khác có thể dài hơn và được thêm mà không sửa trình phát.

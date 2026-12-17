@@ -13,7 +13,7 @@ export const Card: FC<CardProps> = ({
   className = '',
   ...props
 }) => {
-  const baseStyles = 'bg-white dark:bg-gray-900 rounded-2xl shadow-sm overflow-hidden';
+  const baseStyles = 'bg-surface rounded-panel min-w-0';
 
   const paddings = {
     none: '',
@@ -25,8 +25,8 @@ export const Card: FC<CardProps> = ({
   const classes = cn(
     baseStyles,
     paddings[padding],
-    hoverable && 'transition-all hover:shadow-md hover:border-blue-200 dark:hover:border-gray-700 cursor-pointer',
-    className
+    hoverable && 'transition-shadow hover:shadow-md cursor-pointer',
+    className,
   );
 
   return (

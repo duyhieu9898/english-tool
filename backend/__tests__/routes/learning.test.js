@@ -1,7 +1,6 @@
 import { afterAll, beforeAll, beforeEach, expect, test, vi } from 'vitest';
-import request from 'supertest';
 import app from '../../server.js';
-import { clearTestDB, closeTestDB, connectTestDB } from '../utils/dbSetup.js';
+import { authenticatedAgent, clearTestDB, closeTestDB, connectTestDB } from '../utils/dbSetup.js';
 
 const correct = { hometown: 'small-town', apartment: 'c2', roommate: 'marsha' };
 const firstId = '16da789a-1849-4c80-b213-99bc33528a11';
@@ -12,7 +11,7 @@ beforeEach(clearTestDB);
 afterAll(closeTestDB);
 
 test('assigns one task per local study day and keeps an older task accessible', async () => {
-  const browser = request.agent(app);
+  const browser = authenticatedAgent(app);
   const clock = vi.spyOn(Date, 'now').mockReturnValue(Date.parse('2026-12-14T16:59:59Z'));
   try {
     const first = await browser.post('/learning/today').expect(200);
@@ -34,7 +33,7 @@ test('assigns one task per local study day and keeps an older task accessible', 
 });
 
 test('grades a submission once, persists the answers and keeps the first result when practicing again', async () => {
-  const browser = request.agent(app);
+  const browser = authenticatedAgent(app);
   const { body: { task } } = await browser.post('/learning/today').expect(200);
   const path = `/learning/tasks/${task.id}/attempts`;
   await browser.put(`${path}/${firstId}`).send({ answers: { hometown: 'large-city' } }).expect(400);
@@ -49,6 +48,9 @@ test('grades a submission once, persists the answers and keeps the first result 
   await browser.put(`${path}/${firstId}`).send({ answers: correct }).expect(200, first.body);
   await browser.put(`${path}/${retryId}`).send({ answers: correct }).expect(200);
 
+  const trials = "/learning/curriculum/trials";
+  expect((await browser.get(trials).expect(200)).body.legacyTaskId).toBe(task.id);
+  await authenticatedAgent(app).get(trials).expect(200, { units: [] });
   const saved = await browser.get(`/learning/tasks/${task.id}`).expect(200);
   expect(saved.body.attempts.map(({ id, score }) => [id, score])).toEqual([[firstId, 2], [retryId, 3]]);
   expect(saved.body.attempts[0].results.apartment).toMatchObject({ correctOptionId: 'c2' });
@@ -56,8 +58,8 @@ test('grades a submission once, persists the answers and keeps the first result 
 });
 
 test('keeps results private to their browser profile', async () => {
-  const owner = request.agent(app);
-  const other = request.agent(app);
+  const owner = authenticatedAgent(app);
+  const other = authenticatedAgent(app);
   const { body: { task } } = await owner.post('/learning/today').expect(200);
   const path = `/learning/tasks/${task.id}`;
   await owner.put(`${path}/attempts/${firstId}`).send({ answers: correct }).expect(200);
@@ -67,7 +69,7 @@ test('keeps results private to their browser profile', async () => {
 });
 
 test('preserves the browser pilot date and imports its result only once', async () => {
-  const browser = request.agent(app);
+  const browser = authenticatedAgent(app);
   const legacyAttempt = { answers: [1, 0, 0], submittedAt: '2026-12-14T16:00:00.000Z', revision: 1 };
   const first = await browser.post('/learning/today').send({ legacyAttempt }).expect(200);
   expect(first.body.legacyTaskId).toBeTruthy();
@@ -79,7 +81,7 @@ test('preserves the browser pilot date and imports its result only once', async 
 });
 
 test('keeps the same curriculum unit across missed days, then allows an explicit second unit on the same day', async () => {
-  const browser = request.agent(app);
+  const browser = authenticatedAgent(app);
   const clock = vi.spyOn(Date, 'now').mockReturnValue(Date.parse('2026-12-14T03:00:00Z'));
   try {
     const { body: plan } = await browser.post('/learning/plan').expect(200);
@@ -127,7 +129,7 @@ test('keeps the same curriculum unit across missed days, then allows an explicit
 });
 
 test('shows a rest day and provides access to the previous server pilot result', async () => {
-  const browser = request.agent(app);
+  const browser = authenticatedAgent(app);
   const clock = vi.spyOn(Date, 'now').mockReturnValue(Date.parse('2026-12-20T03:00:00Z'));
   try {
     const { body: { task } } = await browser.post('/learning/today').expect(200);

@@ -1,9 +1,9 @@
 import { Badge } from '@/components/ui/Badge';
 
 const labels = new Map<string, { text: string; color: 'teal' | 'blue' | 'yellow' }>([
-  ['human-dialogue', { text: 'Hội thoại thu âm', color: 'teal' }],
-  ['human-narration', { text: 'Người thật đọc', color: 'blue' }],
-  ['synthetic', { text: 'Giọng tổng hợp', color: 'yellow' }],
+  ['human-dialogue', { text: 'Recorded conversation', color: 'teal' }],
+  ['human-narration', { text: 'Human narration', color: 'blue' }],
+  ['synthetic', { text: 'Synthetic speech', color: 'yellow' }],
 ]);
 
 export function AudioTypeBadge({ audioType }: { audioType?: string }) {

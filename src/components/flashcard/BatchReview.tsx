@@ -1,5 +1,6 @@
+import { load, store } from '@/pages/library/storage';
 import React, { useState, useEffect, useRef } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
+import { m as motion, AnimatePresence } from 'framer-motion';
 import { VocabWord } from '../../types';
 import { useTTS } from '../../hooks/useTTS';
 import { useKeyboard } from '../../hooks/useKeyboard';
@@ -23,14 +24,38 @@ export const BatchReview: React.FC<BatchReviewProps> = ({
   lessonId,
   soundEnabled = true,
 }) => {
-  const [queue, setQueue] = useState<VocabWord[]>(() => {
-    return [...words].sort(() => Math.random() - 0.5);
+  const draftKey = 'vocab.practice.' + lessonId;
+  const signature = JSON.stringify(words.map((w) => w.term));
+  const [draft] = useState(() => {
+    if (!lessonId) return null;
+    const saved = load<{
+      signature: string;
+      terms: string[];
+      currentIndex: number;
+      inputValue: string;
+      showError: boolean;
+    } | null>(draftKey, null);
+    if (!saved || saved.signature !== signature || !Array.isArray(saved.terms)) return null;
+    const queue = saved.terms.map((t) => words.find((w) => w.term === t));
+    if (queue.every((w) => !!w) && queue[saved.currentIndex]) return { ...saved, queue };
+    return null;
   });
-
-  const [currentIndex, setCurrentIndex] = useState(0);
-  const [inputValue, setInputValue] = useState('');
-  const [showError, setShowError] = useState(false);
-  const [retryCount, setRetryCount] = useState<Record<string, number>>({});
+  const [queue, setQueue] = useState<VocabWord[]>(
+    () => draft?.queue ?? [...words].sort(() => Math.random() - 0.5),
+  );
+  const [currentIndex, setCurrentIndex] = useState(draft?.currentIndex ?? 0);
+  const [inputValue, setInputValue] = useState(draft?.inputValue ?? '');
+  const [showError, setShowError] = useState(draft?.showError ?? false);
+  useEffect(() => {
+    if (lessonId)
+      store(draftKey, {
+        signature,
+        terms: queue.map((w) => w.term),
+        currentIndex,
+        inputValue,
+        showError,
+      });
+  }, [lessonId, draftKey, signature, queue, currentIndex, inputValue, showError]);
 
   const inputRef = useRef<HTMLInputElement>(null);
   const { speak } = useTTS();
@@ -64,9 +89,6 @@ export const BatchReview: React.FC<BatchReviewProps> = ({
       setShowError(true);
       speak(currentWord.term);
 
-      const fails = (retryCount[currentWord.term] || 0) + 1;
-      setRetryCount((prev) => ({ ...prev, [currentWord.term]: fails }));
-
       // Always add back to queue so user eventually gets it right
       setQueue((prev) => [...prev, currentWord]);
     }
@@ -79,7 +101,6 @@ export const BatchReview: React.FC<BatchReviewProps> = ({
       else handleSubmit();
     },
   });
-
 
   const handleNextAfterError = () => {
     setShowError(false);
@@ -105,47 +126,47 @@ export const BatchReview: React.FC<BatchReviewProps> = ({
           transition={{ duration: 0.2 }}
           className="w-full flex md:min-h-[300px] flex-col items-center justify-center text-center relative"
         >
-          <div className="text-gray-500 font-black text-sm uppercase tracking-widest flex items-center justify-center gap-2 mb-6">
-            <Sparkles className="w-4 h-4" /> TYPE TRANSLATION
+          <div className="text-muted font-black text-sm uppercase tracking-widest flex items-center justify-center gap-2 mb-6">
+            <Sparkles className="w-4 h-4" /> Type the English word
           </div>
 
-         <div className='mb-6'>
-           {lessonId ? (
-             <LessonMeaning term={currentWord.term} lessonId={lessonId} />
-           ) : (
-             <>
-               <h2 className="text-2xl md:text-3xl font-black text-black dark:text-white leading-tight capitalize">
-                 {currentWord.meaning || 'Mystery Word'}
-               </h2>
-               <span className="text-blue-600 dark:text-blue-400 font-bold uppercase tracking-wider mb-10">
-                 {currentWord.modifiers || 'noun'}
-               </span>
-             </>
-           )}
-         </div>
+          <div className="mb-6">
+            {lessonId ? (
+              <LessonMeaning term={currentWord.term} lessonId={lessonId} />
+            ) : (
+              <>
+                <h2 className="text-2xl md:text-3xl font-black text-ink leading-tight capitalize">
+                  {currentWord.meaning || 'Mystery Word'}
+                </h2>
+                <span className="text-accent font-bold uppercase tracking-wider mb-10">
+                  {currentWord.modifiers || 'noun'}
+                </span>
+              </>
+            )}
+          </div>
 
           {showError ? (
             <div className="w-full animate-shake flex flex-col items-center">
-              <div 
+              <div
                 data-testid="e2e-feedback-status"
-                className="text-red-500 font-black text-2xl uppercase tracking-wide mb-2"
+                className="text-danger font-black text-2xl uppercase tracking-wide mb-2"
               >
-                Incorrect!
+                Needs review
               </div>
-              <div className="text-4xl md:text-5xl font-black text-black dark:text-white lowercase mb-8">
+              <div className="text-4xl md:text-5xl font-black text-ink lowercase mb-8">
                 {currentWord.term}
               </div>
               <Button
                 data-testid="e2e-feedback-action-btn"
                 variant="black"
-                size="lg"
+                size="md"
                 fullWidth
                 onClick={handleNextAfterError}
               >
                 Got it <ArrowRight className="w-6 h-6 stroke-3 ml-2" />
               </Button>
-              <div className="text-xs font-bold text-gray-500 mt-4 uppercase">
-                Press Enter to continue
+              <div className="text-xs font-bold text-muted mt-4 uppercase">
+                Nhấn Enter để tiếp tục
               </div>
             </div>
           ) : (
@@ -156,12 +177,14 @@ export const BatchReview: React.FC<BatchReviewProps> = ({
                 autoFocus
                 value={inputValue}
                 onChange={(e) => setInputValue(e.target.value)}
-                placeholder="Enter word"
-                aria-label="Enter translation"
-                variant="blue"
+                placeholder="Type the word"
+                aria-label="English word"
                 size="md"
-                className="mb-8"
+                className="mb-4 max-w-sm"
               />
+              <Button fullWidth disabled={!inputValue.trim()} onClick={handleSubmit}>
+                Check
+              </Button>
             </div>
           )}
 

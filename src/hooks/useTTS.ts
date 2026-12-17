@@ -6,6 +6,18 @@ const API_BASE_URL = (import.meta.env.VITE_API_BASE_URL as string) || '/api';
 let cachedVoice: SpeechSynthesisVoice | null = null;
 let currentAudio: HTMLAudioElement | null = null;
 let speakRequestId = 0;
+let objectUrl: string | undefined;
+
+function clearAudio() {
+  if (currentAudio) {
+    currentAudio.pause();
+    currentAudio = null;
+  }
+  if (objectUrl) {
+    URL.revokeObjectURL(objectUrl);
+    objectUrl = undefined;
+  }
+}
 
 function getEnglishVoice(): SpeechSynthesisVoice | null {
   if (cachedVoice) return cachedVoice;
@@ -45,31 +57,40 @@ export function useTTS() {
     const rate = options?.rate ?? 0.9;
     const requestId = ++speakRequestId;
 
-    if (currentAudio) {
-      currentAudio.pause();
-      currentAudio.currentTime = 0;
-      currentAudio = null;
-    }
+    clearAudio();
     if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
       window.speechSynthesis.cancel();
     }
 
     const url = `${API_BASE_URL}/tts?text=${encodeURIComponent(trimmed)}&rate=${rate}`;
-    const audio = new Audio(url);
-    currentAudio = audio;
-
-    audio.onerror = () => {
+    const fallback = () => {
       if (speakRequestId === requestId) {
+        clearAudio();
         speakWithBrowser(trimmed, rate);
       }
     };
+    const play = (source: string) => {
+      const audio = new Audio(source);
+      currentAudio = audio;
+      audio.onended = () => {
+        if (currentAudio === audio) clearAudio();
+      };
+      audio.onerror = () => {
+        if (currentAudio === audio) fallback();
+      };
+      void audio.play().catch(() => {
+        if (currentAudio === audio) fallback();
+      });
+    };
 
-    audio.play().catch(() => {
-      if (speakRequestId === requestId) {
-        speakWithBrowser(trimmed, rate);
-      }
-    });
+    play(url);
   }, []);
 
   return { speak };
+}
+
+export function stopSpeech() {
+  speakRequestId++;
+  clearAudio();
+  window.speechSynthesis?.cancel();
 }

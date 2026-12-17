@@ -1,0 +1,225 @@
+﻿Chính,ID,Từ,Loại,Nghĩa hoặc lưu ý,Chương cũ,Gặp sớm,Học,Bài Học,Dạng Học,Buổi học,Ôn 1,Bài Ôn 1,Dạng Ôn 1,Buổi ôn 1,Ôn 2,Bài Ôn 2,Dạng Ôn 2,Buổi ôn 2,Số bài,Buổi luyện trực tiếp,Cụm gợi ý khi thiếu nguồn
+1,44-16,the,definite article,"cái, con, người, những (mạo từ xác định, dùng trước danh từ đã được xác định hoặc duy nhất)",1,,1,B11,the,3,2,E12,the,6,4,R18,the,1,3,,
+1,44-23,you,pronoun,"bạn, anh, chị, ông, bà",1,,1,V1,you,1,2,V12,you,4,4,B4,you,11,3,,
+1,44-6,i,pronoun,"tôi, mình (đại từ nhân xưng ngôi thứ nhất số ít)",1,,1,V1,i,1,2,R27,i,3,3,R1,i,5,3,,
+1,10-8,of,preposition,cụm số lượng + of,1,,1,G01,of,5,2,E12,of,6,6,E20,of,8,3,,
+1,29-2,and,conjunction,và,1,,1,L01.2,and,9,2,R27,and,3,3,R1,and,5,3,,
+1,10-11,to,"infinitive marker, preposition","to + động từ, R3 dùng asks me to open",1,,1,V1,to,1,2,R27,to,3,13,R3,to,3,3,,
+1,44-1,a,indefinite article,một (dùng trước danh từ số ít đếm được bắt đầu bằng phụ âm),1,,1,B37,a,4,2,R27,a,3,4,R18,a,1,3,,
+1,10-5,in,"adverb, preposition","ở trong, vào trong (chỉ vị trí hoặc trạng thái); trong, ở trong (chỉ vị trí, thời gian, trạng thái)",1,,1,L01.3,in,7,2,L02.2,in,2,3,R1,in,5,3,,
+1,44-7,it,pronoun,"nó, cái đó, điều đó",1,,1,E2,it,5,2,E12,it,6,4,R18,it,1,3,,
+1,44-20,this,"determiner, pronoun","này (chỉ vật ở gần, số ít); cái này, người này",1,,1,B11,this,3,2,B34,this,1,5,E17,this,9,3,,
+1,29-13,what,"determiner, pronoun","cái gì, điều gì (dùng để hỏi); cái gì, điều gì (dùng để hỏi hoặc chỉ sự vật, sự việc)",1,,1,L01.1,what,4,2,E12,what,6,9,E15,what,7,3,,
+1,44-9,me,pronoun,"tôi, mình (tân ngữ của 'I')",1,,1,B11,me,3,2,L02.1,me,5,4,B4,me,11,3,,
+1,38-1,be,"verb, auxiliary verb","là, thì, ở; đang (dùng để tạo thì tiếp diễn); bị, được (dùng để tạo thể bị động)",1,,1,T01,is,9,2,R27,is,3,4,B25,is,5,3,,
+1,44-10,my,determiner,của tôi,1,,1,V1,my,1,2,R27,my,3,4,R18,my,1,3,,
+1,10-4,from,preposition,"từ, từ đâu",1,,1,V2,from,6,2,B34,from,1,3,B33,from,7,3,,
+1,44-24,your,determiner,của bạn/các bạn/ông/bà/anh/chị,1,,1,B37,your,4,2,E12,your,6,5,E17,your,9,3,,
+1,30-7,no,exclamation,"không (biểu thị sự từ chối, phản đối)",1,,1,E2,no,5,2,E12,no,6,3,E5,no,2,3,,
+1,11-17,like,verb,"thích, yêu thích",1,,1,G01,like,5,2,L02.3,like,9,3,E5,like,2,3,,
+1,41-13,one,number,"đếm một, làm quen từ chương 1",1,,1,,,,11,L11.2,one,7,13,B29,one,7,2,7,one
+1,9-12,right,adjective,xác nhận đúng,1,,1,B37,right,4,4,V6,right,10,7,B6,right,13,3,,
+1,6-7,now,adverb,"bây giờ, hiện tại",1,,1,L01.3,now,7,3,L03.2,now,4,9,B13,now,10,3,,
+1,29-6,how,adverb,"thế nào, bằng cách nào",1,,1,B11,how,3,2,B34,how,1,7,B7,how,2,3,,
+1,9-5,good,adjective,"tốt, giỏi, hay",1,,1,,,,2,L02.3,good,9,6,E19,good,5,2,3,a good friend
+1,29-17,who,pronoun,ai; người mà,1,,1,V2,who,6,2,V12,who,4,10,E10,who,2,3,,
+1,30-15,yes,exclamation,"vâng, có, phải rồi (biểu thị sự đồng ý)",1,,1,E2,yes,5,2,V12,yes,4,3,E5,yes,2,3,,
+1,29-15,where,"conjunction, adverb","nơi mà, chỗ mà (dùng để nối hai mệnh đề, chỉ địa điểm); ở đâu, nơi nào (dùng để hỏi hoặc chỉ địa điểm)",1,,1,L01.2,where,9,2,B34,where,1,4,B4,where,11,3,,
+1,51-18,name,"verb, noun","đặt tên, gọi tên; tên gọi, danh xưng",1,,1,L01.1,name,4,2,R27,name,3,4,R18,name,1,3,,
+1,41-25,two,number,hai,1,,1,L01.3,two,7,2,E12,two,6,11,L11.2,two,7,3,,
+1,30-10,please,exclamation,"làm ơn, xin vui lòng",1,,1,B11,please,3,4,B4,please,11,7,B3,please,11,3,,
+1,30-11,thank,verb,"cảm ơn, tạ ơn",1,,1,V2,thank,6,4,B4,thank,11,7,B7,thank,2,3,,
+1,7-1,again,adverb,"lại, lần nữa",1,,1,V1,again,1,6,L06.3,again,7,10,B9,again,5,3,,
+1,30-12,thanks,"exclamation, noun","cảm ơn!; lời cảm ơn, sự cảm tạ",1,,1,L01.3,thanks,7,2,B34,thanks,1,4,B4,thanks,11,3,,
+1,41-22,three,number,ba (số 3),1,,1,,,,4,R18,three,1,7,E25,three,6,2,7,three
+1,7-10,meet,verb,gặp gỡ,1,,1,V2,meet,6,2,B34,meet,1,3,B33,meet,7,3,,
+1,41-7,five,number,số năm,1,,1,,,,4,E16,five,9,7,E25,five,6,2,7,five
+1,41-8,four,number,bốn,1,,1,,,,4,B25,four,5,7,B3,four,11,2,7,four
+1,41-17,six,number,số sáu,1,,1,,,,4,B4,six,11,7,B3,six,11,2,7,six
+1,41-19,ten,number,số mười,1,,1,,,,3,E8,ten,8,8,E6,ten,3,2,7,ten
+1,41-15,seven,number,số bảy,1,,1,,,,7,B3,seven,11,9,E15,seven,7,2,7,seven
+1,41-1,eight,number,số tám,1,,1,,,,7,B3,eight,11,9,E15,eight,7,2,7,eight
+1,41-11,nine,number,số chín,1,,1,,,,7,B3,nine,11,9,E15,nine,7,2,7,nine
+1,3-17,music,noun,âm nhạc,6,,1,,,,4,B4,music,11,6,L06.1,music,1,2,6,I like music
+1,34-4,information,noun,"thông tin, tin tức",14,,1,,,,10,B2,information,4,14,B8,information,7,2,1,personal information
+1,Thêm,excuse,,excuse me,1,,1,L01.3,excuse,7,4,B4,excuse,11,7,B7,excuse,2,3,,
+1,Thêm,english,,English,1,,1,B11,english,3,3,R1,english,5,8,L08.2,english,5,3,,
+2,11-14,know,verb,"biết, hiểu",1,,2,L02.3,know,9,5,E17,know,9,6,L06.2,know,3,3,,
+2,11-19,need,verb,"cần, cần phải",1,,2,L02.3,need,9,4,B4,need,11,7,L07.2,need,7,3,,
+2,10-12,with,preposition,"với, cùng với",2,,2,R27,with,3,3,R1,with,5,4,R18,with,1,3,,
+2,44-22,we,pronoun,"chúng tôi, chúng ta",2,,2,R27,we,3,3,L03.3,we,6,8,L08.2,we,5,3,,
+2,44-2,he,pronoun,"anh ấy, ông ấy, nó (chỉ người nam)",2,,2,R27,he,3,8,E6,he,3,10,E10,he,2,3,,
+2,38-6,have,verb,"sở hữu, có",2,,2,R27,have,3,3,R1,have,5,4,R18,have,1,3,,
+2,28-13,so,adverb,"rất, quá",2,,2,E12,so,6,4,L04.3,so,7,11,E22,so,1,3,,
+2,44-19,they,pronoun,"họ, chúng",2,,2,V12,they,4,4,L04.3,they,7,5,E17,they,9,3,,
+2,44-12,our,determiner,của chúng tôi/chúng ta,2,,2,,,,4,G04,our,2,5,E17,our,9,2,1,our friend
+2,44-14,she,pronoun,"cô ấy, bà ấy, chị ấy (đại từ nhân xưng ngôi thứ ba số ít, giống cái)",2,,2,R27,she,3,5,DCA05,she,11,8,E6,she,3,3,,
+2,44-3,her,"determiner, pronoun",của cô ấy,2,,2,R27,her,3,5,E17,her,9,8,L08.1,her,1,3,,
+2,44-5,his,determiner,"của anh ấy, của ông ấy (dùng trước danh từ)",2,,2,R27,his,3,5,E17,his,9,8,G08,his,2,3,,
+2,17-21,think,verb,"nghĩ, suy nghĩ, cho rằng",2,,2,E12,think,6,4,L04.3,think,7,10,B9,think,5,3,,
+2,29-3,as,preposition,"như là, với tư cách là",3,,2,,,,4,B25,as,5,6,L06.3,as,7,2,3,work as a doctor
+2,2-8,get,verb,lấy được thứ muốn,3,,2,L02.3,get,9,4,L04.4,get,3,6,G06,got,2,3,,
+2,17-10,feel,verb,cảm thấy,3,,2,V12,feel,4,6,L06.2,feel,3,13,R3,feel,3,3,,
+2,53-10,play,verb,chơi; đóng (vai); phát (nhạc),6,,2,R27,play,3,3,E8,play,8,6,E19,play,5,3,,
+2,48-18,teacher,noun,"giáo viên, thầy giáo, cô giáo",8,,2,R27,teacher,3,8,L08.2,teacher,5,14,L14.1,teacher,1,3,,
+2,34-17,story,noun,câu chuyện,11,,2,E12,story,6,,,,,,,,,1,,
+3,29-9,or,conjunction,"hoặc, hay",1,,3,E8,or,8,7,B6,or,13,12,L12.1,or,1,3,,
+3,7-21,tell,verb,"kể, nói, bảo",1,,3,L03.2,telling,4,9,L09.3,tell,4,13,R3,tell,3,3,,
+3,7-14,say,verb,B9 yêu cầu nhắc lại,1,,3,L03.2,say,4,8,V8,say,7,10,B9,say,5,3,,
+3,17-19,sorry,"adjective, exclamation","xin lỗi, hối tiếc, đáng tiếc",1,,3,E8,sorry,8,4,B4,sorry,11,7,B3,sorry,11,3,,
+3,7-4,ask,verb,"hỏi, yêu cầu",1,,3,,,,8,L08.2,ask,5,12,B10,ask,10,2,2,ask a question
+3,48-20,write,verb,viết,1,,3,B22,writing,9,6,E19,write,5,14,B18,write,9,3,,
+3,48-15,student,noun,"học sinh, sinh viên",1,,3,R1,student,5,8,E6,student,3,11,L11.1,student,2,3,,
+3,31-22,see,verb,"nhìn, thấy",2,,3,L03.3,see,6,7,R6,see,1,9,R17,see,2,3,,
+3,29-12,that,"conjunction, pronoun","mệnh đề sau awesome, chỉ nhận diện",3,,3,B33,that,7,5,L05.3,that,7,7,E24,that,12,3,,
+3,28-6,not,adverb,không (dùng để phủ định),3,,3,E5,not,2,4,E16,not,9,5,E17,not,9,3,,
+3,10-1,at,preposition,"tại, ở",3,,3,R1,at,5,9,E15,at,7,14,B8,at,7,3,,
+3,38-5,do,"verb, auxiliary verb","làm, thực hiện; (trợ động từ dùng để đặt câu hỏi, phủ định hoặc nhấn mạnh)",3,,3,E5,do,2,6,E19,do,5,8,E4,do,2,3,,
+3,51-15,home,"noun, adverb","nhà, mái ấm; về nhà, tại nhà",3,,3,R1,home,5,4,R18,home,1,10,L10.1,home,1,3,,
+3,29-4,but,conjunction,"nhưng, mà",3,,3,E5,but,2,4,R18,but,1,7,B3,but,11,3,,
+3,29-10,so,conjunction,kết quả,3,,3,E5,so,2,6,E20,so,8,10,B2,so,4,3,,
+3,57-4,go,verb,"đi, di chuyển",3,,3,R1,go,5,4,L04.4,go,3,9,R17,go,2,3,,
+3,6-10,time,noun,hỏi giờ,3,,3,B33,time,7,7,B3,time,11,9,E15,time,7,3,,
+3,51-5,come,verb,"đến, tới",3,,3,L03.2,come,4,8,V8,come,7,12,E13,come,3,3,,
+3,29-14,when,"adverb, conjunction, pronoun","khi nào; lúc nào, thời điểm nào",3,,3,E8,when,8,9,E15,when,7,12,B15,when,9,3,,
+3,29-18,why,adverb,"tại sao, vì sao",3,,3,L03.2,why,4,5,V4,why,1,10,B9,why,5,3,,
+3,5-4,day,noun,ngày,3,,3,B22,day,9,8,E4,day,2,9,R17,day,2,3,,
+3,60-13,work,"noun, verb",làm việc,3,,3,E8,work,8,8,E4,work,2,10,DCA10,work,12,3,,
+3,55-1,after,preposition,"sau (một thời điểm, sự kiện)",3,,3,B33,after,7,8,E6,after,3,12,B15,after,9,3,,
+3,48-13,school,noun,trường học,3,,3,R1,school,5,4,E16,school,9,9,R17,school,2,3,,
+3,6-11,today,"adverb, noun",hôm nay; ngày hôm nay (danh từ),3,,3,L03.4,today,5,7,G07,today,10,13,R3,today,3,3,,
+3,2-18,start,verb,bắt đầu,3,,3,R1,starts,5,9,E15,starts,7,13,L13.2,start,4,3,,
+3,28-7,often,adverb,"thường, hay",3,,3,L03.3,often,6,6,E20,often,8,10,L10.1,often,1,3,,
+3,24-16,eat,verb,ăn,3,,3,R1,eat,5,6,E20,eat,8,7,R11,eat,4,3,,
+3,48-16,study,"noun, verb","sự học, việc học, nghiên cứu",3,,3,R1,study,5,7,L07.2,study,7,8,E6,studies,3,3,,
+3,38-7,have to,modal verb,phải (có nghĩa vụ),3,,3,L03.2,have to,4,6,L06.4,have to,8,9,L09.2,have to,8,3,,
+3,6-8,o'clock,adverb,giờ (dùng để chỉ giờ đúng),3,,3,R1,o'clock,5,7,B3,o'clock,11,9,E15,o'clock,7,3,,
+3,3-25,watch,verb,xem,6,,3,R1,watch,5,4,R18,watch,1,12,L12.1,watch,1,3,,
+4,33-7,no,determiner,"không có, E13 dùng no school",1,,4,B25,no,5,10,L10.2,no,5,12,E13,no,3,3,,
+4,7-9,listen,verb,nghe nhạc,1,,4,B4,listen,11,6,G06,listening,2,12,B10,listen,10,3,,
+4,10-9,on,"preposition, adverb","trên bàn, trên tầng",3,,4,E16,on,9,10,E10,on,2,11,L11.2,on,7,3,,
+4,29-8,if,conjunction,"nếu, nếu mà",3,,4,B4,if,11,8,L08.2,if,5,14,B18,if,9,3,,
+4,11-25,want,verb,"muốn, mong muốn",3,,4,B4,want,11,7,R6,want,1,9,E15,want,7,3,,
+4,2-19,take,verb,"lấy, mang",3,,4,B4,take,11,7,R11,take,4,8,E4,take,2,3,,
+4,16-2,before,preposition,trước một thời điểm hoặc sự việc,3,,4,,,,14,B27,before,8,,,,,1,3,before lunch
+4,38-2,can,modal verb,có thể (khả năng),4,,4,B4,can,11,6,E19,can,5,7,B7,can,2,3,,
+4,45-7,here,adverb,"ở đây, tại đây",4,,4,B4,here,11,5,V4,here,1,8,V8,here,7,3,,
+4,14-11,right,"noun, adverb","bên phải, cần cập nhật nghĩa gốc",4,,4,B4,right,11,6,L06.3,right,7,8,V8,right,7,3,,
+4,7-7,help,"noun, verb","Sự giúp đỡ, sự hỗ trợ; Giúp đỡ, hỗ trợ",4,,4,B4,help,11,7,B7,help,2,10,B2,help,4,3,,
+4,32-12,house,noun,"nhà, căn nhà",4,,4,R18,house,1,9,R17,house,2,12,L12.2,house,2,3,,
+4,32-16,room,noun,"Phòng, buồng.",4,,4,R18,room,1,5,E17,room,9,11,L11.1,room,2,3,,
+4,32-8,door,noun,next door chưa đủ,4,,4,,,,7,E24,door,12,10,L10.3,door,9,2,1,open the door
+4,45-6,far,adverb,"xa, rất nhiều (về khoảng cách hoặc mức độ)",4,,4,E16,far,9,6,E20,far,8,8,L08.2,far,5,3,,
+4,27-11,street,noun,đường phố,4,,4,L04.4,street,3,9,L09.4,street,5,12,L12.3,street,6,3,,
+4,45-11,near,"adjective, adverb, preposition","gần; gần, ở gần (chỉ vị trí); gần (chỉ mối quan hệ không gian)",4,,4,E16,near,9,6,E20,near,8,9,R17,near,2,3,,
+4,50-10,shop,"noun, verb","cửa hàng, tiệm; mua sắm",4,,4,B25,shops,5,7,R6,shop,1,8,E4,shop,2,3,,
+4,14-6,next to,preposition,"bên cạnh, kế bên",4,,4,E16,next to,9,5,E17,next to,9,9,R17,next to,2,3,,
+4,56-8,train,noun,"tàu hỏa, xe lửa",9,E5,4,E16,train,9,9,L09.1,train,1,,,,,2,,
+5,44-15,that,determiner,that woman / that color,1,,5,L05.4,that,3,7,B6,that,13,9,L09.2,that,8,3,,
+5,44-17,their,determiner,của họ (chỉ sở hữu của nhiều người/vật),2,,5,E17,their,9,8,L08.2,their,5,11,E22,their,1,3,,
+5,14-12,there,adverb,"chỉ nơi, over there",4,,5,E17,there,9,6,L06.3,there,7,7,B7,there,2,3,,
+5,2-4,find,verb,"tìm thấy, khám phá",4,,5,P4,finds,4,9,R17,find,2,10,E10,find,2,3,,
+5,21-18,watch,noun,đồng hồ đeo tay,5,,5,L05.3,watch,7,6,L06.2,watch,3,9,L09.4,watch,5,3,,
+5,21-19,wear,verb,"mặc, mang, đeo (quần áo, phụ kiện)",5,,5,L05.4,wear,3,13,L13.2,wearing,4,14,L14.3,wear,4,3,,
+5,21-2,clothes,noun,quần áo,5,,5,L05.2,clothes,6,7,R6,clothes,1,8,E6,clothing,3,3,,
+5,42-1,bag,noun,"túi, bao",5,,5,V4,bag,1,7,L07.2,bag,7,12,B10,bag,10,3,,
+5,21-11,shirt,noun,"green shirt, bỏ qua T-shirt",5,,5,G05,shirts,6,7,R6,shirt,1,14,L14.3,shirts,4,3,,
+5,58-1,colour,noun,màu sắc,5,,5,L05.3,color,7,6,L06.2,color,3,,,,,2,,
+5,21-12,shoe,noun,"giày, nghe thêm shoes trong E2",5,,5,DCA05,shoes,11,8,L08.3,shoes,10,14,L14.4,shoe,5,3,,
+5,47-12,one,"determiner, pronoun",thay danh từ,7,,5,L05.3,one,7,9,E15,one,7,13,L13.4,one,6,3,,
+5,47-11,much,"adverb, pronoun, determiner",hỏi giá,7,,5,L05.4,much,3,7,B7,much,2,9,L09.4,much,5,3,,
+5,15-3,coffee,noun,cà phê (đồ uống),7,,5,V4,coffee,1,7,E3,coffee,3,14,L14.3,coffee,4,3,,
+5,53-5,car,noun,xe ô tô,9,,5,E17,car,9,9,R17,cars,2,,,,,2,,
+5,33-12,someone,pronoun,"ai đó, một người nào đó",10,,5,E17,someone,9,,,,,,,,,1,,
+5,Thêm,kid,,kid,2,,5,E17,kids,9,,,,,,,,,1,,
+5,Thêm,these,,these jeans / these are,5,,5,L05.4,these,3,6,G06,these,2,9,L09.2,these,8,3,,
+5,Thêm,mine,,it’s mine,5,,5,E17,mine,9,,,,,,,,,1,,
+5,Thêm,yours,,đại từ sở hữu,5,,5,E17,yours,9,,,,,,,,,1,,
+6,48-12,read,verb,đọc (hiểu chữ viết),1,R1,6,E19,read,5,10,V7,read,7,14,L14.1,read,1,3,,
+6,34-11,phone,"verb, noun","điện thoại, số điện thoại",1,,6,,,,10,B2,phone,4,11,L11.1,phone,2,2,11,phone number
+6,13-12,free,adjective,"rảnh, free time",6,B22,6,,,,8,E6,free,3,10,L10.1,free,1,2,10,free time
+6,34-1,book,noun,sách,6,R1,6,,,,12,E14,books,4,14,B18,book,9,2,1,read a book
+6,39-5,movie,noun,phim điện ảnh,6,E12,6,E20,movies,8,12,V17,movie,8,,,,,2,,
+6,51-4,club,noun,câu lạc bộ,6,,6,,,,,,,,,,,,0,5,join a club
+6,11-8,enjoy,verb,"thích thú, tận hưởng",6,,6,L06.3,enjoy,7,,,,,,,,,1,,
+6,53-13,sport,noun,"môn thể thao, thể thao",6,E5,6,E19,sports,5,8,E4,sports,2,,,,,2,,
+6,23-6,money,noun,tiền bạc,7,,6,,,,,,,,,,,,0,6,save money
+6,31-16,hear,verb,nghe,10,,6,E19,hear,5,8,L08.2,hear,5,10,B9,hear,5,3,,
+6,6-15,weekend,noun,Cuối tuần.,12,,6,E20,weekend,8,12,L12.1,weekend,1,,,,,2,,
+7,47-13,some,"determiner, pronoun","một vài, một ít; nào đó; một vài, một số (không xác định)",3,E21,7,E24,some,12,10,B2,some,4,11,L11.1,some,2,3,,
+7,2-12,make,verb,"làm, chế tạo, tạo ra",3,,7,R11,make,4,10,L10.1,make,1,11,B16,making,10,3,,
+7,2-13,put,verb,đặt vật,4,,7,L07.2,put,7,10,E10,put,2,,,,,2,,
+7,50-2,buy,verb,mua,7,,7,R6,buy,1,9,R17,buy,2,12,L12.1,buy,1,3,,
+7,15-8,order,"noun, verb","gọi món, X3 tùy chọn",7,,7,L07.1,order,9,,,,,,,,,1,,
+7,15-11,water,noun,nước,7,,7,B21,water,10,14,L14.3,water,4,,,,,2,,
+7,50-7,pay,verb,"trả tiền, thanh toán",7,,7,B7,pay,2,11,L11.1,pay,2,,,,,2,,
+7,19-7,food,noun,"thức ăn, đồ ăn",7,,7,L07.1,food,9,10,DCA10,food,12,12,L12.1,food,1,3,,
+7,15-4,drink,"noun, verb","đồ uống, thức uống",7,B4,7,B6,drink,13,12,B15,drink,9,,,,,2,,
+7,45-3,arrive,verb,"đến, tới nơi",9,,7,,,,14,B8,arrive,7,,,,,1,11,arrive at seven
+7,7-5,call,"noun, verb","cuộc gọi, tiếng kêu; gọi, kêu",10,,7,B3,called,11,10,B2,call,4,14,B27,call,8,3,,
+7,16-8,later,adverb,"sau, lát nữa, sau này",10,,7,B3,later,11,12,B15,later,9,13,B29,later,7,3,,
+7,55-4,end,"noun, verb","sự kết thúc, phần cuối; kết thúc, chấm dứt",11,,7,E24,end,12,,,,,,,,,1,,
+7,6-12,tomorrow,"adverb, noun",vào ngày mai,12,,7,B3,tomorrow,11,14,B18,tomorrow,9,,,,,2,,
+7,34-6,list,"verb, noun","liệt kê, ghi vào danh sách",14,,7,L07.2,list,7,,,,,,,,,1,,
+7,Thêm,those,,those foods / those are,5,,7,E3,those,3,,,,,,,,,1,,
+7,Thêm,store,,cửa hàng nói chung,7,V11,7,E25,store,6,14,L14.4,store,5,,,,,2,,
+7,Thêm,worry,,don’t worry,13,,7,,,,9,B13,worry,10,12,B15,worry,9,2,14,don’t worry
+8,31-17,hospital,noun,bệnh viện,4,,8,,,,,,,,,,,,0,3,work at a hospital
+8,48-4,course,noun,khóa học,8,,8,L08.3,course,10,14,B8,course,7,,,,,2,,
+8,60-9,office,noun,"văn phòng, cơ quan",8,B17,8,V8,office,7,14,B18,office,9,,,,,2,,
+8,60-8,job,noun,"công việc, nghề nghiệp",8,E12 V20,8,V8,job,7,10,L10.1,job,1,12,V17,job,8,3,,
+8,48-1,class,noun,"lớp học, tầng lớp, loại",8,,8,G08,class,2,9,E15,class,7,14,B8,class,7,3,,
+8,48-8,learn,verb,"học, học hỏi",8,R21,8,,,,14,L14.1,learn,1,,,,,1,6,learn English
+9,16-7,last,determiner,"cuối cùng, sau cùng",3,,9,E15,last,7,14,B8,last,7,,,,,2,,
+9,2-5,finish,verb,"hoàn thành, kết thúc",3,,9,E15,finish,7,12,B15,finish,9,14,B8,finish,7,3,,
+9,45-12,station,noun,"ga, trạm",4,E16,9,P2,station,3,,,,,,,,,1,,
+9,57-21,way,noun,"con đường, cách thức",9,,9,P2,way,3,11,L11.1,way,2,13,L13.2,way,4,3,,
+9,2-22,wait,verb,"chờ đợi, đợi",9,V11,9,R17,wait,2,10,V7,waiting,7,13,B29,wait,7,3,,
+9,57-13,stop,"verb, noun",trạm xe,9,,9,R17,stop,2,12,B15,stop,9,13,L13.2,stop,4,3,,
+9,57-16,travel,"noun, verb","sự đi lại, chuyến đi; đi lại, du lịch",9,,9,,,,,,,,,,,,0,1,travel by train
+9,53-18,turn,noun,lượt hoặc chỗ rẽ,9,,9,,,,13,T13,turn,5,14,B8,turn,7,2,9,a left turn
+9,53-4,bus,noun,xe buýt,9,R1 E20,9,R17,bus,2,12,B15,bus,9,,,,,2,,
+9,56-7,ticket,noun,"vé (giấy tờ cho phép vào cửa, đi lại)",9,,9,R17,ticket,2,,,,,,,,,1,,
+9,55-7,next,"adverb, adjective","sau đó, tiếp theo; kế tiếp, tiếp theo",12,,9,E15,next,7,11,V24,next,9,13,T13,next,5,3,,
+10,8-2,email,"noun, verb","thư điện tử, email; gửi thư điện tử, gửi email",1,,10,L10.2,email,5,14,B18,email,9,,,,,2,,
+10,14-5,left,"adverb, adjective, noun",về bên trái; phía bên trái,4,,10,B9,left,5,14,B8,left,7,,,,,2,,
+10,50-9,price,noun,"giá, giá cả",7,,10,B2,prices,4,,,,,,,,,1,,
+10,35-6,message,noun,tin nhắn,10,,10,B2,message,4,,,,,,,,,1,,
+10,7-19,talk,verb,"Nói chuyện, trao đổi qua lại",10,B12 R40,10,V7,talk,7,12,G12,talk,2,14,G14,talk,2,3,,
+10,7-15,send,verb,"gửi, phái đi",10,,10,,,,,,,,,,,,0,4,send an email
+10,2-14,remember,verb,"nhớ, ghi nhớ",11,V18,10,V7,remember,7,14,B8,remember,7,,,,,2,,
+10,Thêm,contact,,liên hệ qua số điện thoại,1,,10,L10.1,contact,1,,,,,,,,,1,,
+10,Thêm,available,,phòng còn trống,9,,10,,,,,,,,,,,,0,10,a room is available
+10,Thêm,hold,,hold on,10,,10,,,,12,L12.2,hold,2,,,,,1,7,hold on
+11,6-16,yesterday,"adverb, noun",hôm qua; ngày hôm qua,3,V8,11,V24,yesterday,9,,,,,,,,,1,,
+11,2-21,turn,verb,"xoay, rẽ, biến thành",4,,11,,,,14,B8,turn,7,,,,,1,8,turn left
+11,55-8,once,adverb,một lần; đã từng,11,,11,,,,,,,,,,,,0,7,I went there once
+11,16-1,ago,adverb,trước đây,11,,11,L11.1,ago,2,,,,,,,,,1,,
+11,11-12,happen,verb,"xảy ra, xảy đến",11,,11,L11.3,happen,6,13,T13,happened,5,,,,,2,,
+11,31-12,hand,noun,Bàn tay (phần cuối của cánh tay),13,,11,,,,13,L13.2,hand,4,,,,,1,5,one hand
+11,31-23,sick,adjective,"ốm, bệnh, không khỏe",13,,11,,,,13,R3,sick,3,,,,,1,1,I was sick
+11,9-10,ready,adjective,sẵn sàng,14,,11,,,,12,B10,ready,10,14,B27,ready,8,2,3,I was ready
+12,2-10,leave,verb,rời đi,9,,12,B15,leave,9,14,B27,leaving,8,,,,,2,,
+12,28-16,together,adverb,"cùng nhau, chung với nhau",12,R16 E3,12,B10,together,10,,,,,,,,,1,,
+12,51-20,party,noun,"bữa tiệc, đảng phái, bên (trong hợp đồng)",12,E8 E22,12,,,,,,,,,,,,0,4,a birthday party
+12,46-8,plan,verb,dự định đi nghỉ,12,,12,B10,plan,10,,,,,,,,,1,,
+12,57-10,plan,noun,bản kế hoạch,12,,12,B10,plan,10,,,,,,,,,1,,
+12,59-2,cold,adjective,lạnh ngoài trời,12,,12,E13,cold,3,13,G13,cold,3,,,,,2,,
+12,59-11,weather,noun,thời tiết,12,,12,L12.3,weather,6,,,,,,,,,1,,
+12,59-6,rain,"noun, verb",mưa (hiện tượng thời tiết); mưa (hành động của trời),12,,12,E13,rain,3,,,,,,,,,1,,
+12,Thêm,inside,,"trong nhà, đối chiếu outside",4,,12,,,,,,,,,,,,0,5,stay inside
+13,31-2,better,adjective,"tốt hơn, khá hơn",13,,13,,,,14,L14.1,better,1,,,,,1,8,feel better
+13,31-13,head,noun,"phần trên cùng của cơ thể người hoặc động vật, chứa não, mắt, mũi, miệng.",13,,13,R3,head,3,,,,,,,,,1,,
+13,4-2,body,noun,"cơ thể, thân thể",13,,13,,,,,,,,,,,,0,2,my body
+13,31-7,doctor,noun,bác sĩ,13,R27,13,R3,doctor,3,,,,,,,,,1,,
+13,31-3,cold,noun,bị cảm,13,,13,G13,cold,3,,,,,,,,,1,,
+13,17-22,tired,adjective,"phủ định mệt, bỏ sick and tired of",13,,13,,,,,,,,,,,,0,1,not tired
+13,Thêm,hurt,,đau đầu,13,,13,R3,hurts,3,,,,,,,,,1,,
+13,Thêm,rest,,get some rest,13,,13,,,,,,,,,,,,0,11,get some rest
+14,51-13,group,noun,"nhóm, đội",14,,14,,,,,,,,,,,,0,1,a study group
+14,51-17,member,noun,thành viên,14,,14,B18,members,9,,,,,,,,,1,,
+14,11-10,form,"noun, verb","mẫu đơn, hình thức; hình thành, tạo thành",14,,14,,,,,,,,,,,,0,2,fill in a form
+14,35-7,note,noun,"ghi chú, lời nhắn; nốt nhạc",14,,14,,,,,,,,,,,,0,8,leave a note
+14,34-2,detail,noun,chi tiết,14,,14,,,,,,,,,,,,0,9,check one detail
+14,43-10,visitor,noun,"khách, người đến thăm",14,,14,,,,,,,,,,,,0,5,a visitor
+14,Thêm,sign,,exit sign,14,,14,,,,,,,,,,,,0,4,an exit sign

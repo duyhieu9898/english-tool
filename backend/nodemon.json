@@ -1,6 +1,8 @@
 {
   "ignore": [
     "backend/data/",
+    "dist/",
+    "storybook-static/",
     "backend/*.tmp",
     "node_modules"
   ],

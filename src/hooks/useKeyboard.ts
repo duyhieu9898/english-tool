@@ -9,6 +9,12 @@ interface Handlers {
 export function useKeyboard(handlers: Handlers) {
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
+      if (
+        document.querySelector('dialog[open], [data-slot=dialog]') ||
+        ((e.key === 'Enter' || e.code === 'Space') &&
+          (e.target as HTMLElement)?.closest?.('button,a'))
+      )
+        return;
       // Don't trigger if user is typing in an input or textarea
       if (
         document.activeElement?.tagName === 'INPUT' ||

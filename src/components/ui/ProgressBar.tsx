@@ -18,56 +18,57 @@ export const ProgressBar: React.FC<ProgressBarProps> = ({
   showValue = false,
   className = '',
 }) => {
-  const safeProgress = Math.max(0, Math.min(100, progress));
+  const safeProgress = Number.isFinite(progress) ? Math.max(0, Math.min(100, progress)) : 0;
 
   const heights: Record<string, string> = {
-    sm: 'h-3',
-    md: 'h-4',
-    lg: 'h-4',
+    sm: 'h-1',
+    md: 'h-2',
+    lg: 'h-3',
     xl: 'h-6',
   };
 
   const colors: Record<string, string> = {
-    blue: 'bg-blue-500',
+    blue: 'bg-accent',
     green: 'bg-green-500',
     orange: 'bg-orange-500',
     teal: 'bg-teal-500',
-    lime: 'bg-lime-400',
+    lime: 'bg-action',
   };
 
   const resolvedHeight = heights[height] || height;
   const resolvedColor = colors[color] || color;
 
-  const containerClasses = cn(
-    'w-full',
-    className
-  );
+  const containerClasses = cn('w-full', className);
 
   const barContainerClasses = cn(
-    'relative bg-white dark:bg-gray-800 border-3 border-black dark:border-gray-600 rounded-full overflow-hidden',
-    resolvedHeight
+    'relative bg-divider rounded-full overflow-hidden',
+    resolvedHeight,
   );
 
   const barClasses = cn(
-    'absolute inset-y-0 left-0 border-r-4 border-black transition-all duration-300 ease-out',
-    resolvedColor
+    'absolute inset-y-0 left-0 rounded-full transition-[width] duration-300 ease-out',
+    resolvedColor,
   );
 
   return (
     <div className={containerClasses}>
       {(label || showValue) && (
-        <div className="flex justify-between items-center mb-1.5 text-sm font-black uppercase tracking-tight">
-          {label && <span data-testid="e2e-progress-label" className="text-black dark:text-white">{label}</span>}
-          {showValue && (
-            <span className="text-black dark:text-white">{Math.round(safeProgress)}%</span>
+        <div className="flex justify-between items-center mb-1.5 text-sm font-semibold">
+          {label && (
+            <span data-testid="e2e-progress-label" className="text-ink">
+              {label}
+            </span>
           )}
+          {showValue && <span className="text-ink">{Math.round(safeProgress)}%</span>}
         </div>
       )}
-      <div className={barContainerClasses}>
-        <div
-          className={barClasses}
-          style={{ width: `${safeProgress}%` }}
-        />
+      <div
+        role="progressbar"
+        aria-label={label || 'Progress'}
+        aria-valuenow={safeProgress}
+        className={barContainerClasses}
+      >
+        <div className={barClasses} style={{ width: `${safeProgress}%` }} />
       </div>
     </div>
   );

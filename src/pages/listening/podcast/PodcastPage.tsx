@@ -1,26 +1,36 @@
+import { AriaSelect } from '@/components/ui/AriaSelect';
+import { Button } from '@/components/ui/Button';
+import { Notice } from '@/components/ui/Notice';
+import { StudyBar } from '@/components/layout/StudyBar';
+import {libraryBack,listenUrl} from '@/libraryRoutes';
+import {saveFree,useFreePosition} from '@/hooks/freePosition';
+import {load,store} from '@/pages/library/storage'
+import {PhraseEditor} from '@/pages/library/PhraseEditor'
 import { useRef, useState, type ReactNode } from 'react';
 import { useQuery } from '@tanstack/react-query';
-import { ArrowLeft, Headphones, RotateCcw } from 'lucide-react';
-import { Link, useSearchParams } from 'react-router-dom';
+import { RotateCcw } from 'lucide-react';
+import { Link, useParams,useLocation } from 'react-router-dom';
 import { PageContainer } from '@/components/layout/PageContainer';
 import { Card } from '@/components/ui/Card';
 import { useAllLessonWords, useLearningAssignment } from '@/hooks/useApi';
 import type { LearningAssignment } from '@/types';
+import { readPosition, savePosition } from './freeListening';
 import episodes from './catalog.json';
 import { AudioTypeBadge } from './AudioTypeBadge';
 import { AssignedPractice } from '@/pages/learning/AssignedPractice';
 
 const topics = [
-  { id: 'fiction', label: 'Truyện hư cấu' },
-  { id: 'true-stories', label: 'Chuyện có thật' },
-  { id: 'everyday-curiosities', label: 'Điều lạ đời thường' },
-  { id: 'psychology', label: 'Tâm lý' },
-  { id: 'history', label: 'Lịch sử' },
-  { id: 'technology', label: 'Công nghệ' },
-  { id: 'science', label: 'Khoa học và vũ trụ' },
+  { id: 'fiction', label: 'Fiction' },
+  { id: 'true-stories', label: 'True stories' },
+  { id: 'everyday-curiosities', label: 'Everyday curiosities' },
+  { id: 'psychology', label: 'Psychology' },
+  { id: 'history', label: 'History' },
+  { id: 'technology', label: 'Technology' },
+  { id: 'science', label: 'Science and space' },
 ];
 
 interface PodcastEntry {
+  estimatedMinutes: number;
   id: string;
   topic?: string;
   level: string;
@@ -40,24 +50,31 @@ interface PodcastContent {
 const catalog: PodcastEntry[] = episodes;
 const library = catalog.filter(({ topic }) => topic);
 const contentLoaders = import.meta.glob<PodcastContent>('./content/*.json', { import: 'default' });
-const control = 'rounded-lg border border-gray-300 bg-white px-3 py-2 text-sm font-semibold dark:border-gray-600 dark:bg-gray-900';
+const control = 'inline-flex min-h-11 items-center gap-2 rounded-control bg-soft px-3 text-sm font-semibold text-accent';
 
 function timestamp(seconds: number) {
   const total = Math.floor(seconds);
   return `${Math.floor(total / 60)}:${String(total % 60).padStart(2, '0')}`;
 }
 
-function PodcastPlayer({
+export function PodcastPlayer({
   episode,
   content,
+  freeListening = false, resume,
+  attemptId,
   captionsAvailable = true,
   children,
 }: {
   episode: PodcastEntry;
   content: PodcastContent;
+  freeListening?: boolean; resume?:number|null;
+  attemptId?:string;
   captionsAvailable?: boolean;
   children?: ReactNode;
 }) {
+  const positionKey=attemptId?'guidedAudio.'+attemptId:undefined
+  const [loop,setLoop]=useState<number|null>(null)
+  const savedSecond = useRef(0);
   const audioRef = useRef<HTMLAudioElement>(null);
   const [cueIndex, setCueIndex] = useState(0);
   const [rate, setRate] = useState(0.85);
@@ -75,6 +92,7 @@ function PodcastPlayer({
     const audio = audioRef.current;
     if (!audio) return;
     const index = cues.findIndex(({ start, end }) => audio.currentTime >= start && audio.currentTime < end);
+    if(index!==cueIndex)setLookedUp('');
     setCueIndex(index);
   }
 
@@ -82,7 +100,9 @@ function PodcastPlayer({
     const audio = audioRef.current;
     if (!audio || !cues[index]) return;
     setAudioError('');
+    if(loop!==null)setLoop(index)
     audio.currentTime = cues[index].start;
+    if(index!==cueIndex)setLookedUp('');
     setCueIndex(index);
     void audio.play().catch((error: DOMException) => {
       if (error.name !== 'AbortError') setAudioError('Chưa phát được audio. Hãy thử bấm Phát lại.');
@@ -109,13 +129,13 @@ function PodcastPlayer({
           {episode.source && (captionsAvailable || episode.sourceName) && (
             <p className="mt-1 text-sm text-gray-600 dark:text-gray-300">
               {captionsAvailable
-                ? <a className="underline" href={episode.source} target="_blank" rel="noreferrer">{episode.sourceName ? `${episode.sourceName} · Bài gốc` : 'Bài gốc'}</a>
+                ? <a className="underline" href={episode.source} target="_blank" rel="noreferrer">{episode.sourceName ? `${episode.sourceName} · Bài gốc` : 'Original source'}</a>
                 : episode.sourceName}
             </p>
           )}
         </div>
 
-        {captionsAvailable && <div className="min-h-32 rounded-xl bg-lime-100 px-4 py-5 dark:bg-lime-950">
+        {captionsAvailable && <div className="min-h-32 rounded-xl bg-highlight px-4 py-5">
           {cue && showEnglish && (
             <p lang="en" className="text-xl font-bold leading-relaxed">
               {cue.en.split(/([A-Za-z]+(?:['’][A-Za-z]+)*)/).map((part, index) => (
@@ -125,7 +145,7 @@ function PodcastPlayer({
                     type="button"
                     onClick={() => lookUp(part)}
                     aria-label={`Tra từ ${part}`}
-                    className="rounded px-0.5 underline decoration-lime-600/50 underline-offset-4 hover:bg-lime-200 focus-visible:bg-lime-200 dark:hover:bg-lime-800 dark:focus-visible:bg-lime-800"
+                    className="rounded px-0.5 underline decoration-accent/50 underline-offset-4 hover:bg-highlight focus-visible:bg-highlight"
                   >
                     {part}
                   </button>
@@ -147,41 +167,62 @@ function PodcastPlayer({
             controls
             onLoadedMetadata={(event) => {
               event.currentTarget.playbackRate = rate;
+              const saved = freeListening ? {seconds:resume??readPosition(episode.id)?.seconds??0}: positionKey?{seconds:load(positionKey,0)}:null;
+              if (saved && saved.seconds < event.currentTarget.duration) {
+                event.currentTarget.currentTime = saved.seconds;
+              }
               syncCaption();
             }}
-            onTimeUpdate={syncCaption}
+            onTimeUpdate={({ currentTarget }) => {
+              if(freeListening&&!currentTarget.paused&&!currentTarget.seeking){
+                if(loop!==null&&currentTarget.currentTime>=cues[loop].end)currentTarget.currentTime=cues[loop].start
+              }
+              syncCaption();
+              const second = Math.floor(currentTarget.currentTime);
+              if ((freeListening||positionKey) && !currentTarget.paused && savedSecond.current !== second) {
+                savedSecond.current = second;
+                if(freeListening){ savePosition(episode.id, currentTarget);saveFree('listen:'+episode.id,second)}
+                else if(positionKey)store(positionKey,second)
+              }
+            }}
+            onEnded={({ currentTarget }) => {
+              if(loop!==null){playFrom(loop);return}
+              if (freeListening){ savePosition(episode.id, currentTarget);saveFree('listen:'+episode.id,0)}
+              else if(positionKey)store(positionKey,0)
+            }}
             onSeeking={syncCaption}
             onSeeked={syncCaption}
             onError={() => setAudioError('Không tải được audio của bài này.')}
           />
-          {audioError && <p role="alert" className="text-sm text-red-700 dark:text-red-300">{audioError}</p>}
+          {freeListening&&<>
+            <Button type="button" size="sm" variant="secondary" aria-pressed={loop!==null} disabled={!cue&&loop===null} onClick={()=>{if(loop!==null)setLoop(null);else {setLoop(cueIndex);playFrom(cueIndex)}}}>{loop===null?'Loop sentence':'Stop looping'}</Button>
+            {cue && <PhraseEditor onOpen={()=>audioRef.current?.pause()} key={cueIndex+lookedUp} source={episode.title} context={cue.en} text={lookedUp||cue.en} meaning={lookedUp?definition??'':cue.vi}/>}
+          </>}
+          {audioError && <p role="alert" className="text-sm text-danger">{audioError}</p>}
           <div className="flex flex-wrap items-center gap-2">
-            <button type="button" onClick={() => playFrom(captionsAvailable && cueIndex >= 0 ? cueIndex : 0)} className={`${control} inline-flex items-center gap-1.5`}>
-              <RotateCcw aria-hidden="true" size={16} /> {captionsAvailable ? 'Phát lại từ câu này' : 'Nghe lại từ đầu'}
-            </button>
-            <label className={`${control} flex items-center gap-2`}>
-              Tốc độ
-              <select
-                value={rate}
-                className="rounded bg-transparent font-bold"
-                onChange={(event) => {
-                  const nextRate = Number(event.currentTarget.value);
+            <Button type="button" size="sm" variant="secondary" onClick={() => playFrom(captionsAvailable && cueIndex >= 0 ? cueIndex : 0)}>
+              <RotateCcw aria-hidden="true" size={16} /> {captionsAvailable ? 'Play from this sentence' : 'Play from the beginning'}
+            </Button>
+            <div className="flex items-center gap-2 text-sm font-semibold">
+              <span>Speed</span>
+              <AriaSelect
+                label="Playback speed"
+                value={String(rate)}
+                options={[0.7, 0.85, 1].map((value) => ({ value: String(value), label: value + '×' }))}
+                onChange={(value) => {
+                  const nextRate = Number(value);
                   if (audioRef.current) audioRef.current.playbackRate = nextRate;
                   setRate(nextRate);
                 }}
-              >
-                <option value={0.7}>0.7×</option>
-                <option value={0.85}>0.85×</option>
-                <option value={1}>1×</option>
-              </select>
-            </label>
+              />
+            </div>
             {captionsAvailable && <label className={`${control} inline-flex items-center gap-2`}>
               <input type="checkbox" checked={showEnglish} onChange={(event) => setShowEnglish(event.currentTarget.checked)} />
-              Tiếng Anh
+              English
             </label>}
             {captionsAvailable && <label className={`${control} inline-flex items-center gap-2`}>
               <input type="checkbox" checked={showVietnamese} onChange={(event) => setShowVietnamese(event.currentTarget.checked)} />
-              Tiếng Việt
+              Vietnamese
             </label>}
           </div>
           {!captionsAvailable && <p className="text-sm text-gray-600 dark:text-gray-300">Phụ đề Anh–Việt sẽ mở sau khi bạn nộp lượt đầu.</p>}
@@ -192,12 +233,12 @@ function PodcastPlayer({
           <p className="text-sm text-gray-600 dark:text-gray-300">Bấm vào từ trong phụ đề tiếng Anh hoặc chọn một cụm bên dưới.</p>
           <div className="flex flex-wrap gap-2">
             {Object.keys(glossary).map((term) => (
-              <button key={term} lang="en" type="button" onClick={() => lookUp(term)} aria-pressed={lookedUp === term} className={`${control} aria-pressed:border-lime-700 aria-pressed:bg-lime-100 dark:aria-pressed:bg-lime-950`}>
+              <Button key={term} lang="en" type="button" size="sm" variant="outline" onClick={() => lookUp(term)} aria-pressed={lookedUp === term} className="aria-pressed:border-accent aria-pressed:bg-soft">
                 {term}
-              </button>
+              </Button>
             ))}
           </div>
-          <div role="status" className={lookedUp ? 'rounded-lg bg-gray-100 px-3 py-2 dark:bg-gray-800' : ''}>
+          <div role="status" className={lookedUp ? 'rounded-control bg-soft px-3 py-2' : ''}>
             {lookedUp && (
               <>
                 <strong lang="en">{lookedUp}</strong>
@@ -210,7 +251,7 @@ function PodcastPlayer({
 
       {children}
       {captionsAvailable && <Card padding="lg" className="space-y-3">
-        <h3 className="text-lg font-bold">Lời thoại</h3>
+        <h3 className="text-lg font-bold">Transcript</h3>
         <p className="text-sm text-gray-600 dark:text-gray-300">Chọn một dòng để nghe từ câu đó.</p>
         <ol className="space-y-1">
           {cues.map(({ start, en, vi }, index) => (
@@ -219,13 +260,13 @@ function PodcastPlayer({
                 type="button"
                 aria-current={cueIndex === index ? 'true' : undefined}
                 onClick={() => playFrom(index)}
-                className="flex w-full gap-3 rounded-lg px-3 py-2 text-left hover:bg-gray-100 aria-[current=true]:bg-lime-100 dark:hover:bg-gray-800 dark:aria-[current=true]:bg-lime-950"
+                className="flex w-full gap-3 rounded-control px-3 py-2 text-left hover:bg-soft aria-[current=true]:bg-highlight"
               >
                 <span className="shrink-0 font-mono text-sm">{timestamp(start)}</span>
                 <span>
                   {showEnglish && <span lang="en" className="block font-semibold">{en}</span>}
                   {showVietnamese && <span className="block text-sm">{vi}</span>}
-                  {!showEnglish && !showVietnamese && <span>Câu {index + 1}</span>}
+                  {!showEnglish && !showVietnamese && <span>Question {index + 1}</span>}
                 </span>
               </button>
             </li>
@@ -237,16 +278,19 @@ function PodcastPlayer({
 }
 
 export function PodcastPage() {
-  const [params] = useSearchParams();
+  const state=useLocation().state
+  const {episodeId,taskId}=useParams();
   const [topic, setTopic] = useState('');
-  const practice = params.get('practice') === 'today';
-  const assignment = useLearningAssignment(params.get('task') ?? undefined, practice);
-  const episodeId = practice ? assignment.data?.task.episodeId : params.get('episode');
-  const selected = catalog.find((item) => item.id === episodeId) ?? (practice ? undefined : library[0]);
+  const practice=!!taskId;
+  const back=practice?{url:'/progress?trials=1',label:'Về bài học thử'}:libraryBack(state,'/library?tab=listen');
+  const assignment = useLearningAssignment(taskId, practice);
+  const selected = catalog.find(item=>item.id===(practice?assignment.data?.task.episodeId:episodeId));
+  const resume=useFreePosition('listen:'+selected?.id,!practice&&!!selected)
   const visible = topic ? library.filter((item) => item.topic === topic) : library;
   const { data: content, isError, refetch } = useQuery({
     queryKey: ['podcast-content', selected?.id],
     queryFn: () => {
+      if(!selected) throw new Error("Missing episode");
       const load = contentLoaders[`./content/${selected.id}.json`];
       if (!load) throw new Error(`Missing podcast content for ${selected.id}`);
       return load();
@@ -258,37 +302,30 @@ export function PodcastPage() {
 
   return (
     <PageContainer className="space-y-5">
-      <header className="space-y-2">
-        <Link to={practice ? '/' : '/listening'} className="inline-flex items-center gap-2 text-sm font-semibold hover:underline">
-          <ArrowLeft aria-hidden="true" size={16} /> {practice ? 'Về Dashboard' : 'Listening'}
-        </Link>
-        <h1 className="flex items-center gap-3 text-3xl font-black">
-          <Headphones aria-hidden="true" className="shrink-0" /> {practice ? 'Hôm nay' : 'Nghe theo chủ đề'}
-        </h1>
-        <p className="text-gray-600 dark:text-gray-300">
-          {practice ? 'Làm quen và nghe thông tin về nơi ở.' : 'Bài nghe A1 với phụ đề Anh–Việt đồng bộ.'}
-        </p>
-      </header>
+      <StudyBar back={back} title={selected?.title??'Bài nghe'} progress={practice?'Bài nghe thử':'Free listening'}/>
       <div className={`grid min-w-0 items-start gap-5 ${practice ? '' : 'md:grid-cols-[15rem_minmax(0,1fr)]'}`}>
         {!practice && <Card padding="md" className="space-y-3">
-          <label className="block space-y-1 font-semibold">
-            <span>Chủ đề</span>
-            <select value={topic} onChange={(event) => setTopic(event.currentTarget.value)} className={`${control} block w-full`}>
-              <option value="">Tất cả</option>
-              {topics.map(({ id, label }) => <option value={id} key={id}>{label}</option>)}
-            </select>
-          </label>
+          <div className="space-y-2">
+            <span className="block text-sm font-semibold">Topic</span>
+            <AriaSelect
+              label="Topic"
+              className="w-full"
+              value={topic}
+              options={[{ value: '', label: 'All' }, ...topics.map(({ id, label }) => ({ value: id, label }))]}
+              onChange={setTopic}
+            />
+          </div>
           <nav aria-label="Danh sách bài nghe">
             <ul className="grid grid-cols-2 gap-1 md:grid-cols-1">
               {visible.map((episode) => (
                 <li key={episode.id}>
                   <Link
-                    to={`?episode=${encodeURIComponent(episode.id)}`}
+                    state={state} to={listenUrl(episode.id)}
                     aria-current={selected?.id === episode.id ? 'page' : undefined}
-                    className="block rounded-lg px-3 py-2 hover:bg-gray-100 aria-[current=page]:bg-lime-100 dark:hover:bg-gray-800 dark:aria-[current=page]:bg-lime-950"
+                    className="block rounded-control px-3 py-2 hover:bg-soft aria-[current=page]:bg-highlight"
                   >
                     <span lang="en" className="block text-sm font-bold">{episode.title}</span>
-                    <span className="block text-sm text-gray-600 dark:text-gray-300">{episode.titleVi}</span>
+                    <span className="block text-sm text-gray-600 dark:text-gray-300">{episode.titleVi} · ~{episode.estimatedMinutes} phút</span>
                     <AudioTypeBadge audioType={episode.audioType} />
                   </Link>
                 </li>
@@ -297,21 +334,27 @@ export function PodcastPage() {
             {visible.length === 0 && <p className="text-sm">Chưa có bài nghe cho chủ đề này.</p>}
           </nav>
         </Card>}
-        <section aria-label="Bài nghe đang chọn" className="min-w-0 space-y-5">
-          {practice && !selected ? (
-            <Card role={assignment.isError || assignment.data ? 'alert' : 'status'} className="space-y-2">
-              <p>{assignment.isError || assignment.data ? 'Không tải được nhiệm vụ học.' : 'Đang tải nhiệm vụ học…'}</p>
-              {assignment.isError && <button type="button" className={control} onClick={() => void assignment.refetch()}>Thử lại</button>}
-            </Card>
-          ) : content && selected ? (
+        <section aria-label="Bài nghe đang chọn" className="min-w-0 space-y-5 max-md:order-first">
+          {!practice && !selected ? <Card role="alert">Không tìm thấy bài nghe.</Card> : practice && !selected ? (
+            assignment.isError || assignment.data ? (
+              <Notice state="error" onRetry={assignment.isError ? () => void assignment.refetch() : undefined}>
+                Could not load the assigned activity.
+              </Notice>
+            ) : (
+              <Notice state="loading">Loading the assigned activity…</Notice>
+            )
+          ) : content && selected && (practice||!resume.isPending) ? (
             practice && assignment.data
               ? <AssignedListening key={assignment.data.task.id} assignment={assignment.data} episode={selected} content={content} />
-              : <PodcastPlayer key={selected.id} episode={selected} content={content} />
+              : <PodcastPlayer freeListening resume={resume.data} key={selected.id} episode={selected} content={content} />
           ) : (
-            <Card role={isError ? 'alert' : 'status'} className="space-y-2">
-              <p>{isError ? 'Không tải được phụ đề của bài này.' : 'Đang tải bài nghe…'}</p>
-              {isError && <button type="button" className={control} onClick={() => void refetch()}>Thử lại</button>}
-            </Card>
+            isError ? (
+              <Notice state="error" onRetry={() => void refetch()}>
+                Could not load the transcript.
+              </Notice>
+            ) : (
+              <Notice state="loading">Loading listening activity…</Notice>
+            )
           )}
         </section>
       </div>

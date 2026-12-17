@@ -4,7 +4,6 @@
  */
 export const E2E_SELECTORS = {
   // Navigation
-  LEVEL_A1: 'e2e-level-a1',
   START_PLAY_BTN: 'e2e-start-play-btn',
 
   // Vocab Module

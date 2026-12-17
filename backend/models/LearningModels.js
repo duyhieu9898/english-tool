@@ -39,3 +39,17 @@ attemptSchema.index({ taskId: 1, submittedAt: 1, _id: 1 });
 
 export const LearningAssignment = mongoose.model('LearningAssignment', assignmentSchema);
 export const LearningAttempt = mongoose.model('LearningAttempt', attemptSchema);
+
+const curriculumProgressSchema = new mongoose.Schema({
+  profileId: {type:String,required:true},
+  level: {type:String,required:true},
+  curriculumVersion: {type:String,required:true},
+  sessionKey: {type:String,required:true},
+  startedAt: {type:Date,required:true},
+  completedAt: Date,
+  source: String,
+  submissions: {type:[mongoose.Schema.Types.Mixed],default:undefined},
+  reviews: {type:[mongoose.Schema.Types.Mixed],default:undefined},
+}, {collection:'curriculumProgress',versionKey:false});
+curriculumProgressSchema.index({level:1,curriculumVersion:1,profileId:1,sessionKey:1},{unique:true});
+export const CurriculumProgress = mongoose.model('CurriculumProgress',curriculumProgressSchema);

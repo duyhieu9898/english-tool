@@ -1,0 +1,486 @@
+﻿ID,Từ,Chương dự kiến,Mốc,Mã cũ,Vai trò mã trong v1.1,Có trong phần luyện cùng chương
+44-16,the,1,Học,V16,Tự chọn,
+44-16,the,2,Ôn 1,R16,Tự chọn,
+44-16,the,4,Ôn 2,R18,Chính,Có
+44-23,you,1,Học,V1,Chính,Có
+44-23,you,2,Ôn 1,V12,Chính,Có
+44-23,you,4,Ôn 2,B4,Chính,Có
+44-6,i,1,Học,V1,Chính,Có
+44-6,i,2,Ôn 1,R27,Chính,Có
+44-6,i,3,Ôn 2,R1,Chính,Có
+10-8,of,1,Học,V16,Tự chọn,
+10-8,of,2,Ôn 1,E12,Chính,Có
+10-8,of,6,Ôn 2,V20,Tự chọn,
+29-2,and,1,Học,B5,Tự kiểm,
+29-2,and,2,Ôn 1,R27,Chính,Có
+29-2,and,3,Ôn 2,R1,Chính,Có
+10-11,to,1,Học,V1,Chính,Có
+10-11,to,2,Ôn 1,R27,Chính,Có
+10-11,to,13,Ôn 2,R3,Chính,Có
+44-1,a,1,Học,E1,Tự chọn,
+44-1,a,2,Ôn 1,R27,Chính,Có
+44-1,a,4,Ôn 2,R18,Chính,Có
+10-5,in,1,Học,B5,Tự kiểm,
+10-5,in,2,Ôn 1,R16,Tự chọn,
+10-5,in,3,Ôn 2,R1,Chính,Có
+44-7,it,1,Học,E2,Chính,Có
+44-7,it,2,Ôn 1,E12,Chính,Có
+44-7,it,4,Ôn 2,R18,Chính,Có
+44-20,this,1,Học,E1,Tự chọn,
+44-20,this,2,Ôn 1,B34,Chính,Có
+44-20,this,5,Ôn 2,V14,Tự chọn,
+29-13,what,1,Học,B5,Tự kiểm,
+29-13,what,2,Ôn 1,E12,Chính,Có
+29-13,what,9,Ôn 2,E15,Chính,Có
+44-9,me,1,Học,B11,Chính,Có
+44-9,me,2,Ôn 1,R16,Tự chọn,
+44-9,me,4,Ôn 2,B4,Chính,Có
+38-1,be,1,Học,E1,Tự chọn,
+38-1,be,2,Ôn 1,R27,Chính,Có
+38-1,be,4,Ôn 2,E21,Ngoài danh mục,
+44-10,my,1,Học,V1,Chính,Có
+44-10,my,2,Ôn 1,R27,Chính,Có
+44-10,my,4,Ôn 2,R18,Chính,Có
+10-4,from,1,Học,B5,Tự kiểm,
+10-4,from,2,Ôn 1,B34,Chính,Có
+10-4,from,3,Ôn 2,V2,Chính,
+44-24,your,1,Học,B37,Chính,Có
+44-24,your,2,Ôn 1,E12,Chính,Có
+44-24,your,5,Ôn 2,E17,Chính,Có
+30-7,no,1,Học,E2,Chính,Có
+30-7,no,2,Ôn 1,E12,Chính,Có
+30-7,no,3,Ôn 2,E5,Chính,Có
+11-17,like,1,Học,V16,Tự chọn,
+11-17,like,2,Ôn 1,R16,Tự chọn,
+11-17,like,3,Ôn 2,E5,Chính,Có
+41-13,one,11,Ôn 1,E23,Chính,Có
+41-13,one,13,Ôn 2,V44,Ngoài danh mục,
+9-12,right,1,Học,B37,Chính,Có
+9-12,right,4,Ôn 1,V6,Chính,Có
+9-12,right,7,Ôn 2,B6,Chính,Có
+6-7,now,1,Học,B5,Tự kiểm,
+6-7,now,3,Ôn 1,V18,Ngoài danh mục,
+6-7,now,9,Ôn 2,B13,Chính,Có
+29-6,how,1,Học,B11,Chính,Có
+29-6,how,2,Ôn 1,B34,Chính,Có
+29-6,how,7,Ôn 2,B7,Chính,Có
+9-5,good,1,Học,B19,Tự chọn,
+9-5,good,2,Ôn 1,R16,Tự chọn,
+9-5,good,6,Ôn 2,E19,Chính,Có
+29-17,who,1,Học,E1,Tự chọn,
+29-17,who,2,Ôn 1,V12,Chính,Có
+29-17,who,10,Ôn 2,E10,Chính,Có
+30-15,yes,1,Học,E2,Chính,Có
+30-15,yes,2,Ôn 1,V12,Chính,Có
+30-15,yes,3,Ôn 2,E5,Chính,Có
+29-15,where,1,Học,B5,Tự kiểm,
+29-15,where,2,Ôn 1,B34,Chính,Có
+29-15,where,4,Ôn 2,B4,Chính,Có
+51-18,name,1,Học,V16,Tự chọn,
+51-18,name,2,Ôn 1,R27,Chính,Có
+51-18,name,4,Ôn 2,R18,Chính,Có
+41-25,two,1,Học,B19,Tự chọn,
+41-25,two,2,Ôn 1,E12,Chính,Có
+41-25,two,12,Ôn 2,X8,Chính,Có
+30-10,please,1,Học,B11,Chính,Có
+30-10,please,4,Ôn 1,B4,Chính,Có
+30-10,please,7,Ôn 2,B3,Chính,Có
+30-11,thank,1,Học,V16,Tự chọn,
+30-11,thank,3,Ôn 1,B17,Tự chọn,
+30-11,thank,7,Ôn 2,B7,Chính,Có
+7-1,again,1,Học,V1,Chính,Có
+7-1,again,2,Ôn 1,B12,Ngoài danh mục,
+7-1,again,10,Ôn 2,B9,Chính,Có
+30-12,thanks,1,Học,V16,Tự chọn,
+30-12,thanks,2,Ôn 1,B34,Chính,Có
+30-12,thanks,4,Ôn 2,B4,Chính,Có
+41-22,three,4,Ôn 1,R18,Chính,Có
+41-22,three,7,Ôn 2,E25,Chính,Có
+7-10,meet,1,Học,B5,Tự kiểm,
+7-10,meet,2,Ôn 1,B34,Chính,Có
+7-10,meet,3,Ôn 2,B17,Tự chọn,
+41-7,five,4,Ôn 1,E16,Chính,Có
+41-7,five,7,Ôn 2,E25,Chính,Có
+41-8,four,4,Ôn 1,B25,Chính,Có
+41-8,four,7,Ôn 2,B3,Chính,Có
+41-17,six,4,Ôn 1,B4,Chính,Có
+41-17,six,7,Ôn 2,B3,Chính,Có
+41-19,ten,3,Ôn 1,E8,Chính,Có
+41-19,ten,5,Ôn 2,E11,Tự kiểm,
+41-15,seven,7,Ôn 1,B3,Chính,Có
+41-15,seven,9,Ôn 2,E15,Chính,Có
+41-1,eight,7,Ôn 1,B3,Chính,Có
+41-1,eight,9,Ôn 2,E15,Chính,Có
+41-11,nine,7,Ôn 1,B3,Chính,Có
+41-11,nine,9,Ôn 2,E15,Chính,Có
+3-17,music,1,Học,E18,Ngoài danh mục,
+3-17,music,4,Ôn 1,B4,Chính,Có
+3-17,music,6,Ôn 2,X7,Chính,Có
+34-4,information,1,Học,B5,Tự kiểm,
+34-4,information,10,Ôn 1,B2,Chính,Có
+34-4,information,14,Ôn 2,B8,Chính,Có
+Thêm,excuse,1,Học,V16,Tự chọn,
+Thêm,excuse,4,Ôn 1,B4,Chính,Có
+Thêm,excuse,7,Ôn 2,B7,Chính,Có
+Thêm,english,1,Học,E18,Ngoài danh mục,
+Thêm,english,3,Ôn 1,R1,Chính,Có
+Thêm,english,8,Ôn 2,B26,Chính,Có
+11-14,know,2,Học,B12,Ngoài danh mục,
+11-14,know,5,Ôn 1,E17,Chính,Có
+11-19,need,2,Học,B12,Ngoài danh mục,
+11-19,need,4,Ôn 1,B4,Chính,Có
+11-19,need,7,Ôn 2,R25,Tự chọn,
+10-12,with,2,Học,R27,Chính,Có
+10-12,with,3,Ôn 1,R1,Chính,Có
+10-12,with,4,Ôn 2,R18,Chính,Có
+44-22,we,2,Học,R27,Chính,Có
+44-22,we,3,Ôn 1,R23,Ngoài danh mục,
+44-22,we,8,Ôn 2,R40,Tự chọn,
+44-2,he,2,Học,R27,Chính,Có
+44-2,he,8,Ôn 1,E6,Chính,Có
+44-2,he,10,Ôn 2,E10,Chính,Có
+38-6,have,2,Học,R27,Chính,Có
+38-6,have,3,Ôn 1,R1,Chính,Có
+38-6,have,4,Ôn 2,R18,Chính,Có
+28-13,so,2,Học,E12,Chính,Có
+28-13,so,4,Ôn 1,V11,Tự chọn,
+28-13,so,11,Ôn 2,E23,Chính,Có
+44-19,they,2,Học,V12,Chính,Có
+44-19,they,4,Ôn 1,R26,Ngoài danh mục,
+44-19,they,5,Ôn 2,E17,Chính,Có
+44-12,our,2,Học,R16,Tự chọn,
+44-12,our,3,Ôn 1,R23,Ngoài danh mục,
+44-12,our,4,Ôn 2,R26,Ngoài danh mục,
+44-14,she,2,Học,R27,Chính,Có
+44-14,she,3,Ôn 1,V18,Ngoài danh mục,
+44-14,she,8,Ôn 2,E6,Chính,Có
+44-3,her,2,Học,R27,Chính,Có
+44-3,her,5,Ôn 1,E17,Chính,Có
+44-5,his,2,Học,R27,Chính,Có
+44-5,his,5,Ôn 1,E17,Chính,Có
+17-21,think,2,Học,E12,Chính,Có
+17-21,think,4,Ôn 1,E21,Ngoài danh mục,
+17-21,think,10,Ôn 2,B9,Chính,Có
+29-3,as,2,Học,R16,Tự chọn,
+2-8,get,2,Học,B12,Ngoài danh mục,
+2-8,get,4,Ôn 1,V11,Tự chọn,
+17-10,feel,2,Học,V12,Chính,Có
+17-10,feel,5,Ôn 1,V14,Tự chọn,
+17-10,feel,13,Ôn 2,X6,Chính,Có
+53-10,play,2,Học,R16,Tự chọn,
+53-10,play,3,Ôn 1,R23,Ngoài danh mục,
+53-10,play,6,Ôn 2,E19,Chính,Có
+48-18,teacher,2,Học,R27,Chính,Có
+48-18,teacher,8,Ôn 1,B26,Chính,Có
+48-18,teacher,14,Ôn 2,R10,Ngoài danh mục,
+34-17,story,2,Học,E12,Chính,Có
+34-17,story,6,Ôn 1,R21,Ngoài danh mục,
+29-9,or,3,Học,E8,Chính,Có
+29-9,or,7,Ôn 1,B6,Chính,Có
+29-9,or,13,Ôn 2,E7,Ngoài danh mục,
+7-21,tell,3,Học,V2,Chính,
+7-21,tell,9,Ôn 1,X1,Tự chọn,
+7-21,tell,13,Ôn 2,R3,Chính,Có
+7-14,say,3,Học,R23,Ngoài danh mục,
+7-14,say,8,Ôn 1,V8,Chính,Có
+7-14,say,10,Ôn 2,B9,Chính,Có
+17-19,sorry,3,Học,E8,Chính,Có
+17-19,sorry,4,Ôn 1,B4,Chính,Có
+17-19,sorry,7,Ôn 2,B3,Chính,Có
+7-4,ask,3,Học,B17,Tự chọn,
+7-4,ask,8,Ôn 1,R40,Tự chọn,
+7-4,ask,13,Ôn 2,R3,Chính,Có
+48-20,write,3,Học,B17,Tự chọn,
+48-20,write,6,Ôn 1,E19,Chính,Có
+48-20,write,14,Ôn 2,B18,Chính,Có
+48-15,student,3,Học,R1,Chính,Có
+48-15,student,4,Ôn 1,E21,Ngoài danh mục,
+48-15,student,8,Ôn 2,E6,Chính,Có
+31-22,see,3,Học,R23,Ngoài danh mục,
+31-22,see,7,Ôn 1,R6,Chính,Có
+31-22,see,9,Ôn 2,R17,Chính,Có
+29-12,that,3,Học,V18,Ngoài danh mục,
+28-6,not,3,Học,E5,Chính,Có
+28-6,not,4,Ôn 1,E16,Chính,Có
+28-6,not,5,Ôn 2,E17,Chính,Có
+10-1,at,3,Học,R1,Chính,Có
+10-1,at,9,Ôn 1,E15,Chính,Có
+10-1,at,14,Ôn 2,B8,Chính,Có
+38-5,do,3,Học,E5,Chính,Có
+38-5,do,6,Ôn 1,E19,Chính,Có
+38-5,do,8,Ôn 2,E4,Chính,Có
+51-15,home,3,Học,R1,Chính,Có
+51-15,home,4,Ôn 1,R18,Chính,Có
+51-15,home,9,Ôn 2,R17,Chính,Có
+29-4,but,3,Học,E5,Chính,Có
+29-4,but,4,Ôn 1,R18,Chính,Có
+29-4,but,7,Ôn 2,B3,Chính,Có
+29-10,so,3,Học,E5,Chính,Có
+29-10,so,6,Ôn 1,E20,Chính,Có
+29-10,so,10,Ôn 2,B2,Chính,Có
+57-4,go,3,Học,R1,Chính,Có
+57-4,go,4,Ôn 1,R26,Ngoài danh mục,
+57-4,go,9,Ôn 2,R17,Chính,Có
+6-10,time,3,Học,B33,Chính,Có
+6-10,time,7,Ôn 1,B3,Chính,Có
+6-10,time,9,Ôn 2,E15,Chính,Có
+51-5,come,3,Học,V2,Chính,
+51-5,come,8,Ôn 1,V8,Chính,Có
+51-5,come,12,Ôn 2,V21,Tự chọn,
+29-14,when,3,Học,E8,Chính,Có
+29-14,when,9,Ôn 1,E15,Chính,Có
+29-14,when,12,Ôn 2,B15,Chính,Có
+29-18,why,3,Học,V18,Ngoài danh mục,
+29-18,why,5,Ôn 1,V14,Tự chọn,
+29-18,why,10,Ôn 2,B9,Chính,Có
+5-4,day,3,Học,R23,Ngoài danh mục,
+5-4,day,8,Ôn 1,R40,Tự chọn,
+5-4,day,9,Ôn 2,R17,Chính,Có
+60-13,work,3,Học,E8,Chính,Có
+60-13,work,8,Ôn 1,E4,Chính,Có
+55-1,after,3,Học,R23,Ngoài danh mục,
+55-1,after,8,Ôn 1,E6,Chính,Có
+55-1,after,12,Ôn 2,B15,Chính,Có
+48-13,school,3,Học,R1,Chính,Có
+48-13,school,4,Ôn 1,R26,Ngoài danh mục,
+48-13,school,9,Ôn 2,R17,Chính,Có
+6-11,today,3,Học,V18,Ngoài danh mục,
+6-11,today,7,Ôn 1,R25,Tự chọn,
+6-11,today,13,Ôn 2,R3,Chính,Có
+2-18,start,3,Học,R1,Chính,Có
+2-18,start,9,Ôn 1,E15,Chính,Có
+2-18,start,14,Ôn 2,V19,Tự chọn,
+28-7,often,3,Học,V18,Ngoài danh mục,
+28-7,often,6,Ôn 1,E20,Chính,Có
+28-7,often,12,Ôn 2,R34,Tự chọn,
+24-16,eat,3,Học,R1,Chính,Có
+24-16,eat,6,Ôn 1,E20,Chính,Có
+24-16,eat,7,Ôn 2,R11,Chính,Có
+48-16,study,3,Học,R1,Chính,Có
+48-16,study,4,Ôn 1,R26,Ngoài danh mục,
+48-16,study,8,Ôn 2,E6,Chính,Có
+38-7,have to,3,Học,V2,Chính,
+38-7,have to,5,Ôn 1,V14,Tự chọn,
+38-7,have to,7,Ôn 2,V35,Tự chọn,
+6-8,o'clock,3,Học,R1,Chính,Có
+6-8,o'clock,7,Ôn 1,B3,Chính,Có
+6-8,o'clock,9,Ôn 2,E15,Chính,Có
+3-25,watch,3,Học,R1,Chính,Có
+3-25,watch,4,Ôn 1,R18,Chính,Có
+3-25,watch,12,Ôn 2,R24,Ngoài danh mục,
+33-7,no,4,Học,B25,Chính,Có
+33-7,no,10,Ôn 1,B14,Ngoài danh mục,
+33-7,no,12,Ôn 2,E13,Chính,Có
+7-9,listen,4,Học,B4,Chính,Có
+7-9,listen,6,Ôn 1,X7,Chính,Có
+7-9,listen,14,Ôn 2,R10,Ngoài danh mục,
+10-9,on,4,Học,E16,Chính,Có
+10-9,on,10,Ôn 1,E10,Chính,Có
+29-8,if,4,Học,B4,Chính,Có
+29-8,if,8,Ôn 1,B26,Chính,Có
+29-8,if,14,Ôn 2,B18,Chính,Có
+11-25,want,4,Học,B4,Chính,Có
+11-25,want,7,Ôn 1,R6,Chính,Có
+11-25,want,9,Ôn 2,E15,Chính,Có
+2-19,take,4,Học,B4,Chính,Có
+2-19,take,7,Ôn 1,R25,Tự chọn,
+16-2,before,4,Học,V11,Tự chọn,
+16-2,before,14,Ôn 1,B27,Chính,Có
+38-2,can,4,Học,B4,Chính,Có
+38-2,can,6,Ôn 1,E19,Chính,Có
+38-2,can,7,Ôn 2,B7,Chính,Có
+45-7,here,4,Học,R18,Chính,Có
+45-7,here,5,Ôn 1,V4,Chính,Có
+14-11,right,4,Học,B4,Chính,Có
+7-7,help,4,Học,B4,Chính,Có
+7-7,help,7,Ôn 1,B7,Chính,Có
+7-7,help,8,Ôn 2,R40,Tự chọn,
+32-12,house,4,Học,R18,Chính,Có
+32-12,house,9,Ôn 1,R17,Chính,Có
+32-12,house,12,Ôn 2,R24,Ngoài danh mục,
+32-16,room,4,Học,R18,Chính,Có
+32-16,room,5,Ôn 1,E17,Chính,Có
+32-16,room,10,Ôn 2,B14,Ngoài danh mục,
+45-6,far,4,Học,E16,Chính,Có
+45-6,far,6,Ôn 1,E20,Chính,Có
+27-11,street,4,Học,V11,Tự chọn,
+27-11,street,9,Ôn 1,X1,Tự chọn,
+27-11,street,11,Ôn 2,V28,Ngoài danh mục,
+45-11,near,4,Học,E16,Chính,Có
+45-11,near,6,Ôn 1,E20,Chính,Có
+45-11,near,9,Ôn 2,R17,Chính,Có
+50-10,shop,4,Học,B25,Chính,Có
+50-10,shop,7,Ôn 1,R6,Chính,Có
+50-10,shop,8,Ôn 2,E4,Chính,Có
+14-6,next to,4,Học,E16,Chính,Có
+14-6,next to,5,Ôn 1,E17,Chính,Có
+14-6,next to,9,Ôn 2,R17,Chính,Có
+56-8,train,4,Học,E16,Chính,Có
+56-8,train,11,Ôn 1,E23,Chính,Có
+44-15,that,5,Học,E11,Tự kiểm,
+44-17,their,5,Học,E17,Chính,Có
+44-17,their,8,Ôn 1,R40,Tự chọn,
+44-17,their,11,Ôn 2,E22,Chính,Có
+14-12,there,5,Học,E17,Chính,Có
+14-12,there,6,Ôn 1,X7,Chính,Có
+14-12,there,7,Ôn 2,B7,Chính,Có
+2-4,find,5,Học,V14,Tự chọn,
+2-4,find,9,Ôn 1,R17,Chính,Có
+2-4,find,10,Ôn 2,E10,Chính,Có
+21-19,wear,5,Học,V14,Tự chọn,
+21-19,wear,12,Ôn 1,R34,Tự chọn,
+21-2,clothes,5,Học,V14,Tự chọn,
+21-2,clothes,7,Ôn 1,R6,Chính,Có
+21-2,clothes,8,Ôn 2,B26,Chính,Có
+42-1,bag,5,Học,V4,Chính,Có
+42-1,bag,7,Ôn 1,R25,Tự chọn,
+42-1,bag,12,Ôn 2,B10,Chính,Có
+21-11,shirt,5,Học,V14,Tự chọn,
+21-11,shirt,7,Ôn 1,R6,Chính,Có
+58-1,colour,5,Học,E11,Tự kiểm,
+21-12,shoe,5,Học,E2,Chính,
+47-12,one,5,Học,E11,Tự kiểm,
+47-12,one,9,Ôn 1,E15,Chính,Có
+47-12,one,13,Ôn 2,E7,Ngoài danh mục,
+47-11,much,5,Học,E11,Tự kiểm,
+47-11,much,7,Ôn 1,B7,Chính,Có
+15-3,coffee,5,Học,V4,Chính,Có
+15-3,coffee,7,Ôn 1,E3,Chính,Có
+15-3,coffee,12,Ôn 2,B28,Tự kiểm,
+53-5,car,5,Học,E17,Chính,Có
+53-5,car,9,Ôn 1,R17,Chính,Có
+53-5,car,11,Ôn 2,V28,Ngoài danh mục,
+33-12,someone,5,Học,E17,Chính,Có
+Thêm,kid,5,Học,E17,Chính,Có
+Thêm,these,5,Học,E11,Tự kiểm,
+Thêm,these,7,Ôn 1,V35,Tự chọn,
+Thêm,mine,5,Học,E17,Chính,Có
+Thêm,mine,13,Ôn 1,E7,Ngoài danh mục,
+Thêm,yours,5,Học,E17,Chính,Có
+48-12,read,6,Học,R21,Ngoài danh mục,
+48-12,read,12,Ôn 1,R24,Ngoài danh mục,
+34-11,phone,6,Học,X7,Chính,Có
+34-11,phone,10,Ôn 1,B2,Chính,Có
+13-12,free,6,Học,R21,Ngoài danh mục,
+13-12,free,8,Ôn 1,E6,Chính,Có
+34-1,book,6,Học,X7,Chính,Có
+34-1,book,12,Ôn 1,R24,Ngoài danh mục,
+39-5,movie,6,Học,E20,Chính,Có
+39-5,movie,12,Ôn 1,R24,Ngoài danh mục,
+51-4,club,6,Học,X5,Chính,Có
+51-4,club,12,Ôn 1,V21,Tự chọn,
+11-8,enjoy,6,Học,X7,Chính,Có
+53-13,sport,6,Học,E19,Chính,Có
+53-13,sport,8,Ôn 1,E4,Chính,Có
+23-6,money,6,Học,V20,Tự chọn,
+23-6,money,7,Ôn 1,V35,Tự chọn,
+23-6,money,11,Ôn 2,E23,Chính,Có
+31-16,hear,6,Học,V20,Tự chọn,
+31-16,hear,7,Ôn 1,V35,Tự chọn,
+31-16,hear,10,Ôn 2,B9,Chính,Có
+6-15,weekend,6,Học,X7,Chính,Có
+6-15,weekend,11,Ôn 1,E23,Chính,Có
+47-13,some,7,Học,R25,Tự chọn,
+47-13,some,10,Ôn 1,B2,Chính,Có
+2-12,make,7,Học,R11,Chính,Có
+2-13,put,7,Học,R25,Tự chọn,
+2-13,put,10,Ôn 1,E10,Chính,Có
+50-2,buy,7,Học,R6,Chính,Có
+50-2,buy,9,Ôn 1,R17,Chính,Có
+50-2,buy,11,Ôn 2,E23,Chính,Có
+15-11,water,7,Học,B21,Chính,Có
+15-11,water,13,Ôn 1,V44,Ngoài danh mục,
+50-7,pay,7,Học,B7,Chính,Có
+19-7,food,7,Học,R25,Tự chọn,
+19-7,food,10,Ôn 1,B16,Chính,
+19-7,food,12,Ôn 2,V21,Tự chọn,
+15-4,drink,7,Học,B6,Chính,Có
+15-4,drink,12,Ôn 1,B15,Chính,Có
+45-3,arrive,7,Học,V35,Tự chọn,
+45-3,arrive,14,Ôn 1,B8,Chính,Có
+7-5,call,7,Học,B3,Chính,Có
+7-5,call,10,Ôn 1,B2,Chính,Có
+7-5,call,14,Ôn 2,B27,Chính,Có
+16-8,later,7,Học,V35,Tự chọn,
+16-8,later,12,Ôn 1,B28,Tự kiểm,
+16-8,later,13,Ôn 2,V44,Ngoài danh mục,
+55-4,end,7,Học,E24,Chính,Có
+6-12,tomorrow,7,Học,B3,Chính,Có
+6-12,tomorrow,13,Ôn 1,R3,Chính,Có
+6-12,tomorrow,14,Ôn 2,B18,Chính,Có
+34-6,list,7,Học,V35,Tự chọn,
+Thêm,those,7,Học,E3,Chính,Có
+Thêm,those,14,Ôn 1,V19,Tự chọn,
+Thêm,store,7,Học,E25,Chính,Có
+Thêm,worry,7,Học,V35,Tự chọn,
+Thêm,worry,9,Ôn 1,B13,Chính,Có
+Thêm,worry,12,Ôn 2,B15,Chính,Có
+31-17,hospital,8,Học,B26,Chính,Có
+48-4,course,8,Học,B19,Tự chọn,
+48-4,course,14,Ôn 1,B8,Chính,Có
+60-9,office,8,Học,V8,Chính,Có
+60-9,office,14,Ôn 1,B18,Chính,Có
+60-8,job,8,Học,V8,Chính,Có
+48-1,class,8,Học,E8,Chính,
+48-1,class,9,Ôn 1,E15,Chính,Có
+48-1,class,14,Ôn 2,B8,Chính,Có
+48-8,learn,8,Học,R23,Ngoài danh mục,
+48-8,learn,14,Ôn 1,R10,Ngoài danh mục,
+16-7,last,9,Học,E15,Chính,Có
+16-7,last,14,Ôn 1,B8,Chính,Có
+2-5,finish,9,Học,E15,Chính,Có
+2-5,finish,12,Ôn 1,B28,Tự kiểm,
+2-5,finish,14,Ôn 2,B8,Chính,Có
+45-12,station,9,Học,X1,Tự chọn,
+57-21,way,9,Học,V6,Chính,
+2-22,wait,9,Học,R17,Chính,Có
+2-22,wait,10,Ôn 1,V7,Chính,Có
+57-13,stop,9,Học,R17,Chính,Có
+57-13,stop,12,Ôn 1,B15,Chính,Có
+53-4,bus,9,Học,R17,Chính,Có
+53-4,bus,12,Ôn 1,B15,Chính,Có
+56-7,ticket,9,Học,R17,Chính,Có
+55-7,next,9,Học,E15,Chính,Có
+8-2,email,10,Học,B17,Tự chọn,
+8-2,email,14,Ôn 1,B18,Chính,Có
+14-5,left,10,Học,B9,Chính,Có
+14-5,left,14,Ôn 1,B8,Chính,Có
+50-9,price,10,Học,B2,Chính,Có
+35-6,message,10,Học,B2,Chính,Có
+7-19,talk,10,Học,V7,Chính,Có
+7-15,send,10,Học,V11,Tự chọn,
+2-14,remember,10,Học,V7,Chính,Có
+2-14,remember,14,Ôn 1,B8,Chính,Có
+Thêm,contact,10,Học,B14,Ngoài danh mục,
+Thêm,available,10,Học,B14,Ngoài danh mục,
+6-16,yesterday,11,Học,V24,Chính,Có
+2-21,turn,11,Học,V28,Ngoài danh mục,
+2-21,turn,14,Ôn 1,B8,Chính,Có
+16-1,ago,11,Học,B19,Tự chọn,
+11-12,happen,11,Học,V28,Ngoài danh mục,
+31-12,hand,11,Học,V28,Ngoài danh mục,
+31-23,sick,11,Học,E23,Chính,Có
+31-23,sick,13,Ôn 1,R3,Chính,Có
+9-10,ready,11,Học,V28,Ngoài danh mục,
+9-10,ready,12,Ôn 1,B10,Chính,Có
+9-10,ready,14,Ôn 2,B27,Chính,Có
+2-10,leave,12,Học,B15,Chính,Có
+2-10,leave,14,Ôn 1,B27,Chính,Có
+28-16,together,12,Học,B10,Chính,Có
+51-20,party,12,Học,V21,Tự chọn,
+46-8,plan,12,Học,B20,Ngoài danh mục,
+57-10,plan,12,Học,B10,Chính,Có
+59-2,cold,12,Học,X8,Chính,Có
+59-2,cold,13,Ôn 1,X6,Chính,Có
+59-11,weather,12,Học,R34,Tự chọn,
+59-11,weather,13,Ôn 1,E7,Ngoài danh mục,
+59-6,rain,12,Học,E13,Chính,Có
+Thêm,inside,12,Học,X8,Chính,Có
+31-2,better,13,Học,R3,Chính,Có
+31-13,head,13,Học,R3,Chính,Có
+31-7,doctor,13,Học,R3,Chính,Có
+17-22,tired,13,Học,X6,Chính,Có
+Thêm,hurt,13,Học,R3,Chính,Có
+51-13,group,14,Học,B25,Chính,
+51-17,member,14,Học,B18,Chính,Có
+11-10,form,14,Học,B4,Chính,

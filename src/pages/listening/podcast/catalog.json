@@ -6,7 +6,9 @@
     "titleVi": "Chiếc chìa khóa đỏ",
     "level": "A1",
     "audio": "listening/a1/the-little-red-key.mp3",
-    "audioType": "synthetic"
+    "audioType": "synthetic",
+    "estimatedMinutes": 1,
+    "completionRule": "free"
   },
   {
     "id": "the-first-flight",
@@ -15,7 +17,9 @@
     "titleVi": "Chuyến bay đầu tiên",
     "level": "A1",
     "audio": "listening/a1/the-first-flight.mp3",
-    "audioType": "synthetic"
+    "audioType": "synthetic",
+    "estimatedMinutes": 1,
+    "completionRule": "free"
   },
   {
     "id": "why-do-we-have-a-doorbell",
@@ -24,7 +28,9 @@
     "titleVi": "Vì sao nhà có chuông cửa?",
     "level": "A1",
     "audio": "listening/a1/why-do-we-have-a-doorbell.mp3",
-    "audioType": "synthetic"
+    "audioType": "synthetic",
+    "estimatedMinutes": 1,
+    "completionRule": "free"
   },
   {
     "id": "where-are-my-glasses",
@@ -33,7 +39,9 @@
     "titleVi": "Kính của tôi đâu rồi?",
     "level": "A1",
     "audio": "listening/a1/where-are-my-glasses.mp3",
-    "audioType": "synthetic"
+    "audioType": "synthetic",
+    "estimatedMinutes": 1,
+    "completionRule": "free"
   },
   {
     "id": "long-before-electric-lights",
@@ -42,7 +50,9 @@
     "titleVi": "Rất lâu trước khi có đèn điện",
     "level": "A1",
     "audio": "listening/a1/long-before-electric-lights.mp3",
-    "audioType": "synthetic"
+    "audioType": "synthetic",
+    "estimatedMinutes": 1,
+    "completionRule": "free"
   },
   {
     "id": "a-map-in-your-pocket",
@@ -51,7 +61,9 @@
     "titleVi": "Tấm bản đồ trong túi",
     "level": "A1",
     "audio": "listening/a1/a-map-in-your-pocket.mp3",
-    "audioType": "synthetic"
+    "audioType": "synthetic",
+    "estimatedMinutes": 1,
+    "completionRule": "free"
   },
   {
     "id": "a-day-and-a-night",
@@ -60,7 +72,9 @@
     "titleVi": "Một ngày và một đêm",
     "level": "A1",
     "audio": "listening/a1/a-day-and-a-night.mp3",
-    "audioType": "synthetic"
+    "audioType": "synthetic",
+    "estimatedMinutes": 1,
+    "completionRule": "free"
   },
   {
     "id": "voa-hello-im-anna",
@@ -70,6 +84,8 @@
     "audio": "listening/a1/voa-hello-im-anna.mp3",
     "source": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-2-hello/3113733.html",
     "audioType": "human-dialogue",
-    "sourceName": "VOA Learning English"
+    "sourceName": "VOA Learning English",
+    "estimatedMinutes": 1,
+    "completionRule": "free"
   }
 ]

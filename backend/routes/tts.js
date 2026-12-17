@@ -31,7 +31,7 @@ router.get('/', async (req, res) => {
   if (cached) {
     res.set({
       'Content-Type': 'audio/mpeg',
-      'Cache-Control': 'public, max-age=86400',
+      'Cache-Control': res.get('Cache-Control') ?? 'public, max-age=86400',
     });
     return res.send(cached);
   }
@@ -49,7 +49,7 @@ router.get('/', async (req, res) => {
 
     res.set({
       'Content-Type': 'audio/mpeg',
-      'Cache-Control': 'public, max-age=86400',
+      'Cache-Control': res.get('Cache-Control') ?? 'public, max-age=86400',
     });
     return res.send(buffer);
   } catch (err) {

@@ -11,41 +11,29 @@ export const Badge: FC<BadgeProps> = ({
   children,
   color = 'white',
   size = 'md',
-  shadow = true,
-  className = '',
+  shadow = false,
+  className,
   ...props
 }) => {
-  const baseStyles =
-    'inline-flex items-center font-black uppercase tracking-wider border-2 border-black dark:border-white rounded-full transition-all duration-200';
-
-  const shadowStyles = shadow
-    ? 'shadow-[2px_2px_0px_0px_rgba(0,0,0,1)] dark:shadow-[2px_2px_0px_0px_rgba(255,255,255,1)]'
-    : '';
-
   const colors = {
-    white: 'text-black dark:bg-white-700 dark:text-white',
-    blue: 'bg-blue-400 text-black dark:bg-blue-500 dark:text-white',
-    green: 'bg-lime-400 text-black dark:bg-lime-500 dark:text-black',
-    red: 'bg-red-400 text-black dark:bg-red-500 dark:text-white',
-    yellow: 'bg-amber-300 text-black dark:bg-amber-400 dark:text-black',
-    teal: 'bg-teal-400 text-black dark:bg-teal-500 dark:text-white',
+    white: 'bg-surface text-ink',
+    blue: 'bg-soft text-accent',
+    green: 'bg-action text-navy',
+    red: 'bg-red-50 text-red-800 dark:bg-red-950 dark:text-red-200',
+    yellow: 'bg-amber-100 text-amber-950',
+    teal: 'bg-highlight text-positive',
   };
-
-  const sizes = {
-    sm: 'px-2 py-0.5 text-[10px]',
-    md: 'px-3 py-1 text-xs',
-  };
-
-  const classes = cn(
-    baseStyles,
-    colors[color],
-    sizes[size],
-    shadowStyles,
-    className
-  );
-
   return (
-    <span className={classes} {...props}>
+    <span
+      className={cn(
+        'inline-flex items-center gap-1 rounded-full font-semibold',
+        colors[color],
+        size === 'sm' ? 'px-2 py-1 text-xs' : 'px-3 py-1 text-sm',
+        shadow && 'shadow-sm',
+        className,
+      )}
+      {...props}
+    >
       {children}
     </span>
   );

@@ -1,0 +1,308 @@
+﻿A1,Chủ đề,Hoạt động,Mã,Học liệu hoặc nhiệm vụ,Phút,Phạm vi,Nguồn hoặc ID,Buổi hoặc mốc ôn
+1,Làm quen,Gói mẫu,B42 V1,Hồ sơ và tên,60,Hồ sơ và tên. Xem buổi 1 và 2.,./A1_1_LESSON_PLAN.md,1 2
+1,Làm quen,Gói mẫu,V2,Quê quán,30,Quê quán. Xem buổi 6.,./A1_1_LESSON_PLAN.md,6
+1,Làm quen,Gói mẫu,Y1,Nghe số,30,Nghe số. Xem buổi 8.,./A1_1_LESSON_PLAN.md,8
+1,Làm quen,Tự kiểm,B24 B5,"Tự kiểm đọc, nghe và giới thiệu",30,"Tự kiểm đọc, nghe và giới thiệu. Xem buổi 10.",./A1_1_LESSON_PLAN.md,10
+1,Làm quen,Từ,30,Greetings & Expressions,15,"Chọn cụm phù hợp với nhiệm vụ của buổi, tự nhớ rồi đối chiếu.",./A1_VOCABULARY.csv,3
+1,Làm quen,Từ,41,Numbers 1-20,15,"Chọn cụm phù hợp với nhiệm vụ của buổi, tự nhớ rồi đối chiếu.",./A1_VOCABULARY.csv,7
+1,Làm quen,Từ,7,Communication Basics,15,"Chọn cụm phù hợp với nhiệm vụ của buổi, tự nhớ rồi đối chiếu.",./A1_VOCABULARY.csv,4 5
+1,Làm quen,Nghe,E2,ELLLO 2,15,Cặp hỏi đáp ngắn. Chọn một cảnh thay vì nghe hết các chủ đề.,https://www.elllo.org/class/A1/A1-02-Be-Yes-No-Questions.html,5
+1,Làm quen,Nghe,B37,Spelling names,10,"Đánh vần và xác nhận, chú ý chữ cái lặp.",https://learnenglishteens.britishcouncil.org/skills/listening/a1-listening/spelling-names,4
+1,Làm quen,Ôn,A1.1,Gợi nhớ cách quãng,20,"Sau mỗi buổi mốc, ôn 10 phút vào ngày +2 và +7. Chỉ tính mỗi lượt một lần.",./A1_PRIORITY_MAP.csv,6
+1,Làm quen,Nghe thêm,L01.1,What is your name?,10,"Nghe tên đầy đủ, cách đánh vần và tên gọi ngắn.",https://www.elllo.org/video/A1BEG/A1-002-SYUZAN-NAME.htm,4
+1,Làm quen,Nghe thêm,L01.2,Where are you from?,10,Nhận ra thành phố của người nói và một đặc điểm.,https://www.elllo.org/video/A1BEG/A1-023-DANDARA-WHERE-ARE-YOU-FROM.html,9
+1,Làm quen,Nghe thêm,L01.3,Meet the Teachers,15,Chỉ phần đầu. Todd sống hoặc đến từ đâu và làm nghề gì?,https://www.elllo.org/english/grammar/A1-01-Be-Verbs-Aimee-Todd-Introductions.htm,7
+1,Làm quen,Nghe thêm,L01.4 / B11,Meeting new people,10,Nghe riêng cảnh gặp mặt. Lời chào nào giúp bắt đầu cuộc trò chuyện?,https://learnenglish.britishcouncil.org/free-resources/speaking/a1/meeting-new-people,3
+1,Làm quen,Đọc thêm,T01,I Live in Pasadena,10,"Đọc bốn lượt đầu, tìm thành phố và bang. Bỏ phần dân số.",https://www.eslfast.com/easydialogs/ec/dailylife001.htm,9
+1,Làm quen,Nghe thêm,G01,Where are you from? · Maggie,5,Maggie đến từ thành phố nào?,https://www.elllo.org/video/A1BEG/A1-041-MAGGIE-WHERE-ARE-YOU-FROM.html,5
+1,Làm quen,Nghe lại,L01.1,What is your name?,5,"Buổi sau, nghe không chữ. So với lần đầu và đối chiếu đúng đoạn còn vướng.",https://www.elllo.org/video/A1BEG/A1-002-SYUZAN-NAME.htm,5
+1,Làm quen,Nghe lại,L01.3,Meet the Teachers,10,"Cuối chương, nghe lại không nhìn. Tự kể ý chính hoặc chọn một chi tiết mới.",https://www.elllo.org/english/grammar/A1-01-Be-Verbs-Aimee-Todd-Introductions.htm,9
+1,Làm quen,Tự chọn,V16,VOA 16,15,Nhiều quốc tịch và địa danh. Chỉ lấy một cuộc phỏng vấn sau B37.,https://learningenglish.voanews.com/a/lets-learn-english-lesson-16-where-are-you-from/3355849.html,
+1,Làm quen,Tự chọn,B19,Online course introductions,15,Đọc một hồ sơ làm mẫu. Không yêu cầu tự viết về trải nghiệm học trong quá khứ.,https://learnenglish.britishcouncil.org/free-resources/writing/a1/online-course-introductions,
+2,Gia đình và người quen,Từ,20,Family Members,25,"Chọn cụm phù hợp với nhiệm vụ của buổi, tự nhớ rồi đối chiếu.",./A1_VOCABULARY.csv,2 3
+2,Gia đình và người quen,Từ,13,Descriptive Adjectives,25,"Chọn cụm phù hợp với nhiệm vụ của buổi, tự nhớ rồi đối chiếu.",./A1_VOCABULARY.csv,5 6 8
+2,Gia đình và người quen,Từ,44,Personal Pronouns,25,"Chọn cụm phù hợp với nhiệm vụ của buổi, tự nhớ rồi đối chiếu.",./A1_VOCABULARY.csv,1 7
+2,Gia đình và người quen,Ngữ pháp,A1.2,"he/she/they, his/her và sở hữu, have/has",40,"Rút mẫu từ bài chính, làm câu mới rồi tự sửa.",../CURRICULUM_A1_B2.md,3 4 7 8 9
+2,Gia đình và người quen,Đọc,R27,My Wonderful Family,15,Quan hệ và nghề rõ. Hỏi ai chơi xe thay vì chỉ hỏi tên. Tránh nối Max với chó cùng tên ở R18.,a1-reading-2,3
+2,Gia đình và người quen,Nghe,B34,Introducing a friend,10,"Giới thiệu bạn ngắn, có chào hỏi qua lại.",https://learnenglishteens.britishcouncil.org/skills/listening/a1-listening/introducing-friend,1
+2,Gia đình và người quen,Nghe,E12,ELLLO 12,15,"Lấy phần mô tả người thân, không cần phần nhận xét phim.",https://www.elllo.org/class/A1/A1-12-Adjectives.html,6
+2,Gia đình và người quen,Nghe,V12,VOA 12,25,"Dùng ảnh để theo dõi quan hệ, tách đoạn nhớ nhà.",https://learningenglish.voanews.com/a/lets-learn-english-lesson-12-meet-my-family/3301733.html,4
+2,Gia đình và người quen,Ôn,A1.2,Gợi nhớ cách quãng,40,"Sau mỗi buổi mốc, ôn 10 phút vào ngày +2 và +7. Chỉ tính mỗi lượt một lần.",./A1_PRIORITY_MAP.csv,3 8
+2,Gia đình và người quen,Vận dụng,A1.2,Chú thích ảnh rồi mô tả để bạn nhận đúng người,20,"Viết và tự sửa khoảng 15 phút, nói khoảng 5 phút.",,10
+2,Gia đình và người quen,Nghe thêm,L02.1,Who do you meet every day?,10,Megan trông thế nào?,https://www.elllo.org/video/A1BEG/A1-040-ELISABETH-WHO-MEET-EVERY-DAY.html,5
+2,Gia đình và người quen,Nghe thêm,L02.2,Where is your family from?,10,Ghép người thân với quê quán.,https://www.elllo.org/video/A1BEG/A1-032-MIYU-WHERE-IS-YOUR-FAMILY-FROM.html,2
+2,Gia đình và người quen,Nghe thêm,L02.3,My Family,20,Nghe phần đầu về mẹ Katie. Bà dậy lúc nào và đi ngủ lúc nào?,https://www.elllo.org/english/grammar/A1-06-Third-Person-KatieTodd-Habits-Family.htm,9
+2,Gia đình và người quen,Nghe thêm,L02.4,Who are your friends?,15,Chọn hai người bạn và nghe điểm khác nhau.,https://www.elllo.org/video/A1BEG/A1-005-DESIREE-FRIENDS.htm,8
+2,Gia đình và người quen,Đọc thêm,T02,Talk about a family member,15,"Đọc lời kể về em gái, tìm hai chi tiết giúp nhận ra cô ấy.",https://www.elllo.org/video/A1BEG/A1-006-NERRY-DESCRIBE-FAMILY.htm,7
+2,Gia đình và người quen,Nghe thêm,G02,Who is your friend?,5,Julie và Cecilia có điểm gì chung?,https://www.elllo.org/video/A1BEG/A1-050-JULIE-WHO-IS-YOUR-FRIEND.html,6
+2,Gia đình và người quen,Nghe lại,L02.1,Who do you meet every day?,5,"Buổi sau, nghe không chữ. So với lần đầu và đối chiếu đúng đoạn còn vướng.",https://www.elllo.org/video/A1BEG/A1-040-ELISABETH-WHO-MEET-EVERY-DAY.html,6
+2,Gia đình và người quen,Nghe lại,L02.3,My Family,10,"Cuối chương, nghe lại không nhìn. Tự kể ý chính hoặc chọn một chi tiết mới.",https://www.elllo.org/english/grammar/A1-06-Third-Person-KatieTodd-Habits-Family.htm,11
+2,Gia đình và người quen,Tự kiểm,B31,Describing people,15,Hỏi quan hệ và đặc điểm chung của hai anh em.,https://learnenglishteens.britishcouncil.org/skills/listening/a1-listening/describing-people,11
+2,Gia đình và người quen,Tự chọn,R16,"My Best Friend, Tom",15,"Chi tiết ngoại hình hữu ích nhưng giọng trẻ nhỏ, kết bài lặp khen. Chỉ dùng đoạn nhận diện.",a1-reading-6,
+2,Gia đình và người quen,Tự chọn,E1,ELLLO 1,10,Chọn ảnh gia đình. Đưa phần nghề sang chương 2.,https://www.elllo.org/class/A1/A1-01-Be-Verbs-Jobs-Family.html,
+3,Một ngày của tôi,Từ,11,Daily Routines,25,"Chọn cụm phù hợp với nhiệm vụ của buổi, tự nhớ rồi đối chiếu.",./A1_VOCABULARY.csv,1 2
+3,Một ngày của tôi,Từ,6,Clock & Time,25,"Chọn cụm phù hợp với nhiệm vụ của buổi, tự nhớ rồi đối chiếu.",./A1_VOCABULARY.csv,3 4
+3,Một ngày của tôi,Từ,16,Duration & Frequency,25,"Chọn cụm phù hợp với nhiệm vụ của buổi, tự nhớ rồi đối chiếu.",./A1_VOCABULARY.csv,6 7 10
+3,Một ngày của tôi,Từ,55,Time Expressions,25,"Chọn cụm phù hợp với nhiệm vụ của buổi, tự nhớ rồi đối chiếu.",./A1_VOCABULARY.csv,5 8 10
+3,Một ngày của tôi,Ngữ pháp,A1.3,"Hiện tại đơn, do/does, at/on/in với giờ và lịch",40,"Rút mẫu từ bài chính, làm câu mới rồi tự sửa.",../CURRICULUM_A1_B2.md,1 3 9 11 12
+3,Một ngày của tôi,Đọc,R1,A Day in the Life of a Student,15,Mốc giờ tạo được lịch hoàn chỉnh. Thay câu hỏi món ăn bằng xác định giờ rảnh.,a1-reading-1,5
+3,Một ngày của tôi,Đọc,B22,A study timetable,15,"Giữ dạng bảng, tìm một khung rảnh thay vì dịch cả lịch.",https://learnenglish.britishcouncil.org/free-resources/reading/a1/study-timetable,9
+3,Một ngày của tôi,Nghe,E5,ELLLO 5,15,Chọn hội thoại 4 về đi làm. Buổi tiếp theo dùng một cặp hỏi đáp khác.,https://www.elllo.org/class/A1/A1-05-Verb-Yes-No-Questions.html,2 3
+3,Một ngày của tôi,Nghe,E8,ELLLO 8,20,"Lịch làm việc và ngày rảnh, dùng chọn ngày chung.",https://www.elllo.org/class/A1/A1-08-Days-of-Week.html,8
+3,Một ngày của tôi,Nghe,B33,Interview with a swimmer,25,"Nhiều mốc giờ nhưng một nhân vật chính, chia sáng và chiều.",https://learnenglishteens.britishcouncil.org/skills/listening/a1-listening/interview-swimmer,7
+3,Một ngày của tôi,Nghe,N01,Days of the Week · Meg & Todd,15,Từ câu hỏi về thứ Bảy đến lúc Todd kể về bãi biển. Vì sao Todd làm việc nhà vào thứ Bảy? Hội thoại có phản hồi tự nhiên. Dừng trước phần lịch dạy và lớp tiếng Nhật. Khác bài E8.,https://elllo.org/grammar/A1-08-Days-of-Week-Meg-Todd-Busy.htm,10
+3,Một ngày của tôi,Ôn,A1.3,Gợi nhớ cách quãng,40,"Sau mỗi buổi mốc, ôn 10 phút vào ngày +2 và +7. Chỉ tính mỗi lượt một lần.",./A1_PRIORITY_MAP.csv,4 9
+3,Một ngày của tôi,Vận dụng,A1.3,Ghi lịch và hỏi tìm khung giờ rảnh chung,20,"Viết và tự sửa khoảng 15 phút, nói khoảng 5 phút.",,12
+3,Một ngày của tôi,Nghe thêm,L03.1,Where do you go in the morning?,10,Lyra thích buổi sáng hay buổi tối?,https://www.elllo.org/video/A1BEG/A1-044-LYRA-WHERE-DO-YOU-GO-IN-THE-MORNING.html,1
+3,Một ngày của tôi,Nghe thêm,L03.2,What time do you get up?,20,"Nghe phần giờ thức dậy, so lịch của hai người.",https://www.elllo.org/english/grammar/A1-15-Time-Natalie-Todd-Habits.htm,4
+3,Một ngày của tôi,Nghe thêm,L03.3,Morning Routine,20,Nghe đoạn đầu về những hôm John dậy muộn.,https://www.elllo.org/english/grammar/A1-20-Adverbs-of-Frequency-Routines.htm,6
+3,Một ngày của tôi,Nghe thêm,L03.4,What do you do on your lunch break?,5,Kyle làm gì khi nghỉ trưa?,https://www.elllo.org/video/A1BEG/A1-031-KYLE-WHAT-DO-LUNCH-BREAK.html,5
+3,Một ngày của tôi,Đọc thêm,T03,A day in the life of an airline pilot,20,Đọc hai đoạn đầu về lịch của phi công Carole. Tìm một ngày làm khác thường.,https://test-english.com/reading/a1/a-day-in-the-life-of-an-airline-pilot-a1-english-reading-test/,11
+3,Một ngày của tôi,Nghe thêm,G03,Where do you go in the morning? · Neri,5,Neri đến đâu vào buổi sáng?,https://www.elllo.org/video/A1BEG/A1-009-NERRY-WHAT-DO-MORNING.htm,2
+3,Một ngày của tôi,Nghe lại,L03.1,Where do you go in the morning?,5,"Buổi sau, nghe không chữ. So với lần đầu và đối chiếu đúng đoạn còn vướng.",https://www.elllo.org/video/A1BEG/A1-044-LYRA-WHERE-DO-YOU-GO-IN-THE-MORNING.html,2
+3,Một ngày của tôi,Nghe lại,L03.3,Morning Routine,10,"Cuối chương, nghe lại không nhìn. Tự kể ý chính hoặc chọn một chi tiết mới.",https://www.elllo.org/english/grammar/A1-20-Adverbs-of-Frequency-Routines.htm,13
+3,Một ngày của tôi,Tự kiểm,B41,The school library,15,Tìm giờ mở cửa thư viện,https://learnenglishteens.britishcouncil.org/skills/reading/a1-reading/school-library,13
+3,Một ngày của tôi,Tự chọn,D1,A Day in the Life of a Student,5,Chọn câu 3 và 5 nghe giờ. Chấp nhận cả số viết bằng chữ khi chấm.,a1-listening-1,
+4,Nhà và khu phố,Từ,32,Home & Housing,25,"Chọn cụm phù hợp với nhiệm vụ của buổi, tự nhớ rồi đối chiếu.",./A1_VOCABULARY.csv,1 3
+4,Nhà và khu phố,Từ,26,Furniture & Objects,25,"Chọn cụm phù hợp với nhiệm vụ của buổi, tự nhớ rồi đối chiếu.",./A1_VOCABULARY.csv,2 4
+4,Nhà và khu phố,Từ,14,Direction & Position Words,25,"Chọn cụm phù hợp với nhiệm vụ của buổi, tự nhớ rồi đối chiếu.",./A1_VOCABULARY.csv,6 8 10
+4,Nhà và khu phố,Từ,45,Places & Directions,25,"Chọn cụm phù hợp với nhiệm vụ của buổi, tự nhớ rồi đối chiếu.",./A1_VOCABULARY.csv,6 7 12
+4,Nhà và khu phố,Ngữ pháp,A1.4,"there is/are, giới từ vị trí, can you chỉ đường",40,"Rút mẫu từ bài chính, làm câu mới rồi tự sửa.",../CURRICULUM_A1_B2.md,2 5 9 11
+4,Nhà và khu phố,Đọc,R18,My Cozy Home,10,"Chỉ đọc đoạn liệt kê phòng và đoạn từ My bedroom đến I sleep here every night. Ghép đồ với phòng, không dùng bộ câu hỏi cũ.",a1-reading-9,1
+4,Nhà và khu phố,Đọc,N02,Notices in a block of flats,15,Thông báo 1–3 ở khu căn hộ. Có giặt đồ Chủ nhật được không? Xe đạp để đâu? Tìm thông tin để làm đúng nội quy. Vẫn dùng E16 cho phần chỉ đường.,https://icanspeak.it/english/reading/a1-notices-in-flats,4
+4,Nhà và khu phố,Đọc,B25,Holiday home adverts,20,"So hai chỗ ở theo nhu cầu, không yêu cầu hiểu mọi tính từ.",https://learnenglish.britishcouncil.org/free-resources/reading/a1/holiday-home-adverts,5
+4,Nhà và khu phố,Nghe,E16,ELLLO 16,20,Phù hợp nối địa điểm với bản đồ.,https://www.elllo.org/class/A1/A1-16-Prepositions.html,9
+4,Nhà và khu phố,Nghe,V6,VOA 6,25,"Hỏi vị trí trong tòa nhà, xem hình khi cần phân biệt hướng.",https://learningenglish.voanews.com/a/lets-learn-english-lesson-6-where-is-the-gym/3225958.html,10
+4,Nhà và khu phố,Nghe,B4,Finding the library,20,Giữ đoạn hỏi đường. Tách quy định mượn sách và tiền phạt.,https://learnenglish.britishcouncil.org/free-resources/listening/a1/finding-library,11
+4,Nhà và khu phố,Ôn,A1.4,Gợi nhớ cách quãng,40,"Sau mỗi buổi mốc, ôn 10 phút vào ngày +2 và +7. Chỉ tính mỗi lượt một lần.",./A1_PRIORITY_MAP.csv,5 11
+4,Nhà và khu phố,Vận dụng,A1.4,Nhắn vị trí và chỉ đường tới một nơi trên bản đồ,20,"Viết và tự sửa khoảng 15 phút, nói khoảng 5 phút.",,12
+4,Nhà và khu phố,Nghe thêm,L04.1,Is your apartment big or small?,10,Căn hộ nhỏ nhưng phòng nào rộng?,https://www.elllo.org/video/A1BEG/A1-018-MIYU-HOUSE-APARTMENT-BIG.htm,1
+4,Nhà và khu phố,Nghe thêm,L04.2,Where is your house?,10,Tìm quốc gia và đặc điểm địa hình quanh làng.,https://www.elllo.org/video/A1BEG/A1-039-SYUZHAN-WHERE-IS-YOUR-HOUSE.html,6
+4,Nhà và khu phố,Nghe thêm,L04.3,My Hometown,20,"Nghe phần đầu, chọn điều Todd thích ở quê mình.",https://www.elllo.org/english/grammar/A1-07-Adjectives-Meg-Todd-Cities.htm,7
+4,Nhà và khu phố,Nghe thêm,L04.4,A Great Apartment,10,Hai người định xem nhà lúc nào? Tìm một ưu điểm của căn hộ.,https://www.eslfast.com/easydialogs/ec/housing04.htm,3
+4,Nhà và khu phố,Đọc thêm,T04,My neighborhood,20,"Đọc đoạn mở đầu, phác lại khu phố bằng vài từ.",https://test-english.com/reading/a1/neighborhood-reading-test/,8
+4,Nhà và khu phố,Nghe thêm,G04,Do you have a big yard?,5,Sân ở phía nào của ngôi nhà?,https://www.elllo.org/video/A1BEG/A1-046-SYUZHAN-BIG-YARD.html,2
+4,Nhà và khu phố,Nghe lại,L04.1,Is your apartment big or small?,5,"Buổi sau, nghe không chữ. So với lần đầu và đối chiếu đúng đoạn còn vướng.",https://www.elllo.org/video/A1BEG/A1-018-MIYU-HOUSE-APARTMENT-BIG.htm,2
+4,Nhà và khu phố,Nghe lại,L04.3,My Hometown,10,"Cuối chương, nghe lại không nhìn. Tự kể ý chính hoặc chọn một chi tiết mới.",https://www.elllo.org/english/grammar/A1-07-Adjectives-Meg-Todd-Cities.htm,13
+4,Nhà và khu phố,Tự kiểm,B39,Finding a home,15,Chọn nhà phù hợp,https://learnenglishteens.britishcouncil.org/skills/reading/a1-reading/finding-home,13
+4,Nhà và khu phố,Tự chọn,P1,Why Do We Have a Doorbell?,10,"Lý do dùng chuông cửa rõ, có door và inside. Đọc trước, nghe sau. 171 từ/phút.",../../src/pages/listening/podcast/content/why-do-we-have-a-doorbell.json,
+4,Nhà và khu phố,Tự chọn,V11,VOA 11,15,Nhiều điểm dừng và chơi chữ. Chọn một chặng.,https://learningenglish.voanews.com/a/lets-learn-english-lesson-11-this-is-my-neighborhood/3293986.html,
+5,Đồ dùng và quần áo,Từ,42,Objects & Tools,25,"Chọn cụm phù hợp với nhiệm vụ của buổi, tự nhớ rồi đối chiếu.",./A1_VOCABULARY.csv,1 2 8
+5,Đồ dùng và quần áo,Từ,12,Description,25,"Chọn cụm phù hợp với nhiệm vụ của buổi, tự nhớ rồi đối chiếu.",./A1_VOCABULARY.csv,3 7
+5,Đồ dùng và quần áo,Từ,21,Fashion,25,"Chọn cụm phù hợp với nhiệm vụ của buổi, tự nhớ rồi đối chiếu.",./A1_VOCABULARY.csv,5 6
+5,Đồ dùng và quần áo,Ngữ pháp,A1.5,"this/these, a/an/the, whose và mine/yours",40,"Rút mẫu từ bài chính, làm câu mới rồi tự sửa.",../CURRICULUM_A1_B2.md,2 4 9 10
+5,Đồ dùng và quần áo,Nghe,V4,VOA 4,25,Đồ trong túi có hình minh họa và mục tiêu tìm đồ.,https://learningenglish.voanews.com/a/lets-learn-english-lesson-4/3168920.html,1
+5,Đồ dùng và quần áo,Nghe,E17,ELLLO 17,20,Ghép đồ với người sở hữu. Tách từng cặp đối thoại.,https://www.elllo.org/class/A1/A1-17-Possessives.html,9
+5,Đồ dùng và quần áo,Đọc + nghe,P4,The Little Red Key,20,"Có bất ngờ cuối truyện. Đọc đoán chủ ảnh rồi nghe lại, tránh lộ đáp án. 162 từ/phút.",../../src/pages/listening/podcast/content/the-little-red-key.json,4
+5,Đồ dùng và quần áo,Ôn,A1.5,Gợi nhớ cách quãng,40,"Sau mỗi buổi mốc, ôn 10 phút vào ngày +2 và +7. Chỉ tính mỗi lượt một lần.",./A1_PRIORITY_MAP.csv,4 9
+5,Đồ dùng và quần áo,Vận dụng,A1.5,Viết tin tìm đồ và trả lời câu hỏi về màu hoặc chủ sở hữu,20,"Viết và tự sửa khoảng 15 phút, nói khoảng 5 phút.",,10
+5,Đồ dùng và quần áo,Nghe thêm,L05.1,Is your shirt comfortable?,10,Người nói thích chiếc áo vì sao?,https://www.elllo.org/video/A1BEG/A1-038-JULIE-IS-YOUR-SHIRT-COMFORTABLE.html,5
+5,Đồ dùng và quần áo,Nghe thêm,L05.2,What shop sells cheap clothes?,10,Cửa hàng nào được nhắc đến và giá thế nào?,https://www.elllo.org/video/A1BEG/A1-027-DANDARA-WHAT-SHOP-CHEAP-CLOTHES.html,6
+5,Đồ dùng và quần áo,Nghe thêm,L05.3,That and Those!,20,"Nghe đến khi biết giá áo, ai thấy đắt?",https://www.elllo.org/english/grammar/A1-11-Determiners-Natalie-Todd-Clothes.htm,7
+5,Đồ dùng và quần áo,Nghe thêm,L05.4,Colors!,15,"Nghe phần màu xanh, chọn hai vật cùng màu.",https://www.elllo.org/english/grammar/A1-02-Be-Verbs-Meg-Todd-Colors.htm,3
+5,Đồ dùng và quần áo,Đọc thêm,T05,Online shopping,20,Đọc lựa chọn mua sắm của Sara và lý do cô dùng điện thoại.,https://test-english.com/reading/a1/online-shopping/,8
+5,Đồ dùng và quần áo,Nghe thêm,G05,What does your favorite shop sell?,5,Cửa hàng bán hai loại đồ uống nào?,https://www.elllo.org/video/A1BEG/A1-025-ELISABETH-FAVORITE-SHOP%20SELL.html,6
+5,Đồ dùng và quần áo,Nghe lại,L05.1,Is your shirt comfortable?,5,"Buổi sau, nghe không chữ. So với lần đầu và đối chiếu đúng đoạn còn vướng.",https://www.elllo.org/video/A1BEG/A1-038-JULIE-IS-YOUR-SHIRT-COMFORTABLE.html,6
+5,Đồ dùng và quần áo,Đọc thêm,DCA05,What shop sells clothes for teens?,5,Cô bé mua quần áo ở đâu?,https://www.elllo.org/video/A1BEG/A1-045-JULIE-WHAT-SHOP-SELLS-CLOTHES-FOR-TEENS.html,11
+5,Đồ dùng và quần áo,Nghe lại,L05.3,That and Those!,5,"Cuối chương, nghe lại không nhìn. Tự kể ý chính hoặc chọn một chi tiết mới.",https://www.elllo.org/english/grammar/A1-11-Determiners-Natalie-Todd-Clothes.htm,11
+5,Đồ dùng và quần áo,Tự kiểm,E11,ELLLO 11,15,Hội thoại 2. Người nữ thích màu nào và người nam có đồng ý không?,https://www.elllo.org/class/A1/A1-11-Demonstratives.html,11
+5,Đồ dùng và quần áo,Tự chọn,V14,VOA 14,15,Nhiều lần thay đồ và tính từ. Dùng một cảnh sau E11.,https://learningenglish.voanews.com/a/lets-learn-english-lesson-14-how-about-this/3323771.html,
+6,Sở thích và khả năng,Từ,53,Sports,25,"Chọn cụm phù hợp với nhiệm vụ của buổi, tự nhớ rồi đối chiếu.",./A1_VOCABULARY.csv,5 6 9
+6,Sở thích và khả năng,Từ,39,Music & Performance,25,"Chọn cụm phù hợp với nhiệm vụ của buổi, tự nhớ rồi đối chiếu.",./A1_VOCABULARY.csv,1 7
+6,Sở thích và khả năng,Từ,3,Arts & Music,25,"Chọn cụm phù hợp với nhiệm vụ của buổi, tự nhớ rồi đối chiếu.",./A1_VOCABULARY.csv,2 3
+6,Sở thích và khả năng,Ngữ pháp,A1.6,"like + -ing, can/can’t, nối ý bằng and/but",40,"Rút mẫu từ bài chính, làm câu mới rồi tự sửa.",../CURRICULUM_A1_B2.md,2 4 10 11
+6,Sở thích và khả năng,Đọc,N03,Guess who?,20,"Đọc hai hồ sơ Maria và Tom. Nên rủ ai đi triển lãm, ai đi leo núi? Dựa vào chi tiết nào? Phân biệt sở thích của hai người lớn. Chỉ làm đủ 8 câu của nguồn nếu đọc cả bốn hồ sơ.",https://test-english.com/reading/a1/guess-who-a1-english-reading-test/,4
+6,Sở thích và khả năng,Đọc,X5,At the university sports club,20,Đọc áp phích chọn môn và giờ. Kiểm tra hình trước khi giao.,https://learnenglishteens.britishcouncil.org/sites/teens/files/at_the_university_sports_club_-_exercises_2.pdf,6
+6,Sở thích và khả năng,Nghe,E19,ELLLO 19,20,"Chọn một môn thể thao, tránh chấm thành ngữ cuối đoạn.",https://www.elllo.org/class/A1/A1-19-Can-Abilities.html,5
+6,Sở thích và khả năng,Nghe,E20,ELLLO 20,20,"Thói quen cuối tuần, tách đoạn đi làm.",https://www.elllo.org/class/A1/A1-20-Adverbs-Frequency.html,8
+6,Sở thích và khả năng,Nghe,X7,Where do you go on the weekend?,20,Hai người có hoạt động khác nhau tạo lý do nghe.,https://elllo.org/video/A1BEG/A1-015-SYUZAN-WHERE-GO-WEEKEND.htm,9
+6,Sở thích và khả năng,Ôn,A1.6,Gợi nhớ cách quãng,40,"Sau mỗi buổi mốc, ôn 10 phút vào ngày +2 và +7. Chỉ tính mỗi lượt một lần.",./A1_PRIORITY_MAP.csv,4 7
+6,Sở thích và khả năng,Vận dụng,A1.6,Rủ người có cùng sở thích và nói mình làm được gì,20,"Viết và tự sửa khoảng 15 phút, nói khoảng 5 phút.",,11
+6,Sở thích và khả năng,Nghe thêm,L06.1,Is Jazz music interesting for you?,10,Người kể thích nhạc jazz ở điểm nào?,https://www.elllo.org/video/A1BEG/A1-037-LYRA-JAZZ-MUSIC-INTERESTING.html,1
+6,Sở thích và khả năng,Nghe thêm,L06.2,Likes and Favorites,15,"Nghe hai sở thích đầu, tìm một điểm chung.",https://www.elllo.org/english/grammar/A1-03-Likes-Natalie-Todd-Farorites.htm,3
+6,Sở thích và khả năng,Nghe thêm,L06.3,My Abilities,20,"Nghe phần ca hát, người được hỏi tự đánh giá thế nào?",https://www.elllo.org/english/grammar/A1-19-Can-Ability.htm,7
+6,Sở thích và khả năng,Nghe thêm,L06.4,Walking the Dog,10,Nghe đầu cuộc nói chuyện và nhận ra loại thú nuôi.,https://www.eslfast.com/easydialogs/ec/dailylife004.htm,8
+6,Sở thích và khả năng,Đọc thêm,T06,What do you do with your free time?,20,"Đọc lời tâm sự về kỳ nghỉ, chọn một gợi ý cho người viết.",https://test-english.com/reading/a1/what-do-you-do-with-free-time/,10
+6,Sở thích và khả năng,Nghe thêm,G06,Do you play sports?,5,Kyle thích chơi môn gì?,https://www.elllo.org/video/A1BEG/A1-012-KYLE-PLAY-SPORTS.htm,2
+6,Sở thích và khả năng,Nghe lại,L06.1,Is Jazz music interesting for you?,5,"Buổi sau, nghe không chữ. So với lần đầu và đối chiếu đúng đoạn còn vướng.",https://www.elllo.org/video/A1BEG/A1-037-LYRA-JAZZ-MUSIC-INTERESTING.html,2
+6,Sở thích và khả năng,Nghe lại,L06.3,My Abilities,10,"Cuối chương, nghe lại không nhìn. Tự kể ý chính hoặc chọn một chi tiết mới.",https://www.elllo.org/english/grammar/A1-19-Can-Ability.htm,12
+6,Sở thích và khả năng,Tự kiểm,B30,Band auditions,15,Chọn nhạc cụ theo khả năng,https://learnenglishteens.britishcouncil.org/skills/listening/a1-listening/band-auditions,12
+6,Sở thích và khả năng,Tự chọn,V20,VOA 20,15,Cốt truyện tìm việc và từ chuyên môn lấn át sở thích. Chỉ lấy đoạn khả năng.,https://learningenglish.voanews.com/a/lets-learn-english-lesson-20-what-can-you-do/3384429.html,
+7,Mua sắm và ăn uống,Từ,15,Drinks & Dining Out,25,"Chọn cụm phù hợp với nhiệm vụ của buổi, tự nhớ rồi đối chiếu.",./A1_VOCABULARY.csv,9 12
+7,Mua sắm và ăn uống,Từ,24,Food & Meals,25,"Chọn cụm phù hợp với nhiệm vụ của buổi, tự nhớ rồi đối chiếu.",./A1_VOCABULARY.csv,4 5 7
+7,Mua sắm và ăn uống,Từ,50,Shopping & Money,25,"Chọn cụm phù hợp với nhiệm vụ của buổi, tự nhớ rồi đối chiếu.",./A1_VOCABULARY.csv,1 2
+7,Mua sắm và ăn uống,Từ,25,Fruits & Vegetables,25,"Chọn cụm phù hợp với nhiệm vụ của buổi, tự nhớ rồi đối chiếu.",./A1_VOCABULARY.csv,3 5
+7,Mua sắm và ăn uống,Ngữ pháp,A1.7,"some/any, đếm được, how much và I’d like",40,"Rút mẫu từ bài chính, làm câu mới rồi tự sửa.",../CURRICULUM_A1_B2.md,5 6 12 13
+7,Mua sắm và ăn uống,Đọc,R6,Buying New Clothes,15,"Có mục tiêu chọn món vừa người. Câu 2 dễ lẫn áo thấy trước với áo thử đầu tiên, hỏi vì sao loại từng áo.",a1-reading-15,1
+7,Mua sắm và ăn uống,Đọc,R11,Lily's Simple Meal,15,"Trình tự chế biến rõ. Cho xếp bước, minh họa crack và stir nếu cần.",a1-reading-10,4
+7,Mua sắm và ăn uống,Đọc,B21,A restaurant menu,20,Dùng toàn trang để luyện. Hỏi giờ mở cửa và so giá hai món.,https://learnenglish.britishcouncil.org/free-resources/reading/a1/restaurant-menu,10
+7,Mua sắm và ăn uống,Nghe,E3,ELLLO 3,15,Sở thích ăn uống và phản hồi ngắn.,https://www.elllo.org/class/A1/A1-03-Likes-Fruits.html,3
+7,Mua sắm và ăn uống,Nghe,E25,ELLLO 25,15,Nghe còn gì và thiếu gì để quyết định mua.,https://www.elllo.org/class/A1/A1-25-Any-Some.html,6
+7,Mua sắm và ăn uống,Nghe,B3,Booking a table,25,Có đổi giờ và số khách. Hỏi kết quả cuối cùng.,https://learnenglish.britishcouncil.org/free-resources/listening/a1/booking-table,11
+7,Mua sắm và ăn uống,Nghe,B6,Ordering in a café,20,Chọn một khách. Để đoạn đếm tiền thừa làm nâng cao.,https://learnenglish.britishcouncil.org/free-resources/listening/a1/ordering-cafe,13
+7,Mua sắm và ăn uống,Nghe,B7,Shopping for clothes,15,"Ngắn và có mục tiêu thử đồ, trả tiền.",https://learnenglish.britishcouncil.org/free-resources/listening/a1/shopping-clothes,2
+7,Mua sắm và ăn uống,Ôn,A1.7,Gợi nhớ cách quãng,40,"Sau mỗi buổi mốc, ôn 10 phút vào ngày +2 và +7. Chỉ tính mỗi lượt một lần.",./A1_PRIORITY_MAP.csv,6 12
+7,Mua sắm và ăn uống,Vận dụng,A1.7,Nhắn mua hộ rồi đổi món trong ngân sách,20,"Viết và tự sửa khoảng 15 phút, nói khoảng 5 phút.",,14
+7,Mua sắm và ăn uống,Nghe thêm,L07.1,Do you order food online?,10,Nghe lý do đặt đồ ăn và thời gian giao.,https://www.elllo.org/video/A1BEG/A1-043-MIYU-DO-YOU-ORDER-FOOD-ONLINE.html,9
+7,Mua sắm và ăn uống,Nghe thêm,L07.2,Making Breakfast,20,Nghe từ lúc bàn chuyện làm bữa sáng đến khi biết còn bao nhiêu trứng.,https://www.elllo.org/english/grammar/A1-25-Any-Some-Breakfast-Any-Some.htm,7
+7,Mua sắm và ăn uống,Nghe thêm,L07.3,How about a Pizza?,10,Nghe đến cuối để hiểu vì sao đề xuất bữa tối gây cười.,https://www.eslfast.com/easydialogs/ec/dailylife012.htm,8
+7,Mua sắm và ăn uống,Nghe thêm,L07.4 / E24,ELLLO 24,10,"Chỉ lấy lượt gọi đồ uống, bỏ các cảnh khác.",https://www.elllo.org/class/A1/A1-24-Articles.html,12
+7,Mua sắm và ăn uống,Đọc thêm,T07,Pancake Day (British traditions),15,"Đọc phần mở đầu và một phong tục làm bánh, bỏ thuật ngữ lễ nghi.",https://test-english.com/reading/a1/pancake-day-a1-english-reading-test/,8
+7,Mua sắm và ăn uống,Nghe thêm,G07,What desserts do you like?,5,Chọn một món tráng miệng Kyle thích.,https://www.elllo.org/video/A1BEG/A1-042-KYLE-WHAT-DESSERTS-DO-YOU-LIKE.html,10
+7,Mua sắm và ăn uống,Nghe lại,L07.1,Do you order food online?,5,"Buổi sau, nghe không chữ. So với lần đầu và đối chiếu đúng đoạn còn vướng.",https://www.elllo.org/video/A1BEG/A1-043-MIYU-DO-YOU-ORDER-FOOD-ONLINE.html,10
+7,Mua sắm và ăn uống,Nghe lại,L07.3,How about a Pizza?,10,"Cuối chương, nghe lại không nhìn. Tự kể ý chính hoặc chọn một chi tiết mới.",https://www.eslfast.com/easydialogs/ec/dailylife012.htm,14
+7,Mua sắm và ăn uống,Tự kiểm,M07,At the restaurant,8,Giữ riêng đến buổi cuối. Chọn món chay và đồ uống trong £6.,https://learnenglishteens.britishcouncil.org/skills/reading/a1-reading/restaurant,15
+7,Mua sắm và ăn uống,Tự kiểm,B36,Ordering food in a café,27,"Nghe đơn hàng, viết và nói theo thực đơn M07. Đọc M07 tính riêng.",https://learnenglishteens.britishcouncil.org/skills/listening/a1-listening/ordering-food-cafe,15
+7,Mua sắm và ăn uống,Tự chọn,R25,My Supermarket Trip,15,Danh sách mua sắm dễ hiểu nhưng lặp chuyện đi với mẹ. Chỉ dùng khi cần ôn thực phẩm.,a1-reading-3,
+7,Mua sắm và ăn uống,Tự chọn,V35,VOA 35,15,"Danh sách mua đồ dài, chọn phần sửa số lượng.",https://learningenglish.voanews.com/a/lets-learn-english-lesson-35-lets-make-dinner/3571922.html,
+8,Học và làm việc,Từ,46,Professions,25,"Chọn cụm phù hợp với nhiệm vụ của buổi, tự nhớ rồi đối chiếu.",./A1_VOCABULARY.csv,2 4 8
+8,Học và làm việc,Từ,48,School & Learning,25,"Chọn cụm phù hợp với nhiệm vụ của buổi, tự nhớ rồi đối chiếu.",./A1_VOCABULARY.csv,5 6
+8,Học và làm việc,Từ,60,Work & Career,25,"Chọn cụm phù hợp với nhiệm vụ của buổi, tự nhớ rồi đối chiếu.",./A1_VOCABULARY.csv,1 9 10
+8,Học và làm việc,Ngữ pháp,A1.8,"do/does, usually work và am working now",40,"Rút mẫu từ bài chính, làm câu mới rồi tự sửa.",../CURRICULUM_A1_B2.md,3 6 10 11
+8,Học và làm việc,Đọc,B26,Job adverts,20,Chỉ hai tin bán xe và quản lý tiếp thị. Che hai tin cuối.,https://learnenglish.britishcouncil.org/free-resources/reading/a1/job-adverts,9
+8,Học và làm việc,Nghe,E6,ELLLO 6,20,Đối chiếu nghề và nơi làm việc của người thứ ba.,https://www.elllo.org/class/A1/A1-06-Third-Person-Singular.html,3
+8,Học và làm việc,Nghe,V8,VOA 8,25,"Ngày đầu đi làm, lấy nhiệm vụ chính và giờ hẹn.",https://learningenglish.voanews.com/a/lets-learn-english-lesson-8-are-you-busy/3253185.html,7
+8,Học và làm việc,Nghe,Y2,Meeting a new team member,20,"Dùng ở chương 8, hỏi tên và bộ phận.",https://learnenglish.britishcouncil.org/free-resources/listening/a1/meeting-new-team-member,4
+8,Học và làm việc,Ôn,A1.8,Gợi nhớ cách quãng,40,"Sau mỗi buổi mốc, ôn 10 phút vào ngày +2 và +7. Chỉ tính mỗi lượt một lần.",./A1_PRIORITY_MAP.csv,4 10
+8,Học và làm việc,Vận dụng,A1.8,"Viết hồ sơ ngắn, hỏi nghề và nơi làm",20,"Viết và tự sửa khoảng 15 phút, nói khoảng 5 phút.",,11
+8,Học và làm việc,Nghe thêm,L08.1,Where do you eat lunch?,10,So chỗ ăn trưa của Miyu và đồng nghiệp.,https://www.elllo.org/video/A1BEG/A1-048-MIYU-WHERE-DO-YOU-EAT-LUNCH.html,1
+8,Học và làm việc,Nghe thêm,L08.2,Class Schedule,20,"Nghe đến tiết thứ hai, tìm môn hai giáo viên dạy giống nhau.",https://www.elllo.org/english/grammar/A1-14-Ordinal-Natalie-Todd-Class-Schedule.htm,5
+8,Học và làm việc,Nghe thêm,L08.3,Before Going to an Interview,10,Nghe đến cuối xem trang phục có gì bất thường.,https://www.eslfast.com/easydialogs/ec/jobs02.htm,10
+8,Học và làm việc,Nghe thêm,L08.4 / E4,ELLLO 4,10,Chỉ nghe chỗ làm và nghề của người đối thoại.,https://www.elllo.org/class/A1/A1-04-Verbs.html,2
+8,Học và làm việc,Đọc thêm,T08,Famous people’s first jobs,20,"Đọc phần mở đầu và một nghề đầu đời lạ. Nhận diện quá khứ, chưa cần chia động từ.",https://test-english.com/reading/a1/famous-peoples-first-jobs-reading-comprehension-test/,8
+8,Học và làm việc,Nghe thêm,G08,Who goes to school?,5,Mickey là ai và học cấp nào?,https://www.elllo.org/video/A1BEG/A1-030-MIYU-WHO-GOES-TO-SCHOOL.html,2
+8,Học và làm việc,Nghe lại,L08.1,Where do you eat lunch?,5,"Buổi sau, nghe không chữ. So với lần đầu và đối chiếu đúng đoạn còn vướng.",https://www.elllo.org/video/A1BEG/A1-048-MIYU-WHERE-DO-YOU-EAT-LUNCH.html,2
+8,Học và làm việc,Nghe lại,L08.3,Before Going to an Interview,10,"Cuối chương, nghe lại không nhìn. Tự kể ý chính hoặc chọn một chi tiết mới.",https://www.eslfast.com/easydialogs/ec/jobs02.htm,12
+8,Học và làm việc,Tự kiểm,B26,Job adverts,15,Chỉ hai tin cuối về giáo viên và điều dưỡng. Ghép nghề với nơi làm,https://learnenglish.britishcouncil.org/free-resources/reading/a1/job-adverts,12
+8,Học và làm việc,Tự chọn,R40,Working in a Team,20,"Hợp người làm phần mềm nhưng bị động, điều kiện và thuật ngữ dày. Chỉ lấy đoạn trạng thái công việc sau B26.",a1-reading-33,
+9,Đi lại,Từ,56,Transportation,25,"Chọn cụm phù hợp với nhiệm vụ của buổi, tự nhớ rồi đối chiếu.",./A1_VOCABULARY.csv,1 7
+9,Đi lại,Từ,57,Travel & Movement,25,"Chọn cụm phù hợp với nhiệm vụ của buổi, tự nhớ rồi đối chiếu.",./A1_VOCABULARY.csv,2 5 10
+9,Đi lại,Từ,27,Geography & Places,25,"Chọn cụm phù hợp với nhiệm vụ của buổi, tự nhớ rồi đối chiếu.",./A1_VOCABULARY.csv,3 4
+9,Đi lại,Ngữ pháp,A1.9,"when/which, from/to và giờ khởi hành",20,"Rút mẫu từ bài chính, làm câu mới rồi tự sửa.",../CURRICULUM_A1_B2.md,6 11
+9,Đi lại,Đọc,R17,My Bus Ride to School,10,Đọc từ I take the bus đến It takes about 20 minutes. Xác định nơi mua vé và thời lượng. Bỏ câu hỏi màu xe.,a1-reading-14,2
+9,Đi lại,Đọc,B23,An airport departures board,15,"Tra số chuyến, cửa và trạng thái. Không dùng để chấm nghe.",https://learnenglish.britishcouncil.org/free-resources/reading/a1/airport-departures-board,8
+9,Đi lại,Đọc,B13,A message to say you're late,15,Tính giờ đến dự kiến theo thời điểm gửi tin và số phút còn lại.,https://learnenglish.britishcouncil.org/free-resources/writing/a1/message-say-youre-late,10
+9,Đi lại,Nghe,E15,ELLLO 15,20,"Tách cách nói giờ và thông tin chuyến, không gộp hết một lượt.",https://www.elllo.org/class/A1/A1-15-Telling-Time.html,7
+9,Đi lại,Đọc + nghe,P2,A Map in Your Pocket,15,Lan tìm quán gần ga. Hỏi điểm mốc và thời gian đi bộ. Cho nghe từng câu. 155 từ/phút.,../../src/pages/listening/podcast/content/a-map-in-your-pocket.json,3
+9,Đi lại,Nghe,N04,Travelling by train or bus,25,"Times, bài 1, thông báo a–c rồi d. Tàu Liverpool xuất phát lúc nào sau khi trễ và ở sân ga nào? Cho sẵn tên ga. Đoạn d khó hơn vì có hai giờ. Bỏ phần chỉ đường dài nếu đã học E16.",https://english-practice.net/listening-exercises-a1-travelling-by-train-or-bus/,9
+9,Đi lại,Ôn,A1.9,Gợi nhớ cách quãng,40,"Sau mỗi buổi mốc, ôn 10 phút vào ngày +2 và +7. Chỉ tính mỗi lượt một lần.",./A1_PRIORITY_MAP.csv,3 9
+9,Đi lại,Vận dụng,A1.9,"Báo trễ, hẹn nơi gặp và xác nhận sân ga",20,"Viết và tự sửa khoảng 15 phút, nói khoảng 5 phút.",,11
+9,Đi lại,Nghe thêm,L09.1,Is your house near the station?,10,Nerry có thể đi bằng những phương tiện nào ở quê?,https://www.elllo.org/video/A1BEG/A1-019-NERRY-LIVE-NEAR-TRAIN-STATION.htm,1
+9,Đi lại,Nghe thêm,L09.2,The Airport,10,"Nghe giờ bay, giờ đến sân bay và giờ rời nhà.",https://www.eslfast.com/easydialogs/ec/travel04.htm,8
+9,Đi lại,Nghe thêm,L09.3,Does your town have nice parks?,10,Nghe số công viên và so sánh kích thước trước khi chọn điểm dừng.,https://www.elllo.org/video/A1BEG/A1-033-LYRA-DOES-YOUR-TOWN-HAVE-NICE-PARKS.html,4
+9,Đi lại,Nghe thêm,L09.4,My Hometown,20,"Chọn đoạn về nơi mua sắm trong thành phố, xác định điểm muốn ghé.",https://www.elllo.org/english/grammar/A1-21-There-is-are-Hometowns.htm,5
+9,Đi lại,Đọc thêm,T09,A trip around the USA,20,Đọc thư đến đoạn lên tàu. Chỉ tìm nơi vừa rời và nơi sắp đến.,https://test-english.com/reading/a1/a-trip-around-the-usa-reading-test/,6
+9,Đi lại,Nghe thêm,G09,Do you have a zoo in your town?,5,Trong thị trấn có sở thú không?,https://www.elllo.org/video/A1BEG/A1-047-ELISABETH-ZOO.html,2
+9,Đi lại,Nghe lại,L09.1,Is your house near the station?,5,"Buổi sau, nghe không chữ. So với lần đầu và đối chiếu đúng đoạn còn vướng.",https://www.elllo.org/video/A1BEG/A1-019-NERRY-LIVE-NEAR-TRAIN-STATION.htm,2
+9,Đi lại,Nghe lại,L09.3,Does your town have nice parks?,10,"Cuối chương, nghe lại không nhìn. Tự kể ý chính hoặc chọn một chi tiết mới.",https://www.elllo.org/video/A1BEG/A1-033-LYRA-DOES-YOUR-TOWN-HAVE-NICE-PARKS.html,12
+9,Đi lại,Tự kiểm,N05,Announcement at the station,15,Xác định sân ga mới và độ trễ,https://icanspeak.it/english/listening/a1-station-announcement,12
+9,Đi lại,Tự chọn,X1,Where to Take the Bus · 10 lượt đầu,15,Nghe tám lượt đầu để tìm số xe và đường. Tên riêng và quá khứ cuối đoạn gây khó. Không chấm station trong lượt này.,https://www.eslfast.com/robot/topics/transport/bus12.htm,
+10,Điện thoại và lời nhắn,Từ,35,Language Skills,25,"Chọn cụm phù hợp với nhiệm vụ của buổi, tự nhớ rồi đối chiếu.",./A1_VOCABULARY.csv,1 4 8
+10,Điện thoại và lời nhắn,Từ,2,Action Verbs,25,"Chọn cụm phù hợp với nhiệm vụ của buổi, tự nhớ rồi đối chiếu.",./A1_VOCABULARY.csv,3 9
+10,Điện thoại và lời nhắn,Ngữ pháp,A1.10,"Hiện tại tiếp diễn, can I, đại từ tân ngữ",40,"Rút mẫu từ bài chính, làm câu mới rồi tự sửa.",../CURRICULUM_A1_B2.md,3 7 10 11
+10,Điện thoại và lời nhắn,Nghe,E10,ELLLO 10,15,"Hội thoại 1. Ai đã gọi ai, ai sẽ đón ai lúc mấy giờ?",https://www.elllo.org/class/A1/A1-10-Object-Pronouns.html,2
+10,Điện thoại và lời nhắn,Nghe,B2,A voicemail message,20,"Tách lời tự động và lời người gọi, ghi tên và yêu cầu.",https://learnenglish.britishcouncil.org/free-resources/listening/a1/voicemail-message,4
+10,Điện thoại và lời nhắn,Nghe,B9,Checking understanding,15,Giữ câu xin nhắc lại. Không chấm tên dụng cụ.,https://learnenglish.britishcouncil.org/free-resources/speaking/a1/checking-understanding,5
+10,Điện thoại và lời nhắn,Nghe,N06,Using the Telephone,25,"Exercise 1, cuộc gọi Tony. Exercise 2, hội thoại 1 và 2. Ai nhờ gọi lại, khi nào? Người thứ hai hẹn ở đâu? Có hỏi lại số và đánh vần tên. Nghe ý định trước, số điện thoại sau.",https://english-practice.net/listening-exercises-a1-using-the-telephone/,6
+10,Điện thoại và lời nhắn,Nghe,N07,Phone call: When shall we meet?,15,Cả cuộc gọi 36 giây. Nhắn cho người thứ ba giờ và nơi gặp cuối cùng. Hai người đổi cả giờ lẫn chỗ. Không xem transcript trước khi chốt.,https://icanspeak.it/english/listening/a1-arranging-to-meet,10
+10,Điện thoại và lời nhắn,Ôn,A1.10,Gợi nhớ cách quãng,40,"Sau mỗi buổi mốc, ôn 10 phút vào ngày +2 và +7. Chỉ tính mỗi lượt một lần.",./A1_PRIORITY_MAP.csv,4 10
+10,Điện thoại và lời nhắn,Vận dụng,A1.10,Ghi lời nhắn và xác nhận thông tin nghe chưa rõ,20,"Viết và tự sửa khoảng 15 phút, nói khoảng 5 phút.",,11
+10,Điện thoại và lời nhắn,Nghe thêm,L10.1,Keeping up with Family,20,"Nghe đầu cuộc nói chuyện, so tần suất gọi và gặp người nhà.",https://www.elllo.org/english/grammar/A1-10-Object-Pronouns-Shantel-Todd-Family.htm,1
+10,Điện thoại và lời nhắn,Nghe thêm,L10.2,Your Email Address,10,Địa chỉ email thiếu gì? Dừng trước đoạn so sánh dài.,https://www.eslfast.com/easydialogs/ec/dailylife043.htm,5
+10,Điện thoại và lời nhắn,Nghe thêm,L10.3,Fix the Doorbell,10,"Nghe ba cặp hỏi đáp đầu. Ai sẽ tới, khi nào và vì việc gì?",https://www.eslfast.com/easydialogs/ec/housing05.htm,9
+10,Điện thoại và lời nhắn,Nghe thêm,L10.4 / V7,VOA 7,15,"Chỉ nghe cuộc gọi ở văn phòng, xác định người gọi.",https://learningenglish.voanews.com/a/lets-learn-english-lesson-7-what-are-you-doing/3240468.html,7
+10,Điện thoại và lời nhắn,Đọc thêm,T10,Email to a friend: I'm confined at home,20,"Đọc đầu email gửi Dom. Tìm lý do người viết đang ở nhà, chú ý bối cảnh phong tỏa.",https://test-english.com/reading/a1/email-to-a-friend-im-confined-at-home-a1-english-reading-test/,8
+10,Điện thoại và lời nhắn,Nghe thêm,G10,Where are your friends from?,5,Bạn bè của Julie đến từ đâu?,https://www.elllo.org/video/A1BEG/A1-010-JULIE-WHERE-FRIENDS-FROM.htm,2
+10,Điện thoại và lời nhắn,Nghe lại,L10.1,Keeping up with Family,5,"Buổi sau, nghe không chữ. So với lần đầu và đối chiếu đúng đoạn còn vướng.",https://www.elllo.org/english/grammar/A1-10-Object-Pronouns-Shantel-Todd-Family.htm,2
+10,Điện thoại và lời nhắn,Đọc thêm,DCA10,What is your schedule today?,5,Vì sao hôm nay Billy không đi làm?,https://www.elllo.org/video/A1BEG/A1-020-BILLIE-WHAT-YOUR-SCHEDULE-TODAY.htm,12
+10,Điện thoại và lời nhắn,Nghe lại,L10.3,Fix the Doorbell,5,"Cuối chương, nghe lại không nhìn. Tự kể ý chính hoặc chọn một chi tiết mới.",https://www.eslfast.com/easydialogs/ec/housing05.htm,12
+10,Điện thoại và lời nhắn,Tự kiểm,B28,Text messages to a friend,15,Ghi giờ và nơi hẹn cuối cùng trong tin nhắn,https://learnenglish.britishcouncil.org/free-resources/reading/a1/text-messages-friend,12
+10,Điện thoại và lời nhắn,Tự chọn,N08,Phone calls · Taking messages,15,Chỉ thư thoại a của David gửi Geena. Ghi ngày và giờ muốn gặp. Có bối cảnh công việc thật sự hữu ích. Bỏ qua số gọi lại dài ở lần đầu và hai tin nhiều thuật ngữ.,https://english-practice.net/listening-exercises-a1-phone-calls/,
+10,Điện thoại và lời nhắn,Tự chọn,B17,An email to confirm an appointment,15,"Email nhân sự có chỉ dẫn nhiều bước. Dời sang chương 10, chỉ viết xác nhận giờ.",https://learnenglish.britishcouncil.org/free-resources/writing/a1/email-confirm-appointment,
+11,Chuyện đã qua,Từ,19,Everyday Concepts,25,"Chọn cụm phù hợp với nhiệm vụ của buổi, tự nhớ rồi đối chiếu.",./A1_VOCABULARY.csv,3 9
+11,Chuyện đã qua,Từ,28,Grammar Adverbs,25,"Chọn cụm phù hợp với nhiệm vụ của buổi, tự nhớ rồi đối chiếu.",./A1_VOCABULARY.csv,2 10
+11,Chuyện đã qua,Từ,29,Grammar Connectors,25,"Chọn cụm phù hợp với nhiệm vụ của buổi, tự nhớ rồi đối chiếu.",./A1_VOCABULARY.csv,4 6 7
+11,Chuyện đã qua,Ngữ pháp,A1.11,"was/were, went/had, did và didn’t",40,"Rút mẫu từ bài chính, làm câu mới rồi tự sửa.",../CURRICULUM_A1_B2.md,1 3 4 11
+11,Chuyện đã qua,Nghe,E22,ELLLO 22,20,Câu ngắn phân biệt ở đâu và cảm nhận thế nào.,https://www.elllo.org/class/A1/A1-22-Was-Were.html,1
+11,Chuyện đã qua,Nghe,E23,ELLLO 23,15,Chỉ hội thoại 1. Dừng trước câu hỏi về cuối tuần.,https://www.elllo.org/class/A1/A1-23-Past-Tense.html,4
+11,Chuyện đã qua,Đọc + nghe,N09,A Lucky Day,30,"Đọc đến hết bữa trưa, đoán chuyện tiếp theo rồi nghe phần còn lại. Đi muộn sao vẫn may? Chi tiết nào làm bạn thấy may nhất? Lặp cấu trúc có dụng ý. Có thể gợi ý nghĩa phiếu mua một được hai trước khi đọc.",https://www.eslfast.com/easyread/es/easy043.htm,5
+11,Chuyện đã qua,Đọc + nghe,N10,The Wrong Train,30,"Đọc tới khi hai người lên tàu, sau đó nghe kết thúc. Vì sao câu cuối buồn cười? Dựa vào chi tiết nào ở đầu truyện? Gợi lại A1.9. Nhiều lượt đối đáp ngắn, cho biết JFK là sân bay. Nếu ngại lời kể xen thoại, đọc trước.",https://www.eslfast.com/easyread/es/easy173.htm,8
+11,Chuyện đã qua,Ôn,A1.11,Gợi nhớ cách quãng,40,"Sau mỗi buổi mốc, ôn 10 phút vào ngày +2 và +7. Chỉ tính mỗi lượt một lần.",./A1_PRIORITY_MAP.csv,4 8
+11,Chuyện đã qua,Vận dụng,A1.11,Nhắn cho bạn chuyện vừa xảy ra rồi kể chi tiết bất ngờ,20,"Viết và tự sửa khoảng 15 phút, nói khoảng 5 phút.",,11
+11,Chuyện đã qua,Nghe thêm,L11.1,Life History,15,So năm sinh và mốc tốt nghiệp của hai người.,https://www.elllo.org/english/grammar/A1-22-Meg-Was-Were.htm,2
+11,Chuyện đã qua,Nghe thêm,L11.2,SEA Travels -Thailand and Laos,25,"Nghe hành trình Đông Nam Á, chọn hai điểm đến và một kỷ niệm.",https://www.elllo.org/english/grammar/A1-23-Past-Tense.htm,7
+11,Chuyện đã qua,Nghe thêm,L11.3,I Need a Job,10,Vì sao người nói lại đi tìm việc? Gợi ý nghĩa laid off trước khi nghe.,https://www.eslfast.com/easydialogs/ec/jobs01.htm,6
+11,Chuyện đã qua,Nghe thêm,L11.4 / V24,VOA 24,15,"Chọn đoạn viết thư, nghe sự kiện vừa xảy ra, không phân tích mọi thì.",https://learningenglish.voanews.com/a/lets-learn-english-lesson-24-yesterday-was-amazing/3439164.html,9
+11,Chuyện đã qua,Đọc thêm,T11 / B16,A thank-you email,15,"Đọc thư cảm ơn, tìm người nhận và trải nghiệm khiến người viết biết ơn.",https://learnenglish.britishcouncil.org/free-resources/writing/a1/thank-you-email,10
+11,Chuyện đã qua,Nghe thêm,G11,Ten Things about Me!,5,Chọn một thông tin về Sarah rồi kể lại với she.,https://www.elllo.org/video/A1BEG/A1-001-SARAH-TEN-THINGS.htm,3
+11,Chuyện đã qua,Nghe lại,L11.1,Life History,5,"Buổi sau, nghe không chữ. So với lần đầu và đối chiếu đúng đoạn còn vướng.",https://www.elllo.org/english/grammar/A1-22-Meg-Was-Were.htm,3
+11,Chuyện đã qua,Nghe lại,L11.3,I Need a Job,10,"Cuối chương, nghe lại không nhìn. Tự kể ý chính hoặc chọn một chi tiết mới.",https://www.eslfast.com/easydialogs/ec/jobs01.htm,12
+11,Chuyện đã qua,Tự kiểm,E23,ELLLO 23,15,"Chỉ hội thoại 2, xác định chuyến đi và hoạt động",https://www.elllo.org/class/A1/A1-23-Past-Tense.html,12
+11,Chuyện đã qua,Tự chọn,N11,Don't Be Late,25,"Đọc phần chuẩn bị ra khỏi nhà và đoạn kết. Anh ấy dự tính rời nhà lúc nào và thực tế bị chậm bao lâu? Ôn giờ chương 3. Nhân vật vội ra khỏi nhà, đoạn cuối có từ về giao thông. Không cần chép.",https://www.eslfast.com/easyread/es/easy020.htm,
+11,Chuyện đã qua,Tự chọn,P6,Where Are My Glasses?,10,Câu chuyện có lý do để tìm đồ nhưng cuối có quá khứ tiếp diễn. Chỉ hỏi đồ ở đâu. 163 từ/phút.,../../src/pages/listening/podcast/content/where-are-my-glasses.json,
+12,Hẹn cuối tuần,Từ,5,Calendar & Dates,25,"Chọn cụm phù hợp với nhiệm vụ của buổi, tự nhớ rồi đối chiếu.",./A1_VOCABULARY.csv,3 4
+12,Hẹn cuối tuần,Từ,59,Weather & Climate,25,"Chọn cụm phù hợp với nhiệm vụ của buổi, tự nhớ rồi đối chiếu.",./A1_VOCABULARY.csv,5 6
+12,Hẹn cuối tuần,Từ,51,Social Life,25,"Chọn cụm phù hợp với nhiệm vụ của buổi, tự nhớ rồi đối chiếu.",./A1_VOCABULARY.csv,1 10
+12,Hẹn cuối tuần,Ngữ pháp,A1.12,"going to, lời rủ và lịch đã chốt",20,"Rút mẫu từ bài chính, làm câu mới rồi tự sửa.",../CURRICULUM_A1_B2.md,7 11
+12,Hẹn cuối tuần,Đọc,B15,A text message invitation,15,Tin rủ ngắn có thương lượng địa điểm.,https://learnenglish.britishcouncil.org/free-resources/writing/a1/text-message-invitation,9
+12,Hẹn cuối tuần,Đọc,N12,An invitation by text message,15,Đọc ba tin của Mira. Tìm cách liên hệ khi đến nơi. Lời đáp tính ở phần vận dụng.,https://icanspeak.it/english/reading/a1-text-invitation,9
+12,Hẹn cuối tuần,Nghe,E13,ELLLO 13,15,"So sánh tháng và mùa, bỏ chi tiết ngoài mục tiêu.",https://www.elllo.org/class/A1/A1-13-Months.html,3
+12,Hẹn cuối tuần,Nghe,V17,VOA 17,25,"Lịch bận và rảnh có mục tiêu rõ, chia theo ngày.",https://learningenglish.voanews.com/a/are-you-free-on-friday-lets-learn-english/3355785.html,8
+12,Hẹn cuối tuần,Nghe,B10,Making suggestions,20,Ghép lời đề xuất với phản hồi đồng ý. Bỏ phần dẫn và số liệu tiếp thị.,https://learnenglish.britishcouncil.org/free-resources/speaking/a1/making-suggestions,10
+12,Hẹn cuối tuần,Nghe,X8,Do you exercise in winter?,15,Phân biệt trong và ngoài nhà. Bỏ yêu cầu phân tích so sánh cuối.,https://www.elllo.org/video/A1BEG/A1-049-ELISABETH-EXERCISE-WINTER.html,5
+12,Hẹn cuối tuần,Ôn,A1.12,Gợi nhớ cách quãng,40,"Sau mỗi buổi mốc, ôn 10 phút vào ngày +2 và +7. Chỉ tính mỗi lượt một lần.",./A1_PRIORITY_MAP.csv,4 9
+12,Hẹn cuối tuần,Vận dụng,A1.12,"Trả lời lời mời và thống nhất giờ, nơi gặp",20,"Viết và tự sửa khoảng 15 phút, nói khoảng 5 phút.",,11
+12,Hẹn cuối tuần,Nghe thêm,L12.1,What do you do on the weekend?,10,Tìm hoạt động cuối tuần và một món mua về.,https://www.elllo.org/video/A1BEG/A1-034-BILLIE-WHAT-DO-YOU-DO-WEEKEND.html,1
+12,Hẹn cuối tuần,Nghe thêm,L12.2,Who visits you on the holidays?,15,Nghe về em gái đến thăm dịp nghỉ lễ và chọn món phù hợp.,https://www.elllo.org/video/A1BEG/A1-024-ELISABETH-WHO-VISITS-HOLIDAYS.html,2
+12,Hẹn cuối tuần,Nghe thêm,L12.3,Is It Raining?,10,Nghe lý do nên mang ô.,https://www.eslfast.com/easydialogs/ec/dailylife052.htm,6
+12,Hẹn cuối tuần,Nghe thêm,L12.4 / E14,ELLLO 14,15,"Lấy phần ngày sinh, xác định ngày có thể tổ chức tiệc.",https://www.elllo.org/class/A1/A1-14-Ordinals.html,4
+12,Hẹn cuối tuần,Đọc thêm,T12,My next summer holiday plan,20,So kế hoạch hè này với hè trước. Chỉ đọc phần đầu.,https://test-english.com/reading/a1/my-next-summer-holiday-plan-a1-english-reading-test/,7
+12,Hẹn cuối tuần,Nghe thêm,G12,Who do you eat dinner with?,5,Billie ăn tối cùng ai?,https://www.elllo.org/video/A1BEG/A1-016-BILLIE-WHO-DO-YOU-EAT-DINNER-WITH.htm,2
+12,Hẹn cuối tuần,Nghe lại,L12.1,What do you do on the weekend?,5,"Buổi sau, nghe không chữ. So với lần đầu và đối chiếu đúng đoạn còn vướng.",https://www.elllo.org/video/A1BEG/A1-034-BILLIE-WHAT-DO-YOU-DO-WEEKEND.html,2
+12,Hẹn cuối tuần,Nghe lại,L12.3,Is It Raining?,10,"Cuối chương, nghe lại không nhìn. Tự kể ý chính hoặc chọn một chi tiết mới.",https://www.eslfast.com/easydialogs/ec/dailylife052.htm,12
+12,Hẹn cuối tuần,Tự kiểm,B35,Inviting someone to the cinema,15,Chốt giờ và địa điểm xem phim,https://learnenglishteens.britishcouncil.org/skills/listening/a1-listening/inviting-someone-cinema,12
+12,Hẹn cuối tuần,Tự chọn,V21,VOA 21,15,Lời mời hữu ích nhưng phần thơ khó. Dừng khi chốt kế hoạch.,https://learningenglish.voanews.com/a/lets-learn-english-lesson-21-can-you-come-to-the-party/3406732.html,
+12,Hẹn cuối tuần,Tự chọn,R34,The Four Seasons,10,"Dễ hình dung nhưng khái quát bốn mùa, có thể đoán đáp án bằng kiến thức sẵn. Ưu tiên X8.",a1-reading-12,
+13,Cơ thể và sức khỏe,Từ,4,Body & Fitness,25,"Chọn cụm phù hợp với nhiệm vụ của buổi, tự nhớ rồi đối chiếu.",./A1_VOCABULARY.csv,2 4
+13,Cơ thể và sức khỏe,Từ,31,Health,25,"Chọn cụm phù hợp với nhiệm vụ của buổi, tự nhớ rồi đối chiếu.",./A1_VOCABULARY.csv,8 11
+13,Cơ thể và sức khỏe,Từ,22,Feelings & States,25,"Chọn cụm phù hợp với nhiệm vụ của buổi, tự nhớ rồi đối chiếu.",./A1_VOCABULARY.csv,5 6
+13,Cơ thể và sức khỏe,Từ,17,Emotions,25,"Chọn cụm phù hợp với nhiệm vụ của buổi, tự nhớ rồi đối chiếu.",./A1_VOCABULARY.csv,1 7 10
+13,Cơ thể và sức khỏe,Ngữ pháp,A1.13,"feel/have/hurt, hôm nay và hôm qua",20,"Rút mẫu từ bài chính, làm câu mới rồi tự sửa.",../CURRICULUM_A1_B2.md,3 8
+13,Cơ thể và sức khỏe,Đọc,R3,A Trip to the Doctor,10,"Chỉ đoạn đầu, dừng sau lời kể đau đầu ở phòng khám. Xác định hai triệu chứng, bỏ câu hỏi về thuốc.",a1-reading-11,3
+13,Cơ thể và sức khỏe,Nghe,X6,How are you today?,10,"Nhận biết phủ định mệt, phân biệt thời tiết với cảm giác.",https://www.elllo.org/video/A1BEG/A1-026-MIYU-HOW-ARE-YOU-TODAY.html,1
+13,Cơ thể và sức khỏe,Nghe,N13,Health · Health problems / Making an appointment,25,Health problems a–c và cuộc gọi Adli trong Making an appointment. Ghép triệu chứng rồi ghi lịch hẹn.,https://english-practice.net/listening-exercises-a1-health-2/,9
+13,Cơ thể và sức khỏe,Nghe,N14,VOA 27 · I Can’t Come In,25,Từ lúc Anna gọi cấp trên tới lúc báo không đi làm được. Đoạn gọi bác sĩ đến lúc xác nhận ho. Anna gọi hai người với hai mục đích gì? Viết tin báo nghỉ cho nhóm. Bỏ qua đoạn kể việc hôm qua ở lượt đầu. Nghe tiếp chuyện nhiệt kế nếu thích. Không đòi hiểu trọn video.,https://learningenglish.voanews.com/a/lets-learn-english-lesson-27-i-cant-come-in/3457316.html,10
+13,Cơ thể và sức khỏe,Ôn,A1.13,Gợi nhớ cách quãng,40,"Sau mỗi buổi mốc, ôn 10 phút vào ngày +2 và +7. Chỉ tính mỗi lượt một lần.",./A1_PRIORITY_MAP.csv,4 10
+13,Cơ thể và sức khỏe,Vận dụng,A1.13,Viết tin báo nghỉ và gọi cho đồng nghiệp,20,"Viết và tự sửa khoảng 15 phút, nói khoảng 5 phút.",,11
+13,Cơ thể và sức khỏe,Nghe thêm,L13.1,A Stomachache,10,Người nói thấy thế nào và đã ăn gì? Không suy ra chẩn đoán.,https://www.eslfast.com/easydialogs/ec/health01.htm,2
+13,Cơ thể và sức khỏe,Nghe thêm,L13.2,A Sore Hand,10,Tay nào đau và người nói thường dùng tay nào để viết?,https://www.eslfast.com/easydialogs/ec/health20.htm,4
+13,Cơ thể và sức khỏe,Nghe thêm,L13.3 / B29,A good night's sleep,20,"Nghe lời khuyên đầu về giấc ngủ, bỏ phần khó nếu cần.",https://learnenglishteens.britishcouncil.org/skills/listening/a1-listening/good-nights-sleep,7
+13,Cơ thể và sức khỏe,Nghe thêm,L13.4,Are You Sleepy?,10,"Nghe câu mở đầu và kết thúc, thử đoán ai ngủ quên.",https://www.eslfast.com/easydialogs/ec/dailylife020.htm,6
+13,Cơ thể và sức khỏe,Đọc thêm,T13,It's So Hot,15,"Đọc cuộc trò chuyện về ngày nóng, tìm nguyên nhân gây khó chịu và lúc có người đến.",https://www.eslfast.com/easydialogs/ec/dailylife053.htm,5
+13,Cơ thể và sức khỏe,Nghe thêm,G13,Is your house cold in winter?,5,Julie thấy lạnh ở đâu và thứ gì giúp cô thấy ấm?,https://www.elllo.org/video/A1BEG/A1-021-JULIE-IS-YOUR-HOUSE-COLD-IN-WINTER.html,3
+13,Cơ thể và sức khỏe,Nghe lại,L13.1,A Stomachache,5,"Buổi sau, nghe không chữ. So với lần đầu và đối chiếu đúng đoạn còn vướng.",https://www.eslfast.com/easydialogs/ec/health01.htm,3
+13,Cơ thể và sức khỏe,Đọc thêm,DCA13,What foods do you dislike?,5,Tìm một món Julie thích và một nguyên liệu cô không thích.,https://www.elllo.org/video/A1BEG/A1-035-JULIE-WHAT-FOODS-DO-YOU-DISLIKE.html,12
+13,Cơ thể và sức khỏe,Nghe lại,L13.3,A good night's sleep,5,"Cuối chương, nghe lại không nhìn. Tự kể ý chính hoặc chọn một chi tiết mới.",https://learnenglishteens.britishcouncil.org/skills/listening/a1-listening/good-nights-sleep,12
+13,Cơ thể và sức khỏe,Tự kiểm,N15,Voicemail: your doctor's appointment,15,Nghe lịch mới và việc cần làm,https://icanspeak.it/english/listening/a1-doctors-voicemail,12
+13,Cơ thể và sức khỏe,Tự chọn,Y4,Calling in Sick,5,Chỉ lấy ba lượt đầu cuộc gọi 1. Phần sau có bệnh và thuốc chuyên biệt.,https://www.eslfast.com/robot/topics/health/health09.htm,
+14,Đến một nơi mới,Từ,1,Academic Skills,25,"Chọn cụm phù hợp với nhiệm vụ của buổi, tự nhớ rồi đối chiếu.",./A1_VOCABULARY.csv,1 6
+14,Đến một nơi mới,Từ,10,Core Prepositions,25,"Chọn cụm phù hợp với nhiệm vụ của buổi, tự nhớ rồi đối chiếu.",./A1_VOCABULARY.csv,3 4
+14,Đến một nơi mới,Từ,38,Modals & Auxiliaries,25,"Chọn cụm phù hợp với nhiệm vụ của buổi, tự nhớ rồi đối chiếu.",./A1_VOCABULARY.csv,5 8
+14,Đến một nơi mới,Ngữ pháp,A1.14,"Ôn câu hỏi, chỉ dẫn, việc đã làm và dự định",40,"Rút mẫu từ bài chính, làm câu mới rồi tự sửa.",../CURRICULUM_A1_B2.md,5 9 10 11
+14,Đến một nơi mới,Đọc,Y3,A poster at work,15,Tìm giờ và phòng học yoga trong thông báo nội bộ.,https://learnenglish.britishcouncil.org/free-resources/reading/a1/poster-work,6
+14,Đến một nơi mới,Đọc,B27,Notes at work,15,"Tìm việc, hạn hoặc địa điểm. Chỉ ghi tên nếu có.",https://learnenglish.britishcouncil.org/free-resources/reading/a1/notes-work,8
+14,Đến một nơi mới,Đọc,B18,Instructions for a colleague,20,"Đọc việc cần làm trong email. Chọn người phụ trách, chưa viết lời nhắc ở lượt này.",https://learnenglish.britishcouncil.org/free-resources/writing/a1/instructions-colleague,9
+14,Đến một nơi mới,Nghe,B8,The first English class,25,Nghe cả chỉ dẫn và lịch lớp. Vẽ đường lên phòng rồi ghi ngày và giờ.,https://learnenglish.britishcouncil.org/free-resources/listening/a1/first-english-class,7
+14,Đến một nơi mới,Ôn,A1.14,Gợi nhớ cách quãng,40,"Sau mỗi buổi mốc, ôn 10 phút vào ngày +2 và +7. Chỉ tính mỗi lượt một lần.",./A1_PRIORITY_MAP.csv,4 9
+14,Đến một nơi mới,Vận dụng,A1.14,"Ghi lịch, viết lời nhắc rồi hỏi đường và xác nhận việc cần làm",20,"Viết và tự sửa khoảng 15 phút, nói khoảng 5 phút.",,11
+14,Đến một nơi mới,Nghe thêm,L14.1,What languages do you speak?,20,Nghe phần ngôn ngữ Abidemi sử dụng và mức độ tự tin.,https://www.elllo.org/english/grammar/A1-18-NationalitiesAbidemi-Todd-Languages.htm,1
+14,Đến một nơi mới,Nghe thêm,L14.2,Is your house or apartment new?,10,Người kể có thích căn hộ cũ không? Vì sao?,https://www.elllo.org/video/A1BEG/A1-011-DANDARA-HOUSE-APARTMENT-NEW.htm,3
+14,Đến một nơi mới,Nghe thêm,L14.3,House and Things,15,"Nghe đến danh sách phòng, xác định phòng dùng để học.",https://www.elllo.org/english/grammar/A1-24-Articles-House.htm,4
+14,Đến một nơi mới,Nghe thêm,L14.4,Does your town or city have a mall?,10,Nghe những loại cửa hàng trong trung tâm và cửa hàng yêu thích.,https://www.elllo.org/video/A1BEG/A1-036-KYLE-TOWN-CITY-MALL.html,5
+14,Đến một nơi mới,Đọc thêm,T14,My life abroad,20,"Đọc hai hồ sơ đầu về cuộc sống ở nước ngoài, so cách mỗi người học ngôn ngữ mới.",https://test-english.com/reading/a1/my-life-abroad-a1-english-reading-test/,2
+14,Đến một nơi mới,Nghe thêm,G14,What is in your house?,5,Sarah kể tên hai đồ dùng nào?,https://www.elllo.org/video/A1BEG/A1-008-SARAH-HOUSE.htm,2
+14,Đến một nơi mới,Nghe lại,L14.1,What languages do you speak?,5,"Buổi sau, nghe không chữ. So với lần đầu và đối chiếu đúng đoạn còn vướng.",https://www.elllo.org/english/grammar/A1-18-NationalitiesAbidemi-Todd-Languages.htm,2
+14,Đến một nơi mới,Nghe lại,L14.3,House and Things,10,"Cuối chương, nghe lại không nhìn. Tự kể ý chính hoặc chọn một chi tiết mới.",https://www.elllo.org/english/grammar/A1-24-Articles-House.htm,10
+14,Đến một nơi mới,Tự kiểm,M14,A poster for exam candidates,12,Giữ riêng đến buổi cuối. Áp phích 1 và 2. Tìm giấy tờ và hai mốc giờ.,https://learnenglish.britishcouncil.org/free-resources/reading/a1/poster-exam-candidates,12
+14,Đến một nơi mới,Tự kiểm,B1,A request from your boss,33,"Nghe yêu cầu, đối chiếu dữ kiện trước khi viết và nói. Đọc M14 tính riêng.",https://learnenglish.britishcouncil.org/free-resources/listening/a1/request-your-boss,12
+14,Đến một nơi mới,Tự chọn,V19,VOA 19,15,"Chuyện nghề và việc mới khá dài, chọn đoạn hẹn bắt đầu.",https://learningenglish.voanews.com/a/lets-learn-english-lesson-19-when-do-you-start/3357760.html,

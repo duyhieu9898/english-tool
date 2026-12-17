@@ -1,17 +1,26 @@
 @import 'tailwindcss';
+@import './theme/foundation.css';
 
 /* Enable class-based dark mode in Tailwind V4 */
 @custom-variant dark (&:where(.dark, .dark *));
 
 @layer base {
   body {
-    @apply antialiased text-gray-900 bg-gray-50 dark:bg-gray-950 dark:text-gray-100;
+    @apply antialiased text-ink bg-canvas;
   }
 
   button,
   a,
   [role='button'] {
     touch-action: manipulation;
+  }
+}
+
+@layer utilities {
+  @media (pointer: coarse) {
+    .touch-target {
+      min-height: 2.75rem;
+    }
   }
 }
 

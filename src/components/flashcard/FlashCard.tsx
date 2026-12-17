@@ -33,7 +33,9 @@ export const FlashCard: React.FC<FlashCardProps> = ({
   useEffect(() => {
     if (autoPlayTts) {
       // small delay to let UI render
-      const timer = setTimeout(() => speak(word.term), 300);
+      const timer = setTimeout(() => {
+        if (!document.querySelector('dialog[open], [data-slot=dialog]')) speak(word.term);
+      }, 300);
       return () => clearTimeout(timer);
     }
   }, [word.term, autoPlayTts, speak]);
@@ -87,7 +89,7 @@ export const FlashCard: React.FC<FlashCardProps> = ({
       <>
         {parts.map((part, i) =>
           part.toLowerCase() === term.toLowerCase() ? (
-            <strong key={i} className="font-bold text-gray-900 dark:text-white">
+            <strong key={i} className="font-bold text-ink">
               {part}
             </strong>
           ) : (
@@ -113,7 +115,7 @@ export const FlashCard: React.FC<FlashCardProps> = ({
           data-testid="e2e-vocab-flashcard"
         >
           {/* Front Face */}
-          <div className="absolute w-full h-full backface-hidden bg-white dark:bg-gray-900 rounded-3xl shadow-xl flex flex-col items-center justify-center p-6 text-center border-2 border-transparent">
+          <div inert={flipped} className="absolute w-full h-full backface-hidden bg-surface rounded-panel border-2 border-divider flex flex-col items-center justify-center p-6 text-center ">
             <Button
               variant="ghost"
               size="sm"
@@ -121,26 +123,26 @@ export const FlashCard: React.FC<FlashCardProps> = ({
                 e.stopPropagation();
                 speak(word.term);
               }}
-              className="absolute top-4 right-4 p-3 text-gray-400 hover:text-blue-500 z-10"
+              className="absolute top-4 right-4 p-3 text-muted hover:text-accent z-10"
               title="Listen"
             >
               <Volume2 className="w-6 h-6" />
             </Button>
 
-            <h2 className="text-4xl sm:text-5xl font-black text-gray-900 dark:text-white lowercase">
+            <h2 className="text-4xl sm:text-5xl font-black text-ink lowercase">
               {word.term}
             </h2>
             {word.phonetic && (
-              <span className="text-base font-mono text-gray-500 dark:text-gray-400 mt-1">
+              <span className="text-base font-mono text-muted mt-1">
                 {word.phonetic}
               </span>
             )}
-            <span className="text-lg font-medium text-blue-600 dark:text-blue-400 mt-1 mb-4">
+            <span className="text-lg font-medium text-accent mt-1 mb-4">
               {word.modifiers || 'word'}
             </span>
             {word.full_sentence && (
-              <div className="p-4 bg-blue-50 dark:bg-gray-800/50 rounded-2xl w-full">
-                <p className="text-sm sm:text-base text-gray-700 dark:text-gray-300 italic whitespace-pre-line text-left">
+              <div className="p-4 bg-soft rounded-control w-full">
+                <p className="text-sm sm:text-base text-muted italic whitespace-pre-line text-left">
                   {highlightWord(word.full_sentence, word.term)}
                 </p>
               </div>
@@ -153,7 +155,8 @@ export const FlashCard: React.FC<FlashCardProps> = ({
 
           {/* Back Face */}
           <div
-            className="absolute w-full h-full backface-hidden bg-white dark:bg-gray-900 rounded-3xl shadow-xl flex flex-col p-6 sm:p-8"
+            inert={!flipped}
+            className="absolute w-full h-full backface-hidden bg-surface rounded-panel border-2 border-divider flex flex-col p-6 sm:p-8"
             style={{ transform: 'rotateY(180deg)' }}
           >
             <div className="flex-1 flex flex-col items-center justify-center text-center relative">
@@ -164,21 +167,21 @@ export const FlashCard: React.FC<FlashCardProps> = ({
                   e.stopPropagation();
                   speak(word.term);
                 }}
-                className="absolute top-0 right-0 p-3 text-gray-400 hover:text-blue-500 z-10"
+                className="absolute top-0 right-0 p-3 text-muted hover:text-accent z-10"
                 title="Listen"
               >
                 <Volume2 className="w-6 h-6" />
               </Button>
 
-              <h2 className="text-3xl sm:text-4xl font-black text-gray-900 dark:text-white lowercase mt-8">
-                {word.meaning || 'Meaning not updated'}
+              <h2 className="text-3xl sm:text-4xl font-black text-ink lowercase mt-8">
+                {word.meaning || 'No meaning available'}
               </h2>
-              <span className="text-lg font-medium text-blue-600 dark:text-blue-400 mb-4">
+              <span className="text-lg font-medium text-accent mb-4">
                 {word.modifiers || 'word'}
               </span>
               {word.full_sentence && (
-                <div className="p-4 bg-blue-50 dark:bg-gray-800/50 rounded-2xl w-full">
-                  <p className="text-sm sm:text-base text-gray-700 dark:text-gray-300 italic whitespace-pre-line text-left">
+                <div className="p-4 bg-soft rounded-control w-full">
+                  <p className="text-sm sm:text-base text-muted italic whitespace-pre-line text-left">
                     {highlightWord(word.full_sentence, word.term)}
                   </p>
                 </div>
@@ -199,20 +202,20 @@ export const FlashCard: React.FC<FlashCardProps> = ({
       >
         <Button
           variant="success"
-          size="lg"
+          size="md"
           fullWidth
           onClick={onContinue}
           className="sm:w-2/3 md:w-full max-w-xs"
           data-testid="e2e-vocab-continue-btn"
         >
-          Continue <ChevronRight className="w-6 h-6 ml-1" />
+          Practice this word <ChevronRight className="w-6 h-6 ml-1" />
         </Button>
 
         <Button
           variant="ghost"
           size="sm"
           onClick={onKnown}
-          className="text-gray-400 hover:text-gray-600 dark:text-gray-500 dark:hover:text-gray-300 font-medium"
+          className="text-gray-400 hover:text-gray-600 dark:text-muted dark:hover:text-gray-300 font-medium"
           data-testid="e2e-vocab-remembered-btn"
         >
           <Check className="w-4 h-4 opacity-70" /> Remembered

@@ -1,0 +1,933 @@
+﻿Chương A1,Mức theo tần suất,Từ,Loại từ gốc,Nghĩa gốc,Hạng phụ đề,Hạng web,Ôn đề xuất,ID bộ,Vị trí,Bộ gốc,Mức học đề xuất
+1,Ưu tiên,the,definite article,"cái, con, người, những (mạo từ xác định, dùng trước danh từ đã được xác định hoặc duy nhất)",3,1,"A1.2, A1.4",44,16,Personal Pronouns,Cốt lõi
+1,Ưu tiên,you,pronoun,"bạn, anh, chị, ông, bà",1,15,"A1.2, A1.4",44,23,Personal Pronouns,Cốt lõi
+1,Ưu tiên,I,pronoun,"tôi, mình (đại từ nhân xưng ngôi thứ nhất số ít)",2,14,"A1.2, A1.4",44,6,Personal Pronouns,Cốt lõi
+1,Ưu tiên,of,preposition,"Của, thuộc về; về (cái gì)",11,2,"A1.2, A1.4",10,8,Core Prepositions,Cốt lõi
+1,Ưu tiên,and,conjunction,và,8,3,"A1.2, A1.4",29,2,Grammar Connectors,Cốt lõi
+1,Ưu tiên,to,"infinitive marker, preposition","để (chỉ mục đích, hoặc đứng trước động từ nguyên mẫu); đến, tới (chỉ hướng, địa điểm)",4,4,"A1.2, A1.4",10,11,Core Prepositions,Cốt lõi
+1,Ưu tiên,a,indefinite article,một (dùng trước danh từ số ít đếm được bắt đầu bằng phụ âm),5,5,"A1.2, A1.4",44,1,Personal Pronouns,Cốt lõi
+1,Ưu tiên,in,"adverb, preposition","ở trong, vào trong (chỉ vị trí hoặc trạng thái); trong, ở trong (chỉ vị trí, thời gian, trạng thái)",13,6,"A1.2, A1.4",10,5,Core Prepositions,Cốt lõi
+1,Ưu tiên,it,pronoun,"nó, cái đó, điều đó",7,16,"A1.2, A1.4",44,7,Personal Pronouns,Cốt lõi
+1,Ưu tiên,that,determiner,"đó, kia (dùng để chỉ một vật, người ở xa)",9,10,"A1.2, A1.4",44,15,Personal Pronouns,Cốt lõi
+1,Ưu tiên,this,"determiner, pronoun","này (chỉ vật ở gần, số ít); cái này, người này",17,12,"A1.2, A1.4",44,20,Personal Pronouns,Cốt lõi
+1,Ưu tiên,what,"determiner, pronoun","cái gì, điều gì (dùng để hỏi); cái gì, điều gì (dùng để hỏi hoặc chỉ sự vật, sự việc)",14,56,"A1.2, A1.4",29,13,Grammar Connectors,Cốt lõi
+1,Ưu tiên,me,pronoun,"tôi, mình (tân ngữ của 'I')",16,89,"A1.2, A1.4",44,9,Personal Pronouns,Cốt lõi
+1,Ưu tiên,or,conjunction,"hoặc, hay",93,18,"A1.2, A1.4",29,9,Grammar Connectors,Cốt lõi
+1,Ưu tiên,be,"verb, auxiliary verb","là, thì, ở; đang (dùng để tạo thì tiếp diễn); bị, được (dùng để tạo thể bị động)",29,19,"A1.2, A1.4",38,1,Modals & Auxiliaries,Cốt lõi
+1,Ưu tiên,my,determiner,của tôi,20,39,"A1.2, A1.4",44,10,Personal Pronouns,Cốt lõi
+1,Ưu tiên,from,preposition,"từ, từ đâu",74,21,"A1.2, A1.4",10,4,Core Prepositions,Cốt lõi
+1,Ưu tiên,your,determiner,của bạn/các bạn/ông/bà/anh/chị,23,24,"A1.5, A1.7",44,24,Personal Pronouns,Cốt lõi
+1,Ưu tiên,new,adjective,"mới (chưa từng có, vừa xuất hiện)",178,27,"A1.2, A1.4",13,19,Descriptive Adjectives,Nhận diện
+1,Ưu tiên,no,exclamation,"không (biểu thị sự từ chối, phản đối)",27,48,"A1.2, A1.4",30,7,Greetings & Expressions,Cốt lõi
+1,Ưu tiên,no,determiner,"không có, không một (dùng trước danh từ)",27,48,"A1.2, A1.4",33,7,Indefinite Expressions,Cốt lõi
+1,Ưu tiên,know,verb,"biết, hiểu",33,201,"A1.2, A1.4",11,14,Daily Routines,Cốt lõi
+1,Ưu tiên,us,pronoun,"chúng tôi, chúng ta (đại từ tân ngữ)",85,35,"A1.2, A1.4",44,21,Personal Pronouns,Nhận diện
+1,Ưu tiên,like,verb,"thích, yêu thích",43,96,"A1.6, A1.10",11,17,Daily Routines,Cốt lõi
+1,Ưu tiên,one,number,số một,57,45,"A1.2, A1.4",41,13,Numbers 1-20,Cốt lõi
+1,Ưu tiên,other,"adjective, pronoun","khác, cái khác; cái khác, người khác",158,46,"A1.2, A1.4",44,11,Personal Pronouns,Nhận diện
+1,Ưu tiên,right,adjective,"đúng, chính xác",49,234,"A1.2, A1.4",9,12,Core Adjectives,Cốt lõi
+1,Ưu tiên,now,adverb,"bây giờ, hiện tại",55,75,"A1.2, A1.4",6,7,Clock & Time,Cốt lõi
+1,Ưu tiên,oh,exclamation,"ôi, à, chà (biểu lộ cảm xúc ngạc nhiên, vui, buồn...)",56,995,"A1.2, A1.4",30,8,Greetings & Expressions,Nhận diện
+1,Ưu tiên,well,"exclamation, adverb","ồ, à (biểu lộ sự ngạc nhiên, đồng ý, hoặc bắt đầu nói); tốt, giỏi, khỏe mạnh",59,157,"A1.2, A1.4",9,16,Core Adjectives,Nhận diện
+1,Ưu tiên,how,adverb,"thế nào, bằng cách nào",61,87,"A1.2, A1.4",29,6,Grammar Connectors,Cốt lõi
+1,Ưu tiên,yeah,exclamation,"Vâng, ừ (cách nói thân mật của 'yes')",62,2994,"A1.2, A1.4",30,14,Greetings & Expressions,Nhận diện
+1,Ưu tiên,good,adjective,"tốt, giỏi, hay",71,155,"A1.2, A1.4",9,5,Core Adjectives,Cốt lõi
+1,Ưu tiên,who,pronoun,ai; người mà,72,72,"A1.2, A1.4",29,17,Grammar Connectors,Cốt lõi
+1,Ưu tiên,yes,exclamation,"vâng, có, phải rồi (biểu thị sự đồng ý)",77,484,"A1.2, A1.4",30,15,Greetings & Expressions,Cốt lõi
+1,Ưu tiên,where,"conjunction, adverb","nơi mà, chỗ mà (dùng để nối hai mệnh đề, chỉ địa điểm); ở đâu, nơi nào (dùng để hỏi hoặc chỉ địa điểm)",88,159,"A1.2, A1.4",29,15,Grammar Connectors,Cốt lõi
+1,Ưu tiên,tell,verb,"kể, nói, bảo",97,723,"A1.3, A1.7",7,21,Communication Basics,Cốt lõi
+1,Ưu tiên,say,verb,"nói, phát biểu (Nói ra một nội dung cụ thể)",101,496,"A1.2, A1.4",7,14,Communication Basics,Cốt lõi
+1,Ưu tiên,hey,exclamation,"này, ê (lời gọi, chào hỏi)",102,2847,"A1.2, A1.4",30,5,Greetings & Expressions,Nhận diện
+1,Ưu tiên,need,verb,"cần, cần phải",107,183,"A1.2, A1.4",11,19,Daily Routines,Cốt lõi
+1,Ưu tiên,name,"verb, noun","đặt tên, gọi tên; tên gọi, danh xưng",189,108,"A1.2, A1.4",51,18,Social Life,Cốt lõi
+1,Ưu tiên,email,"noun, verb","thư điện tử, email; gửi thư điện tử, gửi email",5521,115,"A1.10, A1.14",8,2,Computing & Internet,Cốt lõi
+1,Ưu tiên,two,number,hai,133,116,"A1.2, A1.4",41,25,Numbers 1-20,Cốt lõi
+1,Ưu tiên,please,exclamation,"làm ơn, xin vui lòng",122,145,"A1.2, A1.4",30,10,Greetings & Expressions,Cốt lõi
+1,Ưu tiên,mean,verb,"có nghĩa là, ý muốn nói",125,1008,"A1.2, A1.4",34,7,Language & Study Tools,Nhận diện
+1,Ưu tiên,sorry,"adjective, exclamation","xin lỗi, hối tiếc, đáng tiếc",127,2263,"A1.2, A1.4",17,19,Emotions,Cốt lõi
+1,Ưu tiên,thank,verb,"cảm ơn, tạ ơn",131,1285,"A1.2, A1.4",30,11,Greetings & Expressions,Cốt lõi
+1,Ưu tiên,sure,adjective,"chắc chắn, tin chắc",137,716,"A1.2, A1.4",9,14,Core Adjectives,Nhận diện
+1,Ưu tiên,city,noun,thành phố,488,139,"A1.4, A1.7",27,3,Geography & Places,Nhận diện
+1,Ưu tiên,number,noun,"số, con số",442,143,"A1.7, A1.10",36,12,Large Numbers & Units,Nhận diện
+1,Ưu tiên,again,adverb,"lại, lần nữa",154,515,"A1.2, A1.4",7,1,Communication Basics,Cốt lõi
+1,Ưu tiên,read,verb,đọc (hiểu chữ viết),462,180,"A1.6, A1.10",48,12,School & Learning,Cốt lõi
+1,Ưu tiên,hello,"exclamation, noun",xin chào (lời chào); lời chào (danh từ),203,2420,"A1.2, A1.4",30,4,Greetings & Expressions,Nhận diện
+1,Ưu tiên,thanks,"exclamation, noun","cảm ơn!; lời cảm ơn, sự cảm tạ",209,877,"A1.2, A1.4",30,12,Greetings & Expressions,Cốt lõi
+1,Ưu tiên,real,adjective,"thật, có thật, thực tế",272,212,"A1.2, A1.4",9,11,Core Adjectives,Nhận diện
+1,Ưu tiên,OK,"adjective, adverb, exclamation","ổn, được, tốt; được, ổn thỏa; được rồi!, ổn!",215,1161,"A1.2, A1.4",30,9,Greetings & Expressions,Nhận diện
+1,Ưu tiên,wrong,adjective,"sai, không đúng",227,1673,"A1.2, A1.4",9,17,Core Adjectives,Nhận diện
+1,Ưu tiên,bad,adjective,"xấu, tồi tệ",229,841,"A1.2, A1.4",9,1,Core Adjectives,Nhận diện
+1,Ưu tiên,three,number,ba (số 3),231,314,"A1.2, A1.4",41,22,Numbers 1-20,Cốt lõi
+1,Ưu tiên,listen,verb,nghe,233,1891,"A1.2, A1.4",7,9,Communication Basics,Cốt lõi
+1,Ưu tiên,understand,verb,"hiểu, nắm được",235,1312,"A1.2, A1.4",7,22,Communication Basics,Nhận diện
+1,Ưu tiên,ask,verb,"hỏi, yêu cầu",238,749,"A1.2, A1.4",7,4,Communication Basics,Cốt lõi
+1,Ưu tiên,address,noun,địa chỉ,1141,249,"A1.4, A1.7",32,1,Home & Housing,Nhận diện
+1,Ưu tiên,hi,exclamation,Chào (lời chào thân mật),255,1186,"A1.2, A1.4",30,6,Greetings & Expressions,Nhận diện
+1,Ưu tiên,phone,"verb, noun","gọi điện thoại, liên lạc qua điện thoại",333,255,"A1.10, A1.14",34,11,Language & Study Tools,Cốt lõi
+1,Ưu tiên,live,verb,"sống, sinh sống",281,461,"A1.3, A1.7",11,18,Daily Routines,Nhận diện
+1,Ưu tiên,meet,verb,gặp gỡ,318,859,"A1.2, A1.4",7,10,Communication Basics,Cốt lõi
+1,Ưu tiên,personal,adjective,"cá nhân, riêng tư",912,339,"A1.2, A1.4",13,22,Descriptive Adjectives,Nhận diện
+1,Ưu tiên,true,adjective,"đúng, thật",357,831,"A1.2, A1.4",9,15,Core Adjectives,Nhận diện
+1,Ưu tiên,person,noun,"người, cá nhân",379,532,"A1.14, A2.1",43,7,People & Society,Nhận diện
+1,Ưu tiên,country,noun,"quốc gia, đất nước",539,396,"A1.4, A1.7",27,4,Geography & Places,Nhận diện
+1,Ưu tiên,five,number,số năm,397,764,"A1.2, A1.4",41,7,Numbers 1-20,Cốt lõi
+1,Ưu tiên,card,noun,"thẻ, thiệp",963,414,"A1.14, A2.1",43,3,People & Society,Nhận diện
+1,Ưu tiên,four,number,bốn,429,600,"A1.2, A1.4",41,8,Numbers 1-20,Cốt lõi
+1,Ưu tiên,word,noun,"từ, lời nói",436,810,"A1.2, A1.4",34,22,Language & Study Tools,Nhận diện
+1,Ưu tiên,question,noun,câu hỏi; vấn đề,495,592,"A1.2, A1.4",7,12,Communication Basics,Nhận diện
+1,Ưu tiên,welcome,"exclamation, verb, adjective","Chào mừng!; chào đón, hoan nghênh; Được chào đón, được hoan nghênh.",498,685,"A1.2, A1.4",30,13,Greetings & Expressions,Nhận diện
+1,Ưu tiên,age,noun,"tuổi, thời đại",756,580,"A1.2, A1.4",43,1,People & Society,Nhận diện
+1,Ưu tiên,possible,adjective,"có thể, khả thi",598,633,"A1.2, A1.4",9,9,Core Adjectives,Nhận diện
+1,Ưu tiên,write,verb,viết,645,614,"A1.8, A1.10",48,20,School & Learning,Cốt lõi
+1,Ưu tiên,third,ordinal number,thứ ba,977,835,"A1.2, A1.4",41,20,Numbers 1-20,Nhận diện
+1,Theo chủ đề,dear,adjective,"thân yêu, quý mến",427,3613,"A1.2, A1.4",30,2,Greetings & Expressions,Nhận diện
+1,Theo chủ đề,speak,verb,Nói (Nói mang tính trang trọng hoặc khả năng ngôn ngữ),472,2544,"A1.2, A1.4",7,18,Communication Basics,Nhận diện
+1,Theo chủ đề,bye,exclamation,Tạm biệt,510,8526,"A1.2, A1.4",30,1,Greetings & Expressions,Nhận diện
+1,Theo chủ đề,answer,"noun, verb","câu trả lời, lời giải đáp; trả lời, đáp lại",517,1251,"A1.2, A1.4",7,3,Communication Basics,Nhận diện
+1,Theo chủ đề,complete,"adjective, verb","hoàn chỉnh, đầy đủ; hoàn thành, làm xong",1279,522,"A1.2, A1.4",9,2,Core Adjectives,Nhận diện
+1,Theo chủ đề,student,noun,"học sinh, sinh viên",1507,542,"A1.8, A1.10",48,15,School & Learning,Cốt lõi
+1,Theo chủ đề,six,number,số sáu,546,1121,"A1.2, A1.4",41,17,Numbers 1-20,Cốt lõi
+1,Theo chủ đề,language,noun,ngôn ngữ,1420,562,"A1.2, A1.4",19,12,Everyday Concepts,Nhận diện
+1,Theo chủ đề,perfect,adjective,"hoàn hảo, hoàn chỉnh",578,1356,"A1.2, A1.4",9,8,Core Adjectives,Nhận diện
+1,Theo chủ đề,ten,number,số mười,620,1755,"A1.2, A1.4",41,19,Numbers 1-20,Cốt lõi
+1,Theo chủ đề,goodbye,"exclamation, noun",tạm biệt; lời tạm biệt,728,,"A1.2, A1.4",30,3,Greetings & Expressions,Nhận diện
+1,Theo chủ đề,seven,number,số bảy,788,1855,"A1.2, A1.4",41,15,Numbers 1-20,Cốt lõi
+1,Theo chủ đề,letter,noun,lá thư; chữ cái,843,1194,"A1.2, A1.4",34,5,Language & Study Tools,Nhận diện
+1,Theo chủ đề,eight,number,số tám,895,2439,"A1.2, A1.4",41,1,Numbers 1-20,Cốt lõi
+1,Theo chủ đề,nine,number,số chín,1207,2910,"A1.2, A1.4",41,11,Numbers 1-20,Cốt lõi
+1,Theo chủ đề,telephone,"noun, verb",điện thoại (thiết bị); gọi điện thoại,1988,1290,"A1.10, A1.14",7,20,Communication Basics,Nhận diện
+1,Theo chủ đề,correct,"adjective, verb","đúng, chính xác; sửa chữa, sửa sai",1418,1847,"A1.2, A1.4",9,3,Core Adjectives,Nhận diện
+1,Theo chủ đề,introduce,verb,"giới thiệu; đưa vào, trình bày",1743,5050,"A1.2, A1.4",35,5,Language Skills,Nhận diện
+1,Theo chủ đề,repeat,verb,"Lặp lại, nhắc lại",2010,4802,"A1.2, A1.4",7,13,Communication Basics,Nhận diện
+1,Theo chủ đề,spell,verb,đánh vần,2176,6986,"A1.2, A1.4",48,14,School & Learning,Nhận diện
+1,Theo chủ đề,false,adjective,"sai, không đúng sự thật",2317,2392,"A1.2, A1.4",9,4,Core Adjectives,Nhận diện
+1,Theo chủ đề,fourth,ordinal number,thứ tư,2393,3003,"A1.2, A1.4",41,10,Numbers 1-20,Nhận diện
+1,Theo chủ đề,twenty,number,hai mươi,2411,3549,"A1.2, A1.4",41,24,Numbers 1-20,Nhận diện
+1,Theo chủ đề,fifth,ordinal number,thứ năm,2959,4292,"A1.2, A1.4",41,5,Numbers 1-20,Nhận diện
+1,Mở rộng,twelve,number,mười hai,3545,5671,"A1.2, A1.4",41,23,Numbers 1-20,Tự chọn
+1,Mở rộng,fifteen,number,mười lăm,3877,8688,"A1.2, A1.4",41,4,Numbers 1-20,Tự chọn
+1,Mở rộng,eleven,number,số mười một,4903,8875,"A1.2, A1.4",41,3,Numbers 1-20,Tự chọn
+1,Mở rộng,sixteen,number,số mười sáu,7596,,"A1.2, A1.4",41,18,Numbers 1-20,Tự chọn
+1,Mở rộng,spelling,noun,"cách đánh vần, chính tả",9938,7733,"A1.2, A1.4",1,14,Academic Skills,Tự chọn
+1,Mở rộng,thirteen,number,mười ba,7790,,"A1.2, A1.4",41,21,Numbers 1-20,Tự chọn
+1,Mở rộng,eighteen,number,số mười tám,7843,,"A1.2, A1.4",41,2,Numbers 1-20,Tự chọn
+1,Mở rộng,fourteen,number,mười bốn,8020,,"A1.2, A1.4",41,9,Numbers 1-20,Tự chọn
+1,Mở rộng,seventeen,number,số mười bảy,8940,,"A1.2, A1.4",41,16,Numbers 1-20,Tự chọn
+1,Mở rộng,nineteen,number,số mười chín,11511,,"A1.2, A1.4",41,12,Numbers 1-20,Tự chọn
+2,Ưu tiên,with,preposition,"với, cùng với",35,13,"A1.3, A1.5",10,12,Core Prepositions,Cốt lõi
+2,Ưu tiên,we,pronoun,"chúng tôi, chúng ta",15,31,"A1.3, A1.5",44,22,Personal Pronouns,Cốt lõi
+2,Ưu tiên,he,pronoun,"anh ấy, ông ấy, nó (chỉ người nam)",18,53,"A1.3, A1.5",44,2,Personal Pronouns,Cốt lõi
+2,Ưu tiên,have,verb,"sở hữu, có",22,26,"A1.3, A1.5",38,6,Modals & Auxiliaries,Cốt lõi
+2,Ưu tiên,so,adverb,"rất, quá",38,66,"A1.3, A1.5",28,13,Grammar Adverbs,Cốt lõi
+2,Ưu tiên,they,pronoun,"họ, chúng",42,51,"A1.3, A1.5",44,19,Personal Pronouns,Cốt lõi
+2,Ưu tiên,like,preposition,"giống như, tương tự như",43,96,"A1.6, A1.8",10,7,Core Prepositions,Nhận diện
+2,Ưu tiên,our,determiner,của chúng tôi/chúng ta,95,44,"A1.3, A1.5",44,12,Personal Pronouns,Cốt lõi
+2,Ưu tiên,she,pronoun,"cô ấy, bà ấy, chị ấy (đại từ nhân xưng ngôi thứ ba số ít, giống cái)",46,170,"A1.3, A1.5",44,14,Personal Pronouns,Cốt lõi
+2,Ưu tiên,him,pronoun,"anh ấy, ông ấy, nó (tân ngữ)",54,321,"A1.3, A1.5",44,4,Personal Pronouns,Nhận diện
+2,Ưu tiên,their,determiner,của họ (chỉ sở hữu của nhiều người/vật),152,58,"A1.3, A1.5",44,17,Personal Pronouns,Cốt lõi
+2,Ưu tiên,her,"determiner, pronoun",của cô ấy/chị ấy/bà ấy,60,138,"A1.5, A1.8",44,3,Personal Pronouns,Cốt lõi
+2,Ưu tiên,see,verb,"nhìn, thấy",69,64,"A1.3, A1.5",31,22,Health,Cốt lõi
+2,Ưu tiên,his,determiner,"của anh ấy, của ông ấy (dùng trước danh từ)",76,67,"A1.3, A1.5",44,5,Personal Pronouns,Cốt lõi
+2,Ưu tiên,think,verb,"nghĩ, suy nghĩ, cho rằng",67,325,"A1.3, A1.5",17,21,Emotions,Cốt lõi
+2,Ưu tiên,them,pronoun,"họ, chúng (tân ngữ)",87,133,"A1.3, A1.5",44,18,Personal Pronouns,Nhận diện
+2,Ưu tiên,its,determiner,của nó (chỉ sở hữu của vật hoặc con vật),401,95,"A1.5, A1.8",44,8,Personal Pronouns,Nhận diện
+2,Ưu tiên,man,noun,người đàn ông,99,413,"A1.3, A1.5",43,5,People & Society,Nhận diện
+2,Ưu tiên,people,noun,"người, mọi người",118,105,"A1.3, A1.5",43,6,People & Society,Nhận diện
+2,Ưu tiên,because,conjunction,"bởi vì, vì",120,236,"A1.3, A1.5",17,4,Emotions,Nhận diện
+2,Ưu tiên,little,adjective,Nhỏ bé về kích thước hoặc số lượng.,121,398,"A1.5, A1.8",19,13,Everyday Concepts,Nhận diện
+2,Ưu tiên,love,"noun, verb","tình yêu, lòng yêu thương; yêu, thương (cảm thấy tình cảm sâu sắc)",123,370,"A1.6, A1.8",22,5,Feelings & States,Nhận diện
+2,Ưu tiên,best,adjective,"tốt nhất, giỏi nhất, hay nhất",261,151,"A1.3, A1.5",13,1,Descriptive Adjectives,Nhận diện
+2,Ưu tiên,long,adjective,dài,182,264,"A1.5, A1.8",13,17,Descriptive Adjectives,Nhận diện
+2,Ưu tiên,father,noun,"cha, bố",194,1692,"A1.3, A1.5",20,9,Family Members,Nhận diện
+2,Ưu tiên,full,adjective,đầy (chứa hoặc giữ được nhiều nhất có thể),526,196,"A1.3, A1.5",13,13,Descriptive Adjectives,Nhận diện
+2,Ưu tiên,old,adjective,"cũ, già",197,371,"A1.3, A1.5",13,20,Descriptive Adjectives,Nhận diện
+2,Ưu tiên,big,adjective,"to lớn, lớn",200,330,"A1.5, A1.8",13,2,Descriptive Adjectives,Nhận diện
+2,Ưu tiên,nice,adjective,"tốt, đẹp, dễ chịu, tử tế",204,1157,"A1.3, A1.5",18,9,Evaluative Adjectives,Nhận diện
+2,Ưu tiên,girl,noun,"cô gái, bé gái",206,902,"A1.3, A1.5",43,4,People & Society,Nhận diện
+2,Ưu tiên,kind,noun,"loại, kiểu",211,1139,"A1.3, A1.5",19,11,Everyday Concepts,Nhận diện
+2,Ưu tiên,dad,noun,"bố, cha",221,4524,"A1.3, A1.5",20,7,Family Members,Nhận diện
+2,Ưu tiên,mother,noun,"mẹ, má",226,1430,"A1.3, A1.5",20,14,Family Members,Nhận diện
+2,Ưu tiên,own,pronoun,"của riêng, của chính mình",239,294,"A1.3, A1.5",44,13,Personal Pronouns,Nhận diện
+2,Ưu tiên,son,noun,con trai,251,1417,"A1.3, A1.5",20,18,Family Members,Nhận diện
+2,Ưu tiên,woman,noun,"phụ nữ, người phụ nữ",253,1135,"A1.3, A1.5",43,11,People & Society,Nhận diện
+2,Ưu tiên,friend,noun,"bạn bè, người bạn",260,503,"A1.6, A1.8",51,10,Social Life,Nhận diện
+2,Ưu tiên,family,"adjective, noun","thuộc về gia đình, có tính chất gia đình",271,262,"A1.3, A1.5",51,9,Social Life,Nhận diện
+2,Ưu tiên,boy,noun,"cậu bé, con trai",266,1393,"A1.3, A1.5",43,2,People & Society,Nhận diện
+2,Ưu tiên,special,adjective,"đặc biệt, riêng biệt",581,273,"A1.3, A1.5",13,27,Descriptive Adjectives,Nhận diện
+2,Ưu tiên,baby,noun,"Em bé, trẻ sơ sinh.",274,669,"A1.3, A1.5",20,3,Family Members,Nhận diện
+2,Ưu tiên,happy,adjective,"hạnh phúc, vui vẻ",296,1280,"A1.3, A1.5",22,3,Feelings & States,Nhận diện
+2,Ưu tiên,brother,noun,"anh trai, em trai",300,2348,"A1.3, A1.5",20,4,Family Members,Nhận diện
+2,Ưu tiên,hard,"adjective, adverb","cứng, khó khăn; chăm chỉ, vất vả",324,596,"A1.3, A1.5",13,14,Descriptive Adjectives,Nhận diện
+2,Ưu tiên,few,adjective,"ít, không nhiều (dùng với danh từ đếm được số nhiều)",339,575,"A1.3, A1.5",13,10,Descriptive Adjectives,Nhận diện
+2,Ưu tiên,face,noun,"khuôn mặt, mặt",347,973,"A1.3, A1.5",4,7,Body & Fitness,Nhận diện
+2,Ưu tiên,small,adjective,"nhỏ, bé",577,350,"A1.3, A1.5",13,26,Descriptive Adjectives,Nhận diện
+2,Ưu tiên,young,adjective,"trẻ, non",375,571,"A1.3, A1.5",18,13,Evaluative Adjectives,Nhận diện
+2,Ưu tiên,easy,adjective,"dễ dàng, đơn giản",408,621,"A1.3, A1.5",13,6,Descriptive Adjectives,Nhận diện
+2,Ưu tiên,child,noun,"đứa trẻ, con",469,655,"A1.3, A1.5",20,5,Family Members,Nhận diện
+2,Ưu tiên,fast,"adjective, adverb","nhanh, mau lẹ; nhanh chóng, mau lẹ",624,852,"A1.3, A1.5",13,8,Descriptive Adjectives,Nhận diện
+2,Ưu tiên,picture,noun,bức tranh; bức ảnh,700,631,"A1.3, A1.5",3,19,Arts & Music,Nhận diện
+2,Ưu tiên,quick,adjective,"nhanh, mau lẹ",712,934,"A1.3, A1.5",13,24,Descriptive Adjectives,Nhận diện
+2,Ưu tiên,short,adjective,ngắn; thấp,862,746,"A1.5, A1.8",13,25,Descriptive Adjectives,Nhận diện
+2,Theo chủ đề,pretty,adverb,"khá, tương đối",302,1597,"A1.3, A1.5",12,8,Description,Nhận diện
+2,Theo chủ đề,pretty,adjective,"xinh đẹp, dễ thương",302,1597,"A1.3, A1.5",17,18,Emotions,Nhận diện
+2,Theo chủ đề,photo,noun,"bức ảnh, tấm hình",1515,304,"A1.3, A1.5",3,18,Arts & Music,Nhận diện
+2,Theo chủ đề,wife,noun,vợ,313,1750,"A1.3, A1.5",20,21,Family Members,Nhận diện
+2,Theo chủ đề,beautiful,adjective,"đẹp, xinh đẹp",370,1397,"A1.3, A1.5",17,3,Emotions,Nhận diện
+2,Theo chủ đề,main,adjective,"chính, chủ yếu",1398,373,"A1.3, A1.5",13,18,Descriptive Adjectives,Nhận diện
+2,Theo chủ đề,daughter,noun,con gái,443,2832,"A1.3, A1.5",20,8,Family Members,Nhận diện
+2,Theo chủ đề,husband,noun,chồng,451,3301,"A1.3, A1.5",20,13,Family Members,Nhận diện
+2,Theo chủ đề,married,adjective,"đã kết hôn, có vợ/chồng",454,2627,"A1.3, A1.5",18,8,Evaluative Adjectives,Nhận diện
+2,Theo chủ đề,large,adjective,"lớn, to, rộng",1360,462,"A1.3, A1.5",13,16,Descriptive Adjectives,Nhận diện
+2,Theo chủ đề,sister,noun,"chị gái, em gái",466,3078,"A1.3, A1.5",20,17,Family Members,Nhận diện
+2,Theo chủ đề,dog,noun,con chó,538,1047,"A1.3, A1.5",40,5,Nature & Wildlife,Nhận diện
+2,Theo chủ đề,uncle,noun,"chú, bác, cậu (anh hoặc em trai của bố/mẹ)",593,7224,"A1.3, A1.5",20,20,Family Members,Nhận diện
+2,Theo chủ đề,hair,noun,tóc; lông,613,1357,"A1.3, A1.5",31,11,Health,Nhận diện
+2,Theo chủ đề,quiet,adjective,"yên tĩnh, im lặng",660,4205,"A1.3, A1.5",18,10,Evaluative Adjectives,Nhận diện
+2,Theo chủ đề,eye,noun,mắt,711,1566,"A1.3, A1.5",4,6,Body & Fitness,Nhận diện
+2,Theo chủ đề,amazing,adjective,"Tuyệt vời, kinh ngạc",719,2928,"A1.3, A1.5",18,1,Evaluative Adjectives,Nhận diện
+2,Theo chủ đề,common,adjective,"phổ biến, thông thường, chung",1387,736,"A1.3, A1.5",13,3,Descriptive Adjectives,Nhận diện
+2,Theo chủ đề,terrible,adjective,"kinh khủng, tồi tệ",799,6918,"A1.3, A1.5",18,12,Evaluative Adjectives,Nhận diện
+2,Theo chủ đề,final,adjective,"Cuối cùng, sau cùng.",1132,820,"A1.3, A1.5",13,11,Descriptive Adjectives,Nhận diện
+2,Theo chủ đề,adult,noun,"người lớn, người trưởng thành",2862,821,"A1.3, A1.5",20,1,Family Members,Nhận diện
+2,Theo chủ đề,difficult,adjective,"khó khăn, khó",910,1928,"A1.3, A1.5",13,5,Descriptive Adjectives,Nhận diện
+2,Theo chủ đề,rich,adjective,"giàu có, phong phú",937,2169,"A1.3, A1.5",18,11,Evaluative Adjectives,Nhận diện
+2,Theo chủ đề,mum,noun,mẹ (cách gọi thân mật),970,,"A1.3, A1.5",20,15,Family Members,Nhận diện
+2,Theo chủ đề,cat,noun,con mèo,1041,1760,"A1.3, A1.5",40,3,Nature & Wildlife,Nhận diện
+2,Theo chủ đề,aunt,noun,"Dì, cô, bác gái.",1125,,"A1.3, A1.5",20,2,Family Members,Nhận diện
+2,Theo chủ đề,fat,adjective,"béo, mập",1129,1690,"A1.3, A1.5",18,4,Evaluative Adjectives,Nhận diện
+2,Theo chủ đề,friendly,adjective,"thân thiện, hòa đồng",2504,1254,"A1.3, A1.5",18,5,Evaluative Adjectives,Nhận diện
+2,Theo chủ đề,extra,adjective,"thêm, phụ trội",1329,1378,"A1.3, A1.5",13,7,Descriptive Adjectives,Nhận diện
+2,Theo chủ đề,cousin,noun,Anh/chị/em họ,1459,,"A1.3, A1.5",20,6,Family Members,Nhận diện
+2,Theo chủ đề,fantastic,adjective,"tuyệt vời, phi thường",1530,4089,"A1.3, A1.5",18,3,Evaluative Adjectives,Nhận diện
+2,Theo chủ đề,parent,noun,cha mẹ,3711,1771,"A1.3, A1.5",20,16,Family Members,Nhận diện
+2,Theo chủ đề,grandfather,noun,ông nội/ngoại,1930,,"A1.3, A1.5",20,10,Family Members,Nhận diện
+2,Theo chủ đề,tall,adjective,cao (về chiều cao),2087,4724,"A1.3, A1.5",17,20,Emotions,Nhận diện
+2,Theo chủ đề,grandmother,noun,bà (mẹ của bố hoặc mẹ),2187,,"A1.3, A1.5",20,11,Family Members,Nhận diện
+2,Mở rộng,describe,verb,"mô tả, diễn tả",3041,3114,"A1.3, A1.5",35,2,Language Skills,Tự chọn
+2,Mở rộng,blonde,adjective,vàng hoe (tóc),3918,3160,"A1.3, A1.5",17,6,Emotions,Tự chọn
+2,Mở rộng,favourite,"noun, adjective","người hoặc vật được yêu thích nhất; yêu thích nhất, được ưa chuộng nhất",3353,3163,"A1.3, A1.5",13,9,Descriptive Adjectives,Tự chọn
+2,Mở rộng,teenager,noun,"thanh thiếu niên, người ở tuổi vị thành niên",5925,,"A1.3, A1.5",20,19,Family Members,Tự chọn
+2,Mở rộng,neighbour,noun,người hàng xóm,6321,,"A1.3, A1.5",51,19,Social Life,Tự chọn
+2,Mở rộng,grandparent,noun,ông bà (bố hoặc mẹ của bố hoặc mẹ),47492,,"A1.3, A1.5",20,12,Family Members,Tự chọn
+3,Ưu tiên,for,preposition,"cho, vì, để",19,7,"A1.4, A1.6",29,5,Grammar Connectors,Nhận diện
+3,Ưu tiên,on,"preposition, adverb",trên; ở trên; tiếp tục; đang hoạt động; bật,21,9,"A1.4, A1.6",10,9,Core Prepositions,Cốt lõi
+3,Ưu tiên,that,"conjunction, pronoun","rằng; mà (dùng để giới thiệu mệnh đề phụ); cái đó, người đó (dùng để thay thế cho một danh từ đã được nhắc đến hoặc chỉ một vật/người)",9,10,"A1.4, A1.6",29,12,Grammar Connectors,Cốt lõi
+3,Ưu tiên,by,preposition,"bởi, bằng (chỉ tác nhân, phương tiện); gần, bên cạnh (chỉ vị trí)",106,11,"A1.4, A1.6",10,3,Core Prepositions,Nhận diện
+3,Ưu tiên,not,adverb,không (dùng để phủ định),28,17,"A1.4, A1.6",28,6,Grammar Adverbs,Cốt lõi
+3,Ưu tiên,at,preposition,"tại, ở",53,22,"A1.9, A1.11",10,1,Core Prepositions,Cốt lõi
+3,Ưu tiên,as,preposition,"như là, với tư cách là",68,23,"A1.4, A1.6",29,3,Grammar Connectors,Cốt lõi
+3,Ưu tiên,do,"verb, auxiliary verb","làm, thực hiện; (trợ động từ dùng để đặt câu hỏi, phủ định hoặc nhấn mạnh)",24,47,"A1.4, A1.6",38,5,Modals & Auxiliaries,Cốt lõi
+3,Ưu tiên,home,"noun, adverb","nhà, mái ấm; về nhà, tại nhà",168,33,"A1.4, A1.6",51,15,Social Life,Cốt lõi
+3,Ưu tiên,about,"preposition, adverb","về, liên quan đến; khoảng, chừng (diễn tả sự xấp xỉ)",51,36,"A1.4, A1.6",29,1,Grammar Connectors,Nhận diện
+3,Ưu tiên,but,conjunction,"nhưng, mà",36,43,"A1.4, A1.6",29,4,Grammar Connectors,Cốt lõi
+3,Ưu tiên,if,conjunction,"nếu, nếu mà",48,37,"A1.4, A1.6",29,8,Grammar Connectors,Cốt lõi
+3,Ưu tiên,so,conjunction,"vì vậy, do đó",38,66,"A1.4, A1.6",29,10,Grammar Connectors,Cốt lõi
+3,Ưu tiên,just,adverb,"vừa mới, chỉ",39,109,"A1.4, A1.6",28,4,Grammar Adverbs,Nhận diện
+3,Ưu tiên,get,verb,"lấy, nhận, đạt được",45,77,"A1.4, A1.6",2,8,Action Verbs,Cốt lõi
+3,Ưu tiên,go,verb,"đi, di chuyển",47,123,"A1.4, A1.6",57,4,Travel & Movement,Cốt lõi
+3,Ưu tiên,time,noun,"thời gian; lúc, giờ",80,50,"A1.9, A1.11",6,10,Clock & Time,Cốt lõi
+3,Ưu tiên,May,noun,tháng Năm,225,55,"A1.4, A1.6",5,12,Calendar & Dates,Nhận diện
+3,Ưu tiên,come,verb,"đến, tới",58,504,"A1.4, A1.6",51,5,Social Life,Cốt lõi
+3,Ưu tiên,only,adjective,"duy nhất, độc nhất",117,65,"A1.4, A1.6",9,6,Core Adjectives,Nhận diện
+3,Ưu tiên,only,adverb,"chỉ, duy nhất (về số lượng, mức độ)",117,65,"A1.4, A1.6",28,8,Grammar Adverbs,Nhận diện
+3,Ưu tiên,want,verb,"muốn, mong muốn",66,254,"A1.4, A1.6",11,25,Daily Routines,Cốt lõi
+3,Ưu tiên,when,"adverb, conjunction, pronoun","khi nào; lúc nào, thời điểm nào",78,68,"A1.4, A1.6",29,14,Grammar Connectors,Cốt lõi
+3,Ưu tiên,why,adverb,"tại sao, vì sao",73,385,"A1.4, A1.6",29,18,Grammar Connectors,Cốt lõi
+3,Ưu tiên,also,adverb,"cũng, ngoài ra",301,74,"A1.4, A1.6",28,1,Grammar Adverbs,Nhận diện
+3,Ưu tiên,first,ordinal number,"thứ nhất, số một",141,83,"A1.9, A1.11",41,6,Numbers 1-20,Nhận diện
+3,Ưu tiên,take,verb,"lấy, cầm, mang",90,246,"A1.4, A1.6",2,19,Action Verbs,Cốt lõi
+3,Ưu tiên,then,adverb,"sau đó, rồi thì",91,153,"A1.4, A1.6",16,15,Duration & Frequency,Nhận diện
+3,Ưu tiên,some,"determiner, pronoun","một vài, một ít; nào đó; một vài, một số (không xác định)",100,92,"A1.4, A1.6",47,13,Quantifiers & Determiners,Cốt lõi
+3,Ưu tiên,really,adverb,"thực sự, thật sự, rất",98,472,"A1.4, A1.6",28,12,Grammar Adverbs,Nhận diện
+3,Ưu tiên,than,"conjunction, preposition","hơn là, so với (dùng trong so sánh); hơn (dùng sau các từ như 'other', 'rather')",166,99,"A1.4, A1.6",29,11,Grammar Connectors,Nhận diện
+3,Ưu tiên,too,adverb,"cũng, quá (mức)",110,436,"A1.4, A1.6",28,17,Grammar Adverbs,Nhận diện
+3,Ưu tiên,year,noun,Năm,364,112,"A1.4, A1.6",5,23,Calendar & Dates,Nhận diện
+3,Ưu tiên,day,noun,ngày,149,113,"A1.4, A1.6",5,4,Calendar & Dates,Cốt lõi
+3,Ưu tiên,make,verb,"làm, chế tạo, tạo ra",114,132,"A1.4, A1.6",2,12,Action Verbs,Cốt lõi
+3,Ưu tiên,very,adverb,"rất, cực kỳ",115,174,"A1.4, A1.6",28,19,Grammar Adverbs,Nhận diện
+3,Ưu tiên,never,adverb,Không bao giờ.,116,520,"A1.4, A1.6",16,12,Duration & Frequency,Nhận diện
+3,Ưu tiên,work,"noun, verb","công việc, việc làm; làm việc, hoạt động",151,125,"A1.4, A1.6",60,13,Work & Career,Cốt lõi
+3,Ưu tiên,last,determiner,"cuối cùng, sau cùng",173,126,"A1.11, A1.14",16,7,Duration & Frequency,Cốt lõi
+3,Ưu tiên,still,adverb,"vẫn, vẫn còn",144,390,"A1.4, A1.6",28,15,Grammar Adverbs,Nhận diện
+3,Ưu tiên,after,preposition,"sau (một thời điểm, sự kiện)",162,150,"A1.4, A1.6",55,1,Time Expressions,Cốt lõi
+3,Ưu tiên,maybe,adverb,"có lẽ, có thể",155,1590,"A1.4, A1.6",28,5,Grammar Adverbs,Nhận diện
+3,Ưu tiên,before,preposition,trước (về thời gian hoặc vị trí),157,230,"A1.4, A1.6",16,2,Duration & Frequency,Cốt lõi
+3,Ưu tiên,school,noun,trường học,328,165,"A1.8, A1.11",48,13,School & Learning,Cốt lõi
+3,Ưu tiên,each,"adverb, determiner, pronoun","Mỗi một (dùng để chỉ từng cái một trong một nhóm).; Mỗi, mọi (dùng trước danh từ số ít để chỉ từng cá thể riêng biệt).; mỗi (người/vật)",361,168,"A1.4, A1.6",33,2,Indefinite Expressions,Nhận diện
+3,Ưu tiên,night,noun,"đêm, buổi tối",169,594,"A1.11, A1.14",6,6,Clock & Time,Nhận diện
+3,Ưu tiên,always,adverb,"luôn luôn, lúc nào cũng",180,610,"A1.4, A1.6",28,2,Grammar Adverbs,Nhận diện
+3,Ưu tiên,keep,verb,"giữ, duy trì",181,656,"A1.4, A1.6",11,13,Daily Routines,Nhận diện
+3,Ưu tiên,long,adverb,"lâu, trong một thời gian dài",182,264,"A1.5, A1.8",16,9,Duration & Frequency,Nhận diện
+3,Ưu tiên,feel,verb,"cảm thấy, sờ, chạm",192,873,"A1.13, A1.14",17,10,Emotions,Cốt lõi
+3,Ưu tiên,January,noun,tháng Một.,4900,194,"A1.4, A1.6",5,8,Calendar & Dates,Nhận diện
+3,Ưu tiên,part,noun,"phần, bộ phận",380,207,"A1.4, A1.6",11,20,Daily Routines,Nhận diện
+3,Ưu tiên,every,determiner,"mỗi, mọi",214,393,"A1.4, A1.6",33,3,Indefinite Expressions,Nhận diện
+3,Ưu tiên,today,"adverb, noun",hôm nay; ngày hôm nay (danh từ),232,284,"A1.4, A1.6",6,11,Clock & Time,Cốt lõi
+3,Ưu tiên,else,adverb,"khác, nữa",242,833,"A1.4, A1.6",28,3,Grammar Adverbs,Nhận diện
+3,Ưu tiên,design,"noun, verb","thiết kế, kiểu dáng; thiết kế, tạo dáng",2568,245,"A1.4, A1.6",11,7,Daily Routines,Nhận diện
+3,Ưu tiên,morning,noun,buổi sáng,264,1544,"A1.9, A1.11",6,5,Clock & Time,Nhận diện
+3,Ưu tiên,without,preposition,mà không có,273,322,"A1.4, A1.6",10,13,Core Prepositions,Nhận diện
+3,Ưu tiên,start,verb,bắt đầu,309,474,"A1.4, A1.6",2,18,Action Verbs,Cốt lõi
+3,Ưu tiên,run,verb,"chạy, vận hành",322,672,"A1.4, A1.6",57,12,Travel & Movement,Nhận diện
+3,Ưu tiên,during,preposition,"trong suốt, trong khi",755,355,"A1.4, A1.6",16,4,Duration & Frequency,Nhận diện
+3,Ưu tiên,second,"ordinal number, determiner",thứ hai; thứ hai (trong một chuỗi),376,486,"A1.4, A1.6",41,14,Numbers 1-20,Nhận diện
+3,Ưu tiên,second,noun,giây (đơn vị thời gian),376,486,"A1.4, A1.6",55,10,Time Expressions,Nhận diện
+3,Ưu tiên,week,noun,Tuần.,450,458,"A1.4, A1.6",6,14,Clock & Time,Nhận diện
+3,Ưu tiên,space,noun,không gian; khoảng trống,849,642,"A1.4, A1.6",11,22,Daily Routines,Nhận diện
+3,Ưu tiên,early,"adjective, adverb",sớm (về thời gian); sớm (trạng từ chỉ thời gian),694,801,"A1.4, A1.6",16,5,Duration & Frequency,Nhận diện
+3,Ưu tiên,present,adjective,"hiện tại, có mặt",865,805,"A1.4, A1.6",13,23,Descriptive Adjectives,Nhận diện
+3,Ưu tiên,often,adverb,"thường, hay",972,866,"A1.4, A1.6",28,7,Grammar Adverbs,Cốt lõi
+3,Theo chủ đề,guess,"noun, verb","Sự đoán, phỏng đoán.",315,2773,"A1.4, A1.6",11,11,Daily Routines,Nhận diện
+3,Theo chủ đề,probably,adverb,"có lẽ, có thể",369,1317,"A1.4, A1.6",28,9,Grammar Adverbs,Nhận diện
+3,Theo chủ đề,eat,verb,ăn,373,2728,"A1.7, A1.9",24,16,Food & Meals,Cốt lõi
+3,Theo chủ đề,minute,noun,Phút (đơn vị thời gian),387,1981,"A1.4, A1.6",16,10,Duration & Frequency,Nhận diện
+3,Theo chủ đề,December,noun,tháng Mười Hai,4687,405,"A1.4, A1.6",5,5,Calendar & Dates,Nhận diện
+3,Theo chủ đề,sleep,verb,ngủ,425,2705,"A1.4, A1.6",2,16,Action Verbs,Nhận diện
+3,Theo chủ đề,moment,noun,"khoảnh khắc, chốc lát",448,2258,"A1.4, A1.6",16,11,Duration & Frequency,Nhận diện
+3,Theo chủ đề,however,adverb,"tuy nhiên, dù sao đi nữa",1282,466,"A1.4, A1.6",29,7,Grammar Connectors,Nhận diện
+3,Theo chủ đề,June,noun,tháng Sáu,2882,467,"A1.4, A1.6",5,10,Calendar & Dates,Nhận diện
+3,Theo chủ đề,October,noun,tháng Mười,4223,468,"A1.4, A1.6",5,16,Calendar & Dates,Nhận diện
+3,Theo chủ đề,November,noun,tháng Mười Một,4431,469,"A1.4, A1.6",5,15,Calendar & Dates,Nhận diện
+3,Theo chủ đề,action,noun,"hành động, hoạt động",1175,473,"A1.4, A1.6",11,1,Daily Routines,Nhận diện
+3,Theo chủ đề,walk,"noun, verb","cuộc đi bộ, sự đi bộ",489,2065,"A1.4, A1.6",57,20,Travel & Movement,Nhận diện
+3,Theo chủ đề,March,noun,tháng Ba,2164,492,"A1.4, A1.6",5,11,Calendar & Dates,Nhận diện
+3,Theo chủ đề,September,noun,tháng chín,3986,494,"A1.4, A1.6",5,18,Calendar & Dates,Nhận diện
+3,Theo chủ đề,July,noun,tháng Bảy,3695,498,"A1.4, A1.6",5,9,Calendar & Dates,Nhận diện
+3,Theo chủ đề,study,"noun, verb","sự học, việc học, nghiên cứu",1289,508,"A1.4, A1.6",48,16,School & Learning,Cốt lõi
+3,Theo chủ đề,April,noun,Tháng Tư.,2360,519,"A1.4, A1.6",5,1,Calendar & Dates,Nhận diện
+3,Theo chủ đề,August,noun,Tháng Tám.,3574,560,"A1.4, A1.6",5,2,Calendar & Dates,Nhận diện
+3,Theo chủ đề,dinner,noun,bữa tối,560,2986,"A1.4, A1.6",24,14,Food & Meals,Nhận diện
+3,Theo chủ đề,hour,noun,"giờ, tiếng đồng hồ",575,1118,"A1.9, A1.11",16,6,Duration & Frequency,Nhận diện
+3,Theo chủ đề,February,noun,tháng Hai,5511,609,"A1.4, A1.6",5,6,Calendar & Dates,Nhận diện
+3,Theo chủ đề,lie,verb,nằm,640,4929,"A1.4, A1.6",11,15,Daily Routines,Nhận diện
+3,Theo chủ đề,evening,noun,buổi tối,641,2378,"A1.4, A1.6",6,3,Clock & Time,Nhận diện
+3,Theo chủ đề,yesterday,"adverb, noun",hôm qua; ngày hôm qua,698,2326,"A1.11, A1.14",6,16,Clock & Time,Cốt lõi
+3,Theo chủ đề,wake,verb,"thức dậy, đánh thức",746,4774,"A1.4, A1.6",2,23,Action Verbs,Nhận diện
+3,Theo chủ đề,finish,verb,"hoàn thành, kết thúc",754,2674,"A1.4, A1.6",2,5,Action Verbs,Cốt lõi
+3,Theo chủ đề,period,noun,khoảng thời gian; dấu chấm câu,2004,766,"A1.4, A1.6",16,13,Duration & Frequency,Nhận diện
+3,Theo chủ đề,usually,adverb,"thường xuyên, thông thường",1112,847,"A1.4, A1.6",28,18,Grammar Adverbs,Nhận diện
+3,Theo chủ đề,lunch,noun,bữa trưa,876,3584,"A1.7, A1.9",24,21,Food & Meals,Nhận diện
+3,Theo chủ đề,quickly,adverb,"một cách nhanh chóng, mau lẹ",885,2018,"A1.4, A1.6",28,10,Grammar Adverbs,Nhận diện
+3,Theo chủ đề,choose,verb,"chọn, lựa chọn",1150,892,"A1.4, A1.6",11,6,Daily Routines,Nhận diện
+3,Theo chủ đề,afternoon,noun,buổi chiều,923,3890,"A1.4, A1.6",6,1,Clock & Time,Nhận diện
+3,Theo chủ đề,Friday,noun,thứ Sáu,1725,939,"A1.4, A1.6",5,7,Calendar & Dates,Nhận diện
+3,Theo chủ đề,Monday,noun,Thứ Hai,2144,1013,"A1.4, A1.6",5,13,Calendar & Dates,Nhận diện
+3,Theo chủ đề,Sunday,noun,Chủ Nhật,1657,1075,"A1.12, A1.14",5,19,Calendar & Dates,Nhận diện
+3,Theo chủ đề,Tuesday,noun,Thứ Ba,2887,1149,"A1.4, A1.6",5,21,Calendar & Dates,Nhận diện
+3,Theo chủ đề,Saturday,noun,thứ Bảy,1737,1169,"A1.12, A1.14",5,17,Calendar & Dates,Nhận diện
+3,Theo chủ đề,Thursday,noun,Thứ Năm,2877,1183,"A1.4, A1.6",5,20,Calendar & Dates,Nhận diện
+3,Theo chủ đề,begin,verb,"bắt đầu, khởi đầu",1193,1805,"A1.4, A1.6",11,3,Daily Routines,Nhận diện
+3,Theo chủ đề,Wednesday,noun,Thứ Tư.,3428,1198,"A1.4, A1.6",5,22,Calendar & Dates,Nhận diện
+3,Theo chủ đề,breakfast,noun,bữa sáng,1276,2237,"A1.4, A1.6",24,3,Food & Meals,Nhận diện
+3,Theo chủ đề,century,noun,thế kỷ (một trăm năm),1912,1505,"A1.4, A1.6",16,3,Duration & Frequency,Nhận diện
+3,Theo chủ đề,clock,noun,đồng hồ ,1941,2929,"A1.9, A1.11",6,2,Clock & Time,Nhận diện
+3,Theo chủ đề,midnight,noun,nửa đêm,2166,5521,"A1.4, A1.6",6,4,Clock & Time,Nhận diện
+3,Theo chủ đề,quarter,noun,một phần tư; khu phố; quý (thời gian),2809,2229,"A1.4, A1.6",6,9,Clock & Time,Nhận diện
+3,Mở rộng,routine,noun,"thói quen, công việc thường lệ",3183,5269,"A1.4, A1.6",51,24,Social Life,Tự chọn
+3,Mở rộng,have to,modal verb,phải (có nghĩa vụ),,,"A1.4, A1.6",38,7,Modals & Auxiliaries,Cốt lõi
+3,Mở rộng,o'clock,adverb,giờ (dùng để chỉ giờ đúng),,,"A1.4, A1.6",6,8,Clock & Time,Cốt lõi
+4,Ưu tiên,can,modal verb,có thể (khả năng),34,34,"A1.5, A1.7",38,2,Modals & Auxiliaries,Cốt lõi
+4,Ưu tiên,there,adverb,"ở đó, tại đó",40,63,"A1.5, A1.7",14,12,Direction & Position Words,Cốt lõi
+4,Ưu tiên,here,adverb,"ở đây, tại đây",41,70,"A1.5, A1.7",45,7,Places & Directions,Cốt lõi
+4,Ưu tiên,right,"noun, adverb","quyền, quyền lợi; ngay lập tức, đúng",49,234,"A1.5, A1.7",14,11,Direction & Position Words,Cốt lõi
+4,Ưu tiên,out,"adverb, preposition","ra ngoài, bên ngoài; ra khỏi, từ trong ra",50,60,"A1.5, A1.7",14,8,Direction & Position Words,Nhận diện
+4,Ưu tiên,up,"adverb, preposition","lên, ở trên, hoàn toàn; lên, hướng lên, dọc theo",52,54,"A1.5, A1.7",14,14,Direction & Position Words,Nhận diện
+4,Ưu tiên,help,"noun, verb","Sự giúp đỡ, sự hỗ trợ; Giúp đỡ, hỗ trợ",140,76,"A1.13, A1.14",7,7,Communication Basics,Cốt lõi
+4,Ưu tiên,back,"noun, adverb","Lưng (bộ phận cơ thể); phía sau.; Trở lại, lùi lại.",83,103,"A1.5, A1.7",14,3,Direction & Position Words,Nhận diện
+4,Ưu tiên,look,verb,"nhìn, trông",84,446,"A1.5, A1.7",2,11,Action Verbs,Nhận diện
+4,Ưu tiên,find,verb,"tìm thấy, khám phá",145,100,"A1.5, A1.7",2,4,Action Verbs,Cốt lõi
+4,Ưu tiên,could,modal verb,"có thể (quá khứ của can, hoặc khả năng, đề nghị)",103,208,"A1.5, A1.7",38,4,Modals & Auxiliaries,Nhận diện
+4,Ưu tiên,over,"adverb, preposition","kết thúc, xong; trên; qua",119,110,"A1.5, A1.7",14,9,Direction & Position Words,Nhận diện
+4,Ưu tiên,down,"adverb, preposition","xuống, ở dưới; xuống (theo hướng)",113,311,"A1.5, A1.7",14,4,Direction & Position Words,Nhận diện
+4,Ưu tiên,world,noun,"thế giới, địa cầu",228,119,"A1.5, A1.7",27,15,Geography & Places,Nhận diện
+4,Ưu tiên,off,"adverb, preposition","Tắt; rời khỏi; xa; Khỏi, ra khỏi; cách xa",129,225,"A1.5, A1.7",14,7,Direction & Position Words,Nhận diện
+4,Ưu tiên,away,adverb,"xa, đi xa, ra xa",165,699,"A1.5, A1.7",14,2,Direction & Position Words,Nhận diện
+4,Ưu tiên,put,verb,"đặt, để, để vào",170,679,"A1.5, A1.7",2,13,Action Verbs,Cốt lõi
+4,Ưu tiên,around,"preposition, adverb","quanh, xung quanh; xung quanh, khoảng",187,426,"A1.5, A1.7",14,1,Direction & Position Words,Nhận diện
+4,Ưu tiên,place,noun,"nơi chốn, địa điểm",190,316,"A1.5, A1.7",27,9,Geography & Places,Nhận diện
+4,Ưu tiên,under,"preposition, adverb","dưới, bên dưới; bên dưới, ở dưới",385,190,"A1.5, A1.7",14,13,Direction & Position Words,Nhận diện
+4,Ưu tiên,map,noun,bản đồ,2032,197,"A1.5, A1.7",45,10,Places & Directions,Nhận diện
+4,Ưu tiên,hotel,noun,khách sạn,792,211,"A1.5, A1.7",45,8,Places & Directions,Nhận diện
+4,Ưu tiên,house,noun,"nhà, căn nhà",213,297,"A1.5, A1.7",32,12,Home & Housing,Cốt lõi
+4,Ưu tiên,left,"adverb, adjective, noun",về bên trái; phía bên trái,220,448,"A1.5, A1.7",14,5,Direction & Position Words,Cốt lõi
+4,Ưu tiên,local,adjective,"địa phương, tại chỗ",1361,237,"A1.5, A1.7",45,9,Places & Directions,Nhận diện
+4,Ưu tiên,show,verb,"chỉ, cho xem, trình bày",241,268,"A1.5, A1.7",54,3,Technology,Nhận diện
+4,Ưu tiên,area,noun,"Khu vực, vùng, diện tích.",873,253,"A1.5, A1.7",27,1,Geography & Places,Nhận diện
+4,Ưu tiên,between,preposition,ở giữa,468,260,"A1.5, A1.7",10,2,Core Prepositions,Nhận diện
+4,Ưu tiên,room,noun,"Phòng, buồng.",275,433,"A1.5, A1.7",32,16,Home & Housing,Cốt lõi
+4,Ưu tiên,move,verb,"di chuyển, chuyển động, dọn nhà",278,1142,"A1.5, A1.7",32,14,Home & Housing,Nhận diện
+4,Ưu tiên,open,"adjective, verb","mở, không đóng",343,283,"A1.5, A1.7",9,7,Core Adjectives,Nhận diện
+4,Ưu tiên,south,"adjective, adverb, noun","phía nam, phương nam; về phía nam, hướng nam",1052,286,"A1.5, A1.7",27,10,Geography & Places,Nhận diện
+4,Ưu tiên,door,noun,cửa ra vào,297,1449,"A1.5, A1.7",32,8,Home & Housing,Cốt lõi
+4,Ưu tiên,far,adverb,"xa, rất nhiều (về khoảng cách hoặc mức độ)",399,860,"A1.5, A1.7",45,6,Places & Directions,Cốt lõi
+4,Ưu tiên,close,verb,"đóng, khép lại",431,735,"A1.5, A1.7",2,3,Action Verbs,Nhận diện
+4,Ưu tiên,table,noun,cái bàn,816,464,"A1.5, A1.7",26,8,Furniture & Objects,Nhận diện
+4,Ưu tiên,town,noun,"thị trấn, thị xã",490,888,"A1.5, A1.7",27,12,Geography & Places,Nhận diện
+4,Ưu tiên,front,"adjective, noun","phía trước, đằng trước; mặt trước, phía trước",515,794,"A1.5, A1.7",52,2,Spatial Concepts,Nhận diện
+4,Ưu tiên,street,noun,đường phố,630,523,"A1.5, A1.7",27,11,Geography & Places,Cốt lõi
+4,Ưu tiên,park,noun,công viên,933,549,"A1.5, A1.7",27,8,Geography & Places,Nhận diện
+4,Ưu tiên,key,noun,chìa khóa; phím (trên bàn phím),883,569,"A1.5, A1.7",26,4,Furniture & Objects,Nhận diện
+4,Ưu tiên,building,noun,"tòa nhà, công trình xây dựng",753,606,"A1.5, A1.7",19,2,Everyday Concepts,Nhận diện
+4,Ưu tiên,window,noun,cửa sổ,982,777,"A1.5, A1.7",32,22,Home & Housing,Nhận diện
+4,Ưu tiên,near,"adjective, adverb, preposition","gần; gần, ở gần (chỉ vị trí); gần (chỉ mối quan hệ không gian)",804,989,"A1.5, A1.7",45,11,Places & Directions,Cốt lõi
+4,Theo chủ đề,north,"adjective, adverb, noun","phía bắc, ở phía bắc; về phía bắc, hướng bắc; phương bắc, hướng bắc",1070,326,"A1.5, A1.7",27,7,Geography & Places,Nhận diện
+4,Theo chủ đề,shop,"noun, verb","cửa hàng, tiệm; mua sắm",1042,343,"A1.5, A1.7",50,10,Shopping & Money,Cốt lõi
+4,Theo chủ đề,turn,verb,"xoay, rẽ, biến thành",352,1007,"A1.5, A1.7",2,21,Action Verbs,Cốt lõi
+4,Theo chủ đề,sit,verb,ngồi,372,3714,"A1.5, A1.7",2,15,Action Verbs,Nhận diện
+4,Theo chủ đề,west,"adjective, adverb, noun","phía tây, hướng tây; về phía tây, hướng tây",1217,444,"A1.5, A1.7",27,14,Geography & Places,Nhận diện
+4,Theo chủ đề,stand,verb,đứng; chịu đựng,461,1778,"A1.5, A1.7",2,17,Action Verbs,Nhận diện
+4,Theo chủ đề,behind,"adverb, preposition","ở phía sau, tụt lại phía sau; ở đằng sau, sau",474,1531,"A1.5, A1.7",45,4,Places & Directions,Nhận diện
+4,Theo chủ đề,bed,noun,giường,524,1260,"A1.5, A1.7",11,2,Daily Routines,Nhận diện
+4,Theo chủ đề,below,"preposition, adverb","ở dưới, thấp hơn; bên dưới, phía dưới",2161,533,"A1.5, A1.7",52,1,Spatial Concepts,Nhận diện
+4,Theo chủ đề,outside,adverb,"ở bên ngoài, ra ngoài",534,1190,"A1.5, A1.7",52,4,Spatial Concepts,Nhận diện
+4,Theo chủ đề,above,"adverb, preposition","ở trên, lên trên (chỉ vị trí cao hơn); ở trên (vị trí cao hơn một vật khác)",1272,547,"A1.5, A1.7",45,1,Places & Directions,Nhận diện
+4,Theo chủ đề,east,"adjective, adverb, noun","phía đông, thuộc về phía đông; về phía đông, hướng đông; phía đông, phương đông",1434,576,"A1.5, A1.7",27,5,Geography & Places,Nhận diện
+4,Theo chủ đề,cannot,modal verb,không thể,605,,"A1.5, A1.7",38,3,Modals & Auxiliaries,Nhận diện
+4,Theo chủ đề,hospital,noun,bệnh viện,629,1345,"A1.13, A1.14",31,17,Health,Cốt lõi
+4,Theo chủ đề,follow,verb,"theo sau, đi theo, tuân theo",637,1164,"A1.5, A1.7",2,6,Action Verbs,Nhận diện
+4,Theo chủ đề,garden,noun,Vườn.,1757,662,"A1.5, A1.7",40,9,Nature & Wildlife,Nhận diện
+4,Theo chủ đề,island,noun,hòn đảo,1056,781,"A1.5, A1.7",27,6,Geography & Places,Nhận diện
+4,Theo chủ đề,station,noun,"ga, trạm",806,1307,"A1.9, A1.12",45,12,Places & Directions,Cốt lõi
+4,Theo chủ đề,across,"adverb, preposition","ngang qua, từ bên này sang bên kia; ngang qua, bên kia",818,1057,"A1.5, A1.7",45,2,Places & Directions,Nhận diện
+4,Theo chủ đề,centre,noun,"trung tâm, giữa",3118,824,"A1.5, A1.7",45,5,Places & Directions,Nhận diện
+4,Theo chủ đề,floor,noun,sàn nhà; tầng (nhà),827,1533,"A1.5, A1.7",32,11,Home & Housing,Nhận diện
+4,Theo chủ đề,wall,noun,bức tường,989,1374,"A1.5, A1.7",32,20,Home & Housing,Nhận diện
+4,Theo chủ đề,apartment,noun,"căn hộ, chung cư",1021,2576,"A1.5, A1.7",32,2,Home & Housing,Nhận diện
+4,Theo chủ đề,village,noun,"làng, thôn",1046,1933,"A1.5, A1.7",27,13,Geography & Places,Nhận diện
+4,Theo chủ đề,tree,noun,cây,1072,1369,"A1.5, A1.7",40,21,Nature & Wildlife,Nhận diện
+4,Theo chủ đề,kitchen,noun,nhà bếp,1127,1339,"A1.5, A1.7",32,13,Home & Housing,Nhận diện
+4,Theo chủ đề,capital,"noun, adjective","thủ đô; vốn; chữ cái viết hoa; chính, chủ yếu; liên quan đến thủ đô; (chữ) viết hoa",2756,1163,"A1.5, A1.7",27,2,Geography & Places,Nhận diện
+4,Theo chủ đề,upstairs,adverb,"ở tầng trên, lên tầng trên",1233,,"A1.5, A1.7",32,19,Home & Housing,Nhận diện
+4,Theo chủ đề,bathroom,noun,"phòng tắm, nhà vệ sinh",1308,3946,"A1.5, A1.7",32,4,Home & Housing,Nhận diện
+4,Theo chủ đề,chair,noun,cái ghế,1590,1990,"A1.5, A1.7",26,1,Furniture & Objects,Nhận diện
+4,Theo chủ đề,wash,verb,"rửa, giặt",1635,5204,"A1.5, A1.7",32,21,Home & Housing,Nhận diện
+4,Theo chủ đề,shower,noun,vòi hoa sen; trận mưa rào,1708,3608,"A1.5, A1.7",32,17,Home & Housing,Nhận diện
+4,Theo chủ đề,desk,noun,"bàn làm việc, bàn học",1715,2467,"A1.5, A1.7",26,2,Furniture & Objects,Nhận diện
+4,Theo chủ đề,farm,noun,"nông trại, trang trại",1917,1717,"A1.5, A1.7",3,8,Arts & Music,Nhận diện
+4,Theo chủ đề,flat,noun,căn hộ,1766,1766,"A1.5, A1.7",32,10,Home & Housing,Nhận diện
+4,Theo chủ đề,paint,noun,"sơn, thuốc màu",1799,3445,"A1.5, A1.7",32,15,Home & Housing,Nhận diện
+4,Theo chủ đề,bedroom,noun,phòng ngủ,1965,2963,"A1.5, A1.7",32,5,Home & Housing,Nhận diện
+4,Theo chủ đề,toilet,noun,"nhà vệ sinh, bồn cầu",1972,6347,"A1.5, A1.7",32,18,Home & Housing,Nhận diện
+4,Theo chủ đề,downstairs,adverb,xuống tầng dưới; ở tầng dưới,1980,,"A1.5, A1.7",32,9,Home & Housing,Nhận diện
+4,Theo chủ đề,bath,noun,"bồn tắm, sự tắm",2024,2601,"A1.5, A1.7",32,3,Home & Housing,Nhận diện
+4,Theo chủ đề,opposite,"noun, adjective, adverb, preposition","điều đối lập; mặt đối diện; đối diện, đối lập; đối diện, ở phía đối diện; đối diện với; đối lại",2664,5425,"A1.5, A1.7",52,3,Spatial Concepts,Nhận diện
+4,Mở rộng,next to,preposition,"bên cạnh, kế bên",,,"A1.5, A1.7",14,6,Direction & Position Words,Cốt lõi
+5,Ưu tiên,give,verb,"cho, tặng",128,555,"A1.7, A1.9",2,9,Action Verbs,Nhận diện
+5,Ưu tiên,thing,noun,"vật, đồ vật, sự việc",138,823,"A1.7, A1.9",11,23,Daily Routines,Nhận diện
+5,Ưu tiên,own,adjective,"của riêng, của chính mình",239,294,"A1.7, A1.9",13,21,Descriptive Adjectives,Nhận diện
+5,Ưu tiên,same,"pronoun, adjective, adverb","điều tương tự, cái giống nhau; giống nhau, y hệt; cũng vậy, như vậy",240,289,"A1.7, A1.9",9,13,Core Adjectives,Nhận diện
+5,Ưu tiên,black,"adjective, noun",màu đen; màu đen (danh từ); người da đen,549,271,"A1.7, A1.9",12,1,Description,Nhận diện
+5,Ưu tiên,white,"adjective, noun",có màu trắng; màu trắng; lòng trắng (trứng),574,348,"A1.7, A1.9",12,11,Description,Nhận diện
+5,Ưu tiên,watch,noun,đồng hồ đeo tay,365,871,"A1.6, A1.9",21,18,Fashion,Cốt lõi
+5,Ưu tiên,different,adjective,"khác biệt, khác",414,421,"A1.7, A1.9",13,4,Descriptive Adjectives,Nhận diện
+5,Ưu tiên,box,noun,cái hộp,851,451,"A1.7, A1.9",32,6,Home & Housing,Nhận diện
+5,Ưu tiên,red,"adjective, noun","màu đỏ, đỏ",595,554,"A1.7, A1.9",12,10,Description,Nhận diện
+5,Ưu tiên,paper,noun,giấy,882,577,"A1.7, A1.9",26,5,Furniture & Objects,Nhận diện
+5,Ưu tiên,blue,"adjective, noun",xanh (màu sắc); màu xanh,803,618,"A1.7, A1.9",12,2,Description,Nhận diện
+5,Theo chủ đề,bring,verb,"mang, đem, đưa",319,1425,"A1.7, A1.9",2,1,Action Verbs,Nhận diện
+5,Theo chủ đề,clean,"adjective, verb","sạch sẽ, trong lành; lau chùi, dọn dẹp",696,1809,"A1.7, A1.9",32,7,Home & Housing,Nhận diện
+5,Theo chủ đề,green,adjective,xanh lá cây,1023,733,"A1.7, A1.9",12,4,Description,Nhận diện
+5,Theo chủ đề,wear,verb,"mặc, mang, đeo (quần áo, phụ kiện)",789,2664,"A1.7, A1.9",21,19,Fashion,Cốt lõi
+5,Theo chủ đề,clothes,noun,quần áo,790,2888,"A1.7, A1.9",21,2,Fashion,Cốt lõi
+5,Theo chủ đề,style,noun,"Phong cách, kiểu dáng, kiểu cách.",1780,792,"A1.7, A1.9",21,14,Fashion,Nhận diện
+5,Theo chủ đề,bag,noun,"túi, bao",801,1995,"A1.7, A1.9",42,1,Objects & Tools,Cốt lõi
+5,Theo chủ đề,dress,verb,"mặc quần áo, mặc đồ",941,2868,"A1.7, A1.9",19,5,Everyday Concepts,Nhận diện
+5,Theo chủ đề,dress,noun,"váy, đầm",941,2868,"A1.7, A1.9",21,4,Fashion,Nhận diện
+5,Theo chủ đề,yellow,"adjective, noun",Màu vàng; màu vàng,2124,983,"A1.7, A1.9",12,12,Description,Nhận diện
+5,Theo chủ đề,carry,verb,"mang, vác, khiêng",1019,2412,"A1.7, A1.9",2,2,Action Verbs,Nhận diện
+5,Theo chủ đề,glass,noun,"ly, cốc (để uống); kính (vật liệu)",1057,1279,"A1.7, A1.9",42,4,Objects & Tools,Nhận diện
+5,Theo chủ đề,dirty,adjective,"bẩn thỉu, dơ",1105,4328,"A1.7, A1.9",26,3,Furniture & Objects,Nhận diện
+5,Theo chủ đề,match,verb,"phù hợp, tương xứng",1143,1536,"A1.7, A1.9",21,8,Fashion,Nhận diện
+5,Theo chủ đề,object,noun,"vật thể, đồ vật, đối tượng",2571,1150,"A1.7, A1.9",42,5,Objects & Tools,Nhận diện
+5,Theo chủ đề,brown,"adjective, noun",màu nâu,1602,1268,"A1.7, A1.9",12,3,Description,Nhận diện
+5,Theo chủ đề,bottle,noun,"cái chai, lọ",1330,4030,"A1.7, A1.9",42,2,Objects & Tools,Nhận diện
+5,Theo chủ đề,hat,noun,"Mũ, nón (vật đội đầu)",1410,3145,"A1.7, A1.9",21,5,Fashion,Nhận diện
+5,Theo chủ đề,cup,noun,"cốc, tách (vật đựng chất lỏng)",1438,1822,"A1.7, A1.9",42,3,Objects & Tools,Nhận diện
+5,Theo chủ đề,shirt,noun,áo sơ mi,1611,2004,"A1.7, A1.9",21,11,Fashion,Cốt lõi
+5,Theo chủ đề,coat,noun,áo khoác,1855,5341,"A1.7, A1.9",21,3,Fashion,Nhận diện
+5,Theo chủ đề,pair,noun,"cặp, đôi (hai vật cùng loại dùng chung)",1914,2978,"A1.7, A1.9",21,9,Fashion,Nhận diện
+5,Theo chủ đề,pink,"adjective, noun",màu hồng,2679,1961,"A1.7, A1.9",12,7,Description,Nhận diện
+5,Theo chủ đề,jacket,noun,áo khoác,2076,4122,"A1.7, A1.9",21,6,Fashion,Nhận diện
+5,Theo chủ đề,orange,adjective,màu cam,2954,2164,"A1.7, A1.9",12,6,Description,Nhận diện
+5,Theo chủ đề,pen,noun,bút mực,2573,4269,"A1.7, A1.9",26,6,Furniture & Objects,Nhận diện
+5,Theo chủ đề,colour,noun,màu sắc,3448,2742,"A1.7, A1.9",58,1,Visual Arts,Cốt lõi
+5,Theo chủ đề,shoe,noun,giày,2826,4274,"A1.7, A1.9",21,12,Fashion,Cốt lõi
+5,Mở rộng,grey,noun,màu xám,3578,3939,"A1.7, A1.9",3,12,Arts & Music,Tự chọn
+5,Mở rộng,grey,adjective,màu xám,3578,3939,"A1.7, A1.9",12,5,Description,Tự chọn
+5,Mở rộng,boot,noun,"ủng, giày ống",4432,3579,"A1.7, A1.9",21,1,Fashion,Tự chọn
+5,Mở rộng,purple,noun,màu tím,4650,4374,"A1.7, A1.9",12,9,Description,Tự chọn
+5,Mở rộng,purple,adjective,màu tím,4650,4374,"A1.7, A1.9",21,10,Fashion,Tự chọn
+5,Mở rộng,skirt,noun,váy (chân váy),4890,6185,"A1.7, A1.9",21,13,Fashion,Tự chọn
+5,Mở rộng,sweater,noun,áo len,5110,,"A1.7, A1.9",21,15,Fashion,Tự chọn
+5,Mở rộng,jeans,noun,Quần jean.,5601,5445,"A1.7, A1.9",21,7,Fashion,Tự chọn
+5,Mở rộng,trousers,noun,quần dài,5797,,"A1.7, A1.9",21,17,Fashion,Tự chọn
+5,Mở rộng,pencil,noun,bút chì,5821,9442,"A1.7, A1.9",26,7,Furniture & Objects,Tự chọn
+5,Mở rộng,T-shirt,noun,"áo phông, áo thun",6128,,"A1.7, A1.9",21,16,Fashion,Tự chọn
+6,Ưu tiên,free,adjective,"miễn phí, tự do",505,42,"A1.7, A1.11",13,12,Descriptive Adjectives,Cốt lõi
+6,Ưu tiên,news,noun,"tin tức, thông tin mới",522,59,"A1.7, A1.11",37,5,Media & Journalism,Nhận diện
+6,Ưu tiên,music,noun,âm nhạc,366,129,"A1.7, A1.11",3,17,Arts & Music,Cốt lõi
+6,Ưu tiên,video,noun,"video, đoạn phim",1280,156,"A1.7, A1.11",3,24,Arts & Music,Nhận diện
+6,Ưu tiên,great,adjective,"tuyệt vời, vĩ đại, to lớn",171,209,"A1.7, A1.11",3,11,Arts & Music,Nhận diện
+6,Ưu tiên,book,noun,sách,572,176,"A1.7, A1.11",34,1,Language & Study Tools,Cốt lõi
+6,Ưu tiên,line,noun,"đường kẻ, hàng, dây",520,228,"A1.7, A1.11",3,14,Arts & Music,Nhận diện
+6,Ưu tiên,show,noun,"buổi biểu diễn, chương trình",241,268,"A1.7, A1.11",3,21,Arts & Music,Nhận diện
+6,Ưu tiên,try,verb,"cố gắng, thử",252,684,"A1.7, A1.11",2,20,Action Verbs,Nhận diện
+6,Ưu tiên,DVD,noun,Đĩa video kỹ thuật số (Digital Video Disc).,6801,256,"A1.7, A1.11",3,7,Arts & Music,Nhận diện
+6,Ưu tiên,miss,verb,nhớ; bỏ lỡ; trượt,282,2032,"A1.7, A1.11",22,6,Feelings & States,Nhận diện
+6,Ưu tiên,game,noun,"trò chơi, trận đấu",456,305,"A1.7, A1.11",19,8,Everyday Concepts,Nhận diện
+6,Ưu tiên,play,noun,vở kịch; trò chơi,334,516,"A1.7, A1.11",39,7,Music & Performance,Nhận diện
+6,Ưu tiên,play,verb,chơi; đóng (vai); phát (nhạc),334,516,"A1.7, A1.11",53,10,Sports,Cốt lõi
+6,Ưu tiên,art,noun,nghệ thuật,999,338,"A1.7, A1.11",3,3,Arts & Music,Nhận diện
+6,Ưu tiên,watch,verb,"xem, theo dõi",365,871,"A1.7, A1.11",3,25,Arts & Music,Cốt lõi
+6,Ưu tiên,fun,noun,"niềm vui, sự giải trí",434,731,"A1.7, A1.11",51,11,Social Life,Nhận diện
+6,Ưu tiên,join,verb,"tham gia, nối vào",856,439,"A1.7, A1.11",51,16,Social Life,Nhận diện
+6,Ưu tiên,TV,noun,"tivi, vô tuyến truyền hình",774,483,"A1.7, A1.11",37,9,Media & Journalism,Nhận diện
+6,Ưu tiên,movie,noun,phim điện ảnh,767,490,"A1.7, A1.11",39,5,Music & Performance,Cốt lõi
+6,Ưu tiên,fact,noun,"sự thật, thực tế",543,854,"A1.7, A1.11",19,6,Everyday Concepts,Nhận diện
+6,Ưu tiên,club,noun,câu lạc bộ; gậy,846,582,"A1.7, A1.11",51,4,Social Life,Cốt lõi
+6,Ưu tiên,star,noun,ngôi sao,901,639,"A1.7, A1.11",53,14,Sports,Nhận diện
+6,Ưu tiên,film,noun,"phim (điện ảnh), cuộn phim",783,677,"A1.7, A1.11",39,3,Music & Performance,Nhận diện
+6,Ưu tiên,radio,noun,"đài phát thanh, máy thu thanh",878,693,"A1.7, A1.11",37,8,Media & Journalism,Nhận diện
+6,Theo chủ đề,CD,noun,đĩa CD (đĩa compact),6219,389,"A1.7, A1.11",3,5,Arts & Music,Nhận diện
+6,Theo chủ đề,compare,verb,so sánh,4799,406,"A1.7, A1.11",19,3,Everyday Concepts,Nhận diện
+6,Theo chủ đề,article,noun,"bài báo, điều khoản",2813,411,"A1.7, A1.11",37,1,Media & Journalism,Nhận diện
+6,Theo chủ đề,model,noun,"mô hình, người mẫu",1761,476,"A1.7, A1.11",3,15,Arts & Music,Nhận diện
+6,Theo chủ đề,break,"verb, noun","làm vỡ, phá vỡ; sự nghỉ ngơi, giờ giải lao",486,1618,"A1.7, A1.11",19,1,Everyday Concepts,Nhận diện
+6,Theo chủ đề,sometimes,adverb,"thỉnh thoảng, đôi khi",529,1737,"A1.7, A1.11",28,14,Grammar Adverbs,Nhận diện
+6,Theo chủ đề,hate,verb,"Ghét, căm ghét",532,3527,"A1.7, A1.11",22,4,Feelings & States,Nhận diện
+6,Theo chủ đề,blog,noun,"nhật ký trực tuyến, trang web cá nhân",8496,537,"A1.7, A1.11",37,2,Media & Journalism,Nhận diện
+6,Theo chủ đề,funny,adjective,"hài hước, buồn cười",548,2347,"A1.7, A1.11",3,10,Arts & Music,Nhận diện
+6,Theo chủ đề,create,verb,"tạo ra, sáng tạo",1654,568,"A1.7, A1.11",58,2,Visual Arts,Nhận diện
+6,Theo chủ đề,poor,adjective,"nghèo, kém chất lượng",594,1711,"A1.7, A1.11",51,22,Social Life,Nhận diện
+6,Theo chủ đề,win,verb,"thắng, giành chiến thắng",607,1240,"A1.7, A1.11",53,19,Sports,Nhận diện
+6,Theo chủ đề,dance,"verb, noun","nhảy múa, khiêu vũ; điệu nhảy, vũ điệu",632,1622,"A1.7, A1.11",19,4,Everyday Concepts,Nhận diện
+6,Theo chủ đề,interest,noun,"sự quan tâm, sở thích; lãi suất.",1304,653,"A1.7, A1.11",19,9,Everyday Concepts,Nhận diện
+6,Theo chủ đề,interest,verb,"làm cho ai đó quan tâm, thu hút sự chú ý.",1304,653,"A1.7, A1.11",37,3,Media & Journalism,Nhận diện
+6,Theo chủ đề,similar,adjective,"tương tự, giống nhau",2537,661,"A1.7, A1.11",3,22,Arts & Music,Nhận diện
+6,Theo chủ đề,popular,adjective,"phổ biến, được yêu thích",2332,675,"A1.7, A1.11",3,20,Arts & Music,Nhận diện
+6,Theo chủ đề,song,noun,"bài hát, ca khúc",679,1225,"A1.7, A1.11",39,10,Music & Performance,Nhận diện
+6,Theo chủ đề,sing,verb,hát,798,5694,"A1.7, A1.11",39,8,Music & Performance,Nhận diện
+6,Theo chủ đề,situation,noun,"tình huống, hoàn cảnh",831,1902,"A1.7, A1.11",19,15,Everyday Concepts,Nhận diện
+6,Theo chủ đề,interesting,adjective,"thú vị, hấp dẫn.",848,1748,"A1.7, A1.11",13,15,Descriptive Adjectives,Nhận diện
+6,Theo chủ đề,player,noun,"người chơi, cầu thủ",2006,863,"A1.7, A1.11",53,11,Sports,Nhận diện
+6,Theo chủ đề,enjoy,verb,"thích thú, tận hưởng",866,1650,"A1.7, A1.11",11,8,Daily Routines,Cốt lõi
+6,Theo chủ đề,ball,noun,quả bóng,880,1887,"A1.7, A1.11",53,1,Sports,Nhận diện
+6,Theo chủ đề,magazine,noun,tạp chí,2480,898,"A1.7, A1.11",37,4,Media & Journalism,Nhận diện
+6,Theo chủ đề,interested,adjective,"quan tâm, thích thú.",899,1616,"A1.7, A1.11",19,10,Everyday Concepts,Nhận diện
+6,Theo chủ đề,relax,verb,"thư giãn, nghỉ ngơi",919,6781,"A1.7, A1.11",51,23,Social Life,Nhận diện
+6,Theo chủ đề,sad,adjective,"buồn, không vui",956,5071,"A1.7, A1.11",22,8,Feelings & States,Nhận diện
+6,Theo chủ đề,girlfriend,noun,bạn gái,966,8568,"A1.7, A1.11",51,12,Social Life,Nhận diện
+6,Theo chủ đề,boyfriend,noun,bạn trai,1012,,"A1.7, A1.11",51,3,Social Life,Nhận diện
+6,Theo chủ đề,activity,noun,hoạt động,3377,1015,"A1.7, A1.11",51,1,Social Life,Nhận diện
+6,Theo chủ đề,match,noun,"trận đấu, que diêm",1143,1536,"A1.7, A1.11",53,8,Sports,Nhận diện
+6,Theo chủ đề,culture,noun,"văn hóa; tập quán, tín ngưỡng và cách sống của một nhóm người cụ thể.",2695,1172,"A1.7, A1.11",51,7,Social Life,Nhận diện
+6,Theo chủ đề,band,noun,"ban nhạc; dải, băng",1313,1173,"A1.7, A1.11",39,1,Music & Performance,Nhận diện
+6,Theo chủ đề,artist,noun,"nghệ sĩ, họa sĩ",1868,1189,"A1.7, A1.11",3,4,Arts & Music,Nhận diện
+6,Theo chủ đề,sport,noun,"môn thể thao, thể thao",3256,1291,"A1.7, A1.11",53,13,Sports,Cốt lõi
+6,Theo chủ đề,excited,adjective,"hào hứng, phấn khích",1316,6352,"A1.7, A1.11",22,2,Feelings & States,Nhận diện
+6,Theo chủ đề,programme,noun,"chương trình (sự kiện, truyền hình, kế hoạch)",5528,1436,"A1.7, A1.11",37,7,Media & Journalism,Nhận diện
+6,Theo chủ đề,modern,adjective,hiện đại,2188,1444,"A1.7, A1.11",3,16,Arts & Music,Nhận diện
+6,Theo chủ đề,positive,adjective,"tích cực, lạc quan, dương tính",2051,1467,"A1.7, A1.11",22,7,Feelings & States,Nhận diện
+6,Theo chủ đề,football,noun,bóng đá (Mỹ: bóng bầu dục),1844,1474,"A1.7, A1.11",53,7,Sports,Nhận diện
+6,Theo chủ đề,pool,noun,"hồ bơi, vũng nước",1716,1554,"A1.7, A1.11",51,21,Social Life,Nhận diện
+6,Theo chủ đề,television,noun,"tivi, truyền hình",2090,1615,"A1.7, A1.11",3,23,Arts & Music,Nhận diện
+6,Theo chủ đề,prefer,verb,thích hơn,1641,4351,"A1.7, A1.11",11,21,Daily Routines,Nhận diện
+6,Theo chủ đề,draw,verb,vẽ,1687,3350,"A1.7, A1.11",58,3,Visual Arts,Nhận diện
+6,Theo chủ đề,museum,noun,viện bảo tàng,2858,1744,"A1.7, A1.11",58,4,Visual Arts,Nhận diện
+6,Theo chủ đề,paint,verb,"sơn, vẽ",1799,3445,"A1.7, A1.11",58,5,Visual Arts,Nhận diện
+6,Theo chủ đề,painting,noun,"bức tranh, sự vẽ",1905,3480,"A1.7, A1.11",58,6,Visual Arts,Nhận diện
+6,Theo chủ đề,guitar,noun,đàn ghi-ta,2744,2175,"A1.7, A1.11",39,4,Music & Performance,Nhận diện
+6,Theo chủ đề,piano,noun,đàn piano,2196,3763,"A1.7, A1.11",39,6,Music & Performance,Nhận diện
+6,Theo chủ đề,swim,verb,bơi,2225,6845,"A1.7, A1.11",53,15,Sports,Nhận diện
+6,Theo chủ đề,theatre,noun,"nhà hát, sân khấu",3566,2362,"A1.7, A1.11",39,11,Music & Performance,Nhận diện
+6,Theo chủ đề,festival,noun,lễ hội,3315,2492,"A1.7, A1.11",3,9,Arts & Music,Nhận diện
+6,Theo chủ đề,actor,noun,diễn viên (nam),2499,4288,"A1.7, A1.11",3,1,Arts & Music,Nhận diện
+6,Theo chủ đề,newspaper,noun,báo (tờ báo in),2500,2896,"A1.7, A1.11",37,6,Media & Journalism,Nhận diện
+6,Theo chủ đề,bored,adjective,"chán nản, buồn chán",2535,9929,"A1.7, A1.11",22,1,Feelings & States,Nhận diện
+6,Theo chủ đề,swimming,noun,môn bơi lội,2805,3628,"A1.7, A1.11",53,16,Sports,Nhận diện
+6,Theo chủ đề,concert,noun,buổi hòa nhạc,2938,3307,"A1.7, A1.11",39,2,Music & Performance,Nhận diện
+6,Theo chủ đề,singer,noun,ca sĩ,2940,5399,"A1.7, A1.11",39,9,Music & Performance,Nhận diện
+6,Theo chủ đề,tennis,noun,môn quần vợt,4272,2960,"A1.7, A1.11",53,17,Sports,Nhận diện
+6,Mở rộng,actress,noun,nữ diễn viên,3413,8008,"A1.7, A1.11",3,2,Arts & Music,Tự chọn
+6,Mở rộng,photograph,noun,"bức ảnh, tấm hình",3528,5732,"A1.7, A1.11",58,7,Visual Arts,Tự chọn
+6,Mở rộng,cinema,noun,rạp chiếu phim,4028,3953,"A1.7, A1.11",3,6,Arts & Music,Tự chọn
+6,Mở rộng,hobby,noun,sở thích,5980,7152,"A1.7, A1.11",51,14,Social Life,Tự chọn
+7,Ưu tiên,all,"determiner, pronoun","tất cả, toàn bộ; tất cả mọi người/vật",37,25,"A1.9, A1.11",47,1,Quantifiers & Determiners,Nhận diện
+7,Ưu tiên,more,"adverb, determiner, pronoun","Hơn, nhiều hơn (dùng để so sánh hoặc chỉ mức độ tăng).; Nhiều hơn (dùng trước danh từ số nhiều hoặc danh từ không đếm được).; Nhiều hơn (thay thế cho danh từ đã được nhắc đến hoặc ngụ ý).",111,28,"A1.9, A1.11",47,9,Quantifiers & Determiners,Nhận diện
+7,Ưu tiên,one,"determiner, pronoun",một (số lượng); một người/vật (thay thế cho danh từ đã nhắc đến),57,45,"A1.9, A1.11",47,12,Quantifiers & Determiners,Cốt lõi
+7,Ưu tiên,any,"determiner, pronoun","bất kỳ, bất cứ; bất kỳ cái nào, bất cứ ai/cái gì",132,62,"A1.9, A1.11",47,3,Quantifiers & Determiners,Nhận diện
+7,Ưu tiên,would,modal verb,"sẽ (dùng trong câu điều kiện, quá khứ của will, lời mời lịch sự)",86,86,"A1.9, A1.11",38,11,Modals & Auxiliaries,Nhận diện
+7,Ưu tiên,price,noun,"giá, giá cả",1179,101,"A1.9, A1.11",50,9,Shopping & Money,Cốt lõi
+7,Ưu tiên,little,pronoun,"một ít, một chút (dùng với danh từ không đếm được)",121,398,"A1.9, A1.11",17,16,Emotions,Nhận diện
+7,Ưu tiên,little,determiner,Một lượng nhỏ (dùng với danh từ không đếm được).,121,398,"A1.9, A1.11",47,6,Quantifiers & Determiners,Nhận diện
+7,Ưu tiên,most,"adverb, pronoun, determiner","nhất (dùng để tạo so sánh hơn nhất); phần lớn, đa số; hầu hết, đa số",279,127,"A1.9, A1.11",47,10,Quantifiers & Determiners,Nhận diện
+7,Ưu tiên,buy,verb,mua,511,130,"A1.9, A1.11",50,2,Shopping & Money,Cốt lõi
+7,Ưu tiên,much,"adverb, pronoun, determiner","rất nhiều, nhiều (dùng để bổ nghĩa cho động từ, tính từ hoặc trạng từ); nhiều (một lượng lớn của cái gì đó không đếm được); nhiều (dùng với danh từ không đếm được)",135,279,"A1.9, A1.11",47,11,Quantifiers & Determiners,Cốt lõi
+7,Ưu tiên,add,verb,"thêm vào, cộng",1748,141,"A1.9, A1.11",24,1,Food & Meals,Nhận diện
+7,Ưu tiên,order,"noun, verb","trật tự, thứ tự; đặt hàng, ra lệnh",541,173,"A1.9, A1.11",15,8,Drinks & Dining Out,Cốt lõi
+7,Ưu tiên,many,"determiner, pronoun",nhiều (dùng với danh từ đếm được số nhiều); nhiều người/vật (thay thế cho danh từ đếm được số nhiều),257,184,"A1.9, A1.11",47,8,Quantifiers & Determiners,Nhận diện
+7,Ưu tiên,money,noun,tiền bạc,186,391,"A1.9, A1.11",23,6,Finance,Cốt lõi
+7,Ưu tiên,lot,"adverb, pronoun, determiner",nhiều (thường đi sau động từ); nhiều (thay thế cho danh từ đã nhắc đến); nhiều (trong cụm 'a lot of'),201,748,"A1.9, A1.11",47,7,Quantifiers & Determiners,Nhận diện
+7,Ưu tiên,enough,"determiner, pronoun, adverb","đủ (số lượng, đứng trước danh từ); đủ (đại từ, thay thế cho một lượng đủ); đủ (để làm gì đó, thường đứng sau tính từ/trạng từ)",222,963,"A1.9, A1.11",36,2,Large Numbers & Units,Nhận diện
+7,Ưu tiên,another,"determiner, pronoun","một cái khác, một người khác (dùng trước danh từ số ít); một cái khác, một người khác (thay thế cho danh từ)",234,384,"A1.9, A1.11",47,2,Quantifiers & Determiners,Nhận diện
+7,Ưu tiên,both,"determiner, pronoun","cả hai; cả hai, cả đôi",286,300,"A1.9, A1.11",47,4,Quantifiers & Determiners,Nhận diện
+7,Ưu tiên,water,noun,nước,378,334,"A1.9, A1.11",15,11,Drinks & Dining Out,Cốt lõi
+7,Ưu tiên,few,"determiner, pronoun","một vài, một số ít (chỉ số lượng nhỏ); một số ít người/vật (được nhắc đến trước đó)",339,575,"A1.9, A1.11",47,5,Quantifiers & Determiners,Nhận diện
+7,Ưu tiên,pay,verb,"trả tiền, thanh toán",388,599,"A1.9, A1.11",50,7,Shopping & Money,Cốt lõi
+7,Ưu tiên,food,noun,"thức ăn, đồ ăn",533,418,"A1.9, A1.11",19,7,Everyday Concepts,Cốt lõi
+7,Ưu tiên,half,"noun, pronoun, determiner","một nửa, bán phần; một nửa (khi dùng như đại từ)",502,928,"A1.9, A1.11",36,5,Large Numbers & Units,Nhận diện
+7,Ưu tiên,million,number,triệu,646,664,"A1.9, A1.11",36,10,Large Numbers & Units,Nhận diện
+7,Ưu tiên,bill,noun,hóa đơn,835,813,"A1.9, A1.11",23,1,Finance,Nhận diện
+7,Ưu tiên,bank,noun,"ngân hàng; bờ (sông, hồ)",917,875,"A1.9, A1.11",50,1,Shopping & Money,Nhận diện
+7,Theo chủ đề,shopping,noun,việc mua sắm,2162,360,"A1.9, A1.11",50,11,Shopping & Money,Nhận diện
+7,Theo chủ đề,drink,"noun, verb","đồ uống, thức uống",398,2724,"A1.9, A1.11",15,4,Drinks & Dining Out,Cốt lõi
+7,Theo chủ đề,cut,verb,"cắt, xén, thái",464,1324,"A1.9, A1.11",24,12,Food & Meals,Nhận diện
+7,Theo chủ đề,market,noun,"chợ, thị trường",1502,470,"A1.9, A1.11",50,6,Shopping & Money,Nhận diện
+7,Theo chủ đề,cost,"noun, verb","chi phí, giá cả; tốn tiền, có giá là",1298,489,"A1.9, A1.11",50,4,Shopping & Money,Nhận diện
+7,Theo chủ đề,coffee,noun,cà phê (đồ uống),666,1942,"A1.9, A1.11",15,3,Drinks & Dining Out,Cốt lõi
+7,Theo chủ đề,piece,noun,"Mảnh, miếng, phần",697,1852,"A1.9, A1.11",36,13,Large Numbers & Units,Nhận diện
+7,Theo chủ đề,green,noun,màu xanh lá cây; rau xanh,1023,733,"A1.9, A1.11",24,18,Food & Meals,Nhận diện
+7,Theo chủ đề,cheap,adjective,"rẻ, giá thấp",1978,827,"A1.9, A1.11",50,3,Shopping & Money,Nhận diện
+7,Theo chủ đề,spend,verb,"tiêu (tiền), dành (thời gian)",830,2919,"A1.9, A1.11",50,12,Shopping & Money,Nhận diện
+7,Theo chủ đề,fish,noun,cá (động vật sống dưới nước),888,1563,"A1.9, A1.11",40,7,Nature & Wildlife,Nhận diện
+7,Theo chủ đề,tea,noun,"trà, chè",928,2862,"A1.9, A1.11",15,10,Drinks & Dining Out,Nhận diện
+7,Theo chủ đề,ice,noun,"băng, nước đá (nước ở thể rắn)",951,1960,"A1.9, A1.11",24,19,Food & Meals,Nhận diện
+7,Theo chủ đề,wine,noun,rượu vang,1050,1399,"A1.9, A1.11",15,12,Drinks & Dining Out,Nhận diện
+7,Theo chủ đề,hundred,number,một trăm,1061,3926,"A1.9, A1.11",36,6,Large Numbers & Units,Nhận diện
+7,Theo chủ đề,beer,noun,bia,1080,3624,"A1.9, A1.11",15,1,Drinks & Dining Out,Nhận diện
+7,Theo chủ đề,menu,noun,thực đơn,4328,1081,"A1.9, A1.11",15,6,Drinks & Dining Out,Nhận diện
+7,Theo chủ đề,thousand,number,"nghìn, ngàn (số 1000)",1093,4040,"A1.9, A1.11",36,17,Large Numbers & Units,Nhận diện
+7,Theo chủ đề,chicken,noun,gà (con vật hoặc thịt),1224,3605,"A1.9, A1.11",24,7,Food & Meals,Nhận diện
+7,Theo chủ đề,cook,verb,"nấu ăn, chế biến thức ăn",1391,3139,"A1.9, A1.11",24,9,Food & Meals,Nhận diện
+7,Theo chủ đề,restaurant,noun,nhà hàng,1433,1704,"A1.9, A1.11",15,9,Drinks & Dining Out,Nhận diện
+7,Theo chủ đề,milk,noun,sữa,1473,3567,"A1.9, A1.11",15,7,Drinks & Dining Out,Nhận diện
+7,Theo chủ đề,cake,noun,bánh ngọt,1494,4242,"A1.9, A1.11",24,5,Food & Meals,Nhận diện
+7,Theo chủ đề,meat,noun,thịt,1503,4041,"A1.9, A1.11",24,23,Food & Meals,Nhận diện
+7,Theo chủ đề,apple,noun,quả táo,2628,1643,"A1.9, A1.11",25,1,Fruits & Vegetables,Nhận diện
+7,Theo chủ đề,cream,noun,kem (chất lỏng béo từ sữa); kem (mỹ phẩm),1651,2990,"A1.9, A1.11",24,11,Food & Meals,Nhận diện
+7,Theo chủ đề,sugar,noun,đường,1804,3383,"A1.9, A1.11",24,29,Food & Meals,Nhận diện
+7,Theo chủ đề,cheese,noun,phô mai,1857,4213,"A1.9, A1.11",24,6,Food & Meals,Nhận diện
+7,Theo chủ đề,expensive,adjective,"đắt tiền, tốn kém",1873,4004,"A1.9, A1.11",50,5,Shopping & Money,Nhận diện
+7,Theo chủ đề,bread,noun,bánh mì,1882,4920,"A1.9, A1.11",24,2,Food & Meals,Nhận diện
+7,Theo chủ đề,delicious,adjective,"ngon, thơm ngon",2018,7625,"A1.9, A1.11",24,13,Food & Meals,Nhận diện
+7,Theo chủ đề,meal,noun,bữa ăn,2065,5091,"A1.9, A1.11",24,22,Food & Meals,Nhận diện
+7,Theo chủ đề,chocolate,noun,sô cô la,2107,3267,"A1.9, A1.11",24,8,Food & Meals,Nhận diện
+7,Theo chủ đề,soup,noun,"súp, canh",2125,5944,"A1.9, A1.11",24,28,Food & Meals,Nhận diện
+7,Theo chủ đề,orange,noun,quả cam,2954,2164,"A1.9, A1.11",25,6,Fruits & Vegetables,Nhận diện
+7,Theo chủ đề,cooking,noun,"việc nấu ăn, sự nấu nướng",2198,3219,"A1.9, A1.11",24,10,Food & Meals,Nhận diện
+7,Theo chủ đề,dollar,noun,đô la (đơn vị tiền tệ),2850,2282,"A1.9, A1.11",23,4,Finance,Nhận diện
+7,Theo chủ đề,egg,noun,quả trứng,2323,5154,"A1.9, A1.11",24,17,Food & Meals,Nhận diện
+7,Theo chủ đề,rice,noun,"gạo, cơm",2371,3534,"A1.9, A1.11",24,24,Food & Meals,Nhận diện
+7,Theo chủ đề,juice,noun,"nước ép (trái cây, rau củ)",2427,5751,"A1.9, A1.11",15,5,Drinks & Dining Out,Nhận diện
+7,Theo chủ đề,fruit,noun,"trái cây, hoa quả",2436,3342,"A1.9, A1.11",25,4,Fruits & Vegetables,Nhận diện
+7,Theo chủ đề,cent,noun,"xu, đồng xu (đơn vị tiền tệ)",6011,2572,"A1.9, A1.11",23,3,Finance,Nhận diện
+7,Theo chủ đề,salt,noun,muối,2641,3047,"A1.9, A1.11",24,26,Food & Meals,Nhận diện
+7,Theo chủ đề,dish,noun,món ăn; đĩa,2796,3469,"A1.9, A1.11",24,15,Food & Meals,Nhận diện
+7,Theo chủ đề,sandwich,noun,Bánh mì kẹp (thức ăn gồm hai lát bánh mì với nhân ở giữa).,2871,8563,"A1.9, A1.11",24,27,Food & Meals,Nhận diện
+7,Mở rộng,butter,noun,bơ (thực phẩm làm từ sữa),3015,6299,"A1.9, A1.11",24,4,Food & Meals,Tự chọn
+7,Mở rộng,euro,noun,đồng euro (tiền tệ của Liên minh châu Âu),11290,3026,"A1.9, A1.11",23,5,Finance,Tự chọn
+7,Mở rộng,mile,noun,"dặm (đơn vị đo chiều dài, khoảng 1.6 km)",3105,3417,"A1.9, A1.11",36,9,Large Numbers & Units,Tự chọn
+7,Mở rộng,salad,noun,"món rau trộn, sa lát",3354,6737,"A1.9, A1.11",24,25,Food & Meals,Tự chọn
+7,Mở rộng,fifty,number,năm mươi,3530,7218,"A1.9, A1.11",36,3,Large Numbers & Units,Tự chọn
+7,Mở rộng,thirty,number,ba mươi,3586,5423,"A1.9, A1.11",36,16,Large Numbers & Units,Tự chọn
+7,Mở rộng,pound,noun,pao (đơn vị cân nặng hoặc tiền tệ Anh),4024,4910,"A1.9, A1.11",50,8,Shopping & Money,Tự chọn
+7,Mở rộng,waiter,noun,người phục vụ (nam) trong nhà hàng,4068,,"A1.9, A1.11",50,14,Shopping & Money,Tự chọn
+7,Mở rộng,cafe,noun,Quán cà phê,5096,4255,"A1.9, A1.11",15,2,Drinks & Dining Out,Tự chọn
+7,Mở rộng,potato,noun,khoai tây,4374,8549,"A1.9, A1.11",25,8,Fruits & Vegetables,Tự chọn
+7,Mở rộng,banana,noun,quả chuối,4732,9397,"A1.9, A1.11",25,2,Fruits & Vegetables,Tự chọn
+7,Mở rộng,pepper,noun,hạt tiêu; ớt chuông,4797,6300,"A1.9, A1.11",25,7,Fruits & Vegetables,Tự chọn
+7,Mở rộng,forty,number,Bốn mươi (số 40).,5513,7703,"A1.9, A1.11",36,4,Large Numbers & Units,Tự chọn
+7,Mở rộng,tomato,noun,cà chua,6652,9324,"A1.9, A1.11",25,9,Fruits & Vegetables,Tự chọn
+7,Mở rộng,supermarket,noun,Siêu thị.,7146,,"A1.9, A1.11",50,13,Shopping & Money,Tự chọn
+7,Mở rộng,vegetable,noun,rau củ,7532,7658,"A1.9, A1.11",25,10,Fruits & Vegetables,Tự chọn
+7,Mở rộng,onion,noun,củ hành tây,7743,8560,"A1.9, A1.11",25,5,Fruits & Vegetables,Tự chọn
+7,Mở rộng,sixty,number,số sáu mươi,8502,,"A1.9, A1.11",36,15,Large Numbers & Units,Tự chọn
+7,Mở rộng,carrot,noun,củ cà rốt,8557,,"A1.9, A1.11",25,3,Fruits & Vegetables,Tự chọn
+7,Mở rộng,eighty,number,số tám mươi,11699,,"A1.9, A1.11",36,1,Large Numbers & Units,Tự chọn
+7,Mở rộng,seventy,number,Bảy mươi (số),13000,,"A1.9, A1.11",36,14,Large Numbers & Units,Tự chọn
+7,Mở rộng,ninety,number,chín mươi (số),13012,,"A1.9, A1.11",36,11,Large Numbers & Units,Tự chọn
+7,Mở rộng,metre,noun,mét (đơn vị đo chiều dài),18526,,"A1.9, A1.11",36,8,Large Numbers & Units,Tự chọn
+7,Mở rộng,kilometre,noun,kilômét,30757,,"A1.9, A1.11",36,7,Large Numbers & Units,Tự chọn
+7,Mở rộng,ice cream,noun,"kem (món tráng miệng đông lạnh làm từ sữa, đường)",,,"A1.9, A1.11",24,20,Food & Meals,Tự chọn
+8,Ưu tiên,page,noun,"trang (sách, giấy)",1860,38,"A1.9, A1.11",34,9,Language & Study Tools,Nhận diện
+8,Ưu tiên,use,verb,"dùng, sử dụng",310,61,"A1.9, A1.11",11,24,Daily Routines,Nhận diện
+8,Ưu tiên,business,noun,"kinh doanh, công việc, doanh nghiệp",353,71,"A1.9, A1.11",23,2,Finance,Nhận diện
+8,Ưu tiên,online,"adjective, adverb","trực tuyến, trên mạng",2728,80,"A1.9, A1.11",8,4,Computing & Internet,Nhận diện
+8,Ưu tiên,product,noun,sản phẩm,3172,135,"A1.9, A1.11",46,9,Professions,Nhận diện
+8,Ưu tiên,post,"noun, verb","bài đăng (trên mạng), cột, bưu điện; đăng tải, gửi (thư)",1803,137,"A1.9, A1.11",34,14,Language & Study Tools,Nhận diện
+8,Ưu tiên,life,noun,"cuộc sống, sự sống",146,200,"A1.9, A1.11",11,16,Daily Routines,Nhận diện
+8,Ưu tiên,must,modal verb,"phải, cần phải",156,218,"A1.9, A1.11",38,8,Modals & Auxiliaries,Nhận diện
+8,Ưu tiên,company,noun,sự bầu bạn; công ty,590,178,"A1.9, A1.11",51,6,Social Life,Nhận diện
+8,Ưu tiên,university,noun,trường đại học,1928,193,"A1.9, A1.11",48,19,School & Learning,Nhận diện
+8,Ưu tiên,course,noun,khóa học; lộ trình; món ăn (trong bữa ăn),218,428,"A1.9, A1.11",48,4,School & Learning,Cốt lõi
+8,Ưu tiên,type,noun,"loại, kiểu",1162,235,"A1.9, A1.11",34,21,Language & Study Tools,Nhận diện
+8,Ưu tiên,office,noun,"văn phòng, cơ quan",494,241,"A1.9, A1.11",60,9,Work & Career,Cốt lõi
+8,Ưu tiên,internet,noun,mạng internet,2347,248,"A1.9, A1.11",8,3,Computing & Internet,Nhận diện
+8,Ưu tiên,subject,noun,"Chủ đề, môn học, đối tượng.",1884,259,"A1.9, A1.11",1,15,Academic Skills,Nhận diện
+8,Ưu tiên,job,noun,"công việc, nghề nghiệp",269,429,"A1.9, A1.11",60,8,Work & Career,Cốt lõi
+8,Ưu tiên,website,noun,trang web,5356,275,"A1.9, A1.11",8,5,Computing & Internet,Nhận diện
+8,Ưu tiên,project,noun,"dự án, đề án",1541,288,"A1.9, A1.11",60,11,Work & Career,Nhận diện
+8,Ưu tiên,section,noun,"phần, mục, đoạn",2414,293,"A1.9, A1.11",1,12,Academic Skills,Nhận diện
+8,Ưu tiên,history,noun,lịch sử,802,335,"A1.9, A1.11",1,4,Academic Skills,Nhận diện
+8,Ưu tiên,problem,noun,"vấn đề, rắc rối",338,553,"A1.9, A1.11",1,7,Academic Skills,Nhận diện
+8,Ưu tiên,change,"noun, verb","sự thay đổi, tiền lẻ; thay đổi, đổi",393,347,"A1.9, A1.11",60,2,Work & Career,Nhận diện
+8,Ưu tiên,class,noun,"lớp học, tầng lớp, loại",743,388,"A1.9, A1.11",48,1,School & Learning,Cốt lõi
+8,Ưu tiên,point,noun,"điểm, ý chính",416,438,"A1.9, A1.11",34,13,Language & Study Tools,Nhận diện
+8,Ưu tiên,learn,verb,"học, học hỏi",691,424,"A1.9, A1.11",48,8,School & Learning,Cốt lõi
+8,Ưu tiên,important,adjective,quan trọng,438,573,"A1.9, A1.11",31,18,Health,Nhận diện
+8,Ưu tiên,team,noun,"đội, nhóm",516,449,"A1.9, A1.11",46,14,Professions,Nhận diện
+8,Ưu tiên,test,"noun, verb","bài kiểm tra, cuộc thử nghiệm; kiểm tra, thử nghiệm",850,502,"A1.9, A1.11",1,16,Academic Skills,Nhận diện
+8,Ưu tiên,become,verb,"trở thành, trở nên",530,652,"A1.9, A1.11",46,2,Professions,Nhận diện
+8,Ưu tiên,sell,verb,bán,761,564,"A1.9, A1.11",46,11,Professions,Nhận diện
+8,Ưu tiên,key,adjective,"chủ chốt, quan trọng",883,569,"A1.9, A1.11",18,6,Evaluative Adjectives,Nhận diện
+8,Ưu tiên,meeting,noun,cuộc họp,633,650,"A1.9, A1.11",46,6,Professions,Nhận diện
+8,Ưu tiên,camera,noun,"máy ảnh, máy quay phim",960,900,"A1.9, A1.11",54,1,Technology,Nhận diện
+8,Theo chủ đề,computer,noun,máy tính,1099,312,"A1.9, A1.11",8,1,Computing & Internet,Nhận diện
+8,Theo chủ đề,anyone,pronoun,"bất cứ ai, ai đó",344,1084,"A1.9, A1.11",46,1,Professions,Nhận diện
+8,Theo chủ đề,text,noun,"văn bản, tin nhắn",2253,349,"A1.9, A1.11",34,18,Language & Study Tools,Nhận diện
+8,Theo chủ đề,title,noun,tiêu đề; chức danh; danh hiệu,2827,378,"A1.9, A1.11",34,19,Language & Study Tools,Nhận diện
+8,Theo chủ đề,description,noun,"sự mô tả, bản mô tả",4058,379,"A1.9, A1.11",46,5,Professions,Nhận diện
+8,Theo chủ đề,college,noun,"trường cao đẳng, đại học (một phần của đại học)",1002,409,"A1.9, A1.11",48,3,School & Learning,Nhận diện
+8,Theo chủ đề,quite,adverb,"khá, tương đối; hoàn toàn",428,1391,"A1.9, A1.11",28,11,Grammar Adverbs,Nhận diện
+8,Theo chủ đề,science,noun,khoa học (ngành nghiên cứu có hệ thống),1546,440,"A1.9, A1.11",1,11,Academic Skills,Nhận diện
+8,Theo chủ đề,library,noun,Thư viện.,2611,471,"A1.9, A1.11",48,10,School & Learning,Nhận diện
+8,Theo chủ đề,reason,noun,"lý do, nguyên nhân",484,1246,"A1.9, A1.11",34,15,Language & Study Tools,Nhận diện
+8,Theo chủ đề,topic,noun,"chủ đề, đề tài",6194,524,"A1.9, A1.11",34,20,Language & Study Tools,Nhận diện
+8,Theo chủ đề,example,noun,"ví dụ, gương mẫu",1543,583,"A1.9, A1.11",1,2,Academic Skills,Nhận diện
+8,Theo chủ đề,result,noun,kết quả,2246,611,"A1.9, A1.11",1,10,Academic Skills,Nhận diện
+8,Theo chủ đề,explain,verb,"giải thích, trình bày",695,3082,"A1.9, A1.11",35,4,Language Skills,Nhận diện
+8,Theo chủ đề,busy,adjective,bận rộn,748,4087,"A1.9, A1.11",18,2,Evaluative Adjectives,Nhận diện
+8,Theo chủ đề,mistake,noun,lỗi; sai lầm,750,5805,"A1.9, A1.11",1,5,Academic Skills,Nhận diện
+8,Theo chủ đề,statement,noun,"lời tuyên bố, lời phát biểu; bản kê khai",2013,795,"A1.9, A1.11",46,12,Professions,Nhận diện
+8,Theo chủ đề,reading,noun,"việc đọc, bài đọc",1291,839,"A1.9, A1.11",1,8,Academic Skills,Nhận diện
+8,Theo chủ đề,practice,noun,"sự luyện tập, thói quen, thực hành",1476,956,"A1.9, A1.11",1,6,Academic Skills,Nhận diện
+8,Theo chủ đề,writing,noun,"việc viết, bài viết",1255,968,"A1.9, A1.11",35,8,Language Skills,Nhận diện
+8,Theo chủ đề,machine,noun,"máy móc, cỗ máy",997,1153,"A1.9, A1.11",54,2,Technology,Nhận diện
+8,Theo chủ đề,teacher,noun,"giáo viên, thầy giáo, cô giáo",1015,1712,"A1.9, A1.11",48,18,School & Learning,Cốt lõi
+8,Theo chủ đề,teach,verb,"dạy, giảng dạy",1020,3806,"A1.9, A1.11",48,17,School & Learning,Nhận diện
+8,Theo chủ đề,build,verb,"xây dựng, tạo ra",1264,1048,"A1.9, A1.11",11,4,Daily Routines,Nhận diện
+8,Theo chủ đề,slow,adjective,chậm,1054,2901,"A1.9, A1.11",54,4,Technology,Nhận diện
+8,Theo chủ đề,partner,noun,"đối tác, bạn đời, cộng sự",1086,1557,"A1.9, A1.11",46,7,Professions,Nhận diện
+8,Theo chủ đề,career,noun,"sự nghiệp, nghề nghiệp",1482,1125,"A1.9, A1.11",60,1,Work & Career,Nhận diện
+8,Theo chủ đề,decide,verb,quyết định,1152,3568,"A1.9, A1.11",60,4,Work & Career,Nhận diện
+8,Theo chủ đề,improve,verb,"cải thiện, làm cho tốt hơn",4911,1326,"A1.9, A1.11",48,7,School & Learning,Nhận diện
+8,Theo chủ đề,driver,noun,"người lái xe, tài xế",1356,1698,"A1.9, A1.11",60,5,Work & Career,Nhận diện
+8,Theo chủ đề,success,noun,"Sự thành công, kết quả tốt đẹp.",1812,1386,"A1.9, A1.11",46,13,Professions,Nhận diện
+8,Theo chủ đề,useful,adjective,"hữu ích, có ích",2708,1412,"A1.9, A1.11",54,5,Technology,Nhận diện
+8,Theo chủ đề,rule,noun,"quy tắc, luật lệ",1455,1419,"A1.9, A1.11",51,25,Social Life,Nhận diện
+8,Theo chủ đề,conversation,noun,"cuộc trò chuyện, cuộc đối thoại",1441,4932,"A1.9, A1.11",35,1,Language Skills,Nhận diện
+8,Theo chủ đề,discuss,verb,"thảo luận, bàn bạc",1586,1892,"A1.9, A1.11",35,3,Language Skills,Nhận diện
+8,Theo chủ đề,meaning,noun,"ý nghĩa, nghĩa",1613,2764,"A1.9, A1.11",34,8,Language & Study Tools,Nhận diện
+8,Theo chủ đề,prepare,verb,chuẩn bị; sửa soạn,1631,3552,"A1.9, A1.11",60,10,Work & Career,Nhận diện
+8,Theo chủ đề,reader,noun,người đọc,8937,1632,"A1.9, A1.11",60,12,Work & Career,Nhận diện
+8,Theo chủ đề,interview,"noun, verb",cuộc phỏng vấn,1727,2455,"A1.9, A1.11",60,7,Work & Career,Nhận diện
+8,Theo chủ đề,lesson,noun,bài học,1880,3952,"A1.9, A1.11",48,9,School & Learning,Nhận diện
+8,Theo chủ đề,dictionary,noun,từ điển,9848,1985,"A1.9, A1.11",1,1,Academic Skills,Nhận diện
+8,Theo chủ đề,chart,noun,"biểu đồ, đồ thị",6524,2299,"A1.9, A1.11",46,3,Professions,Nhận diện
+8,Theo chủ đề,sentence,noun,câu (ngữ pháp); bản án (pháp luật),2501,4717,"A1.9, A1.11",34,16,Language & Study Tools,Nhận diện
+8,Theo chủ đề,writer,noun,"nhà văn, người viết",2549,2718,"A1.9, A1.11",60,15,Work & Career,Nhận diện
+8,Mở rộng,homework,noun,bài tập về nhà,3046,6634,"A1.9, A1.11",48,6,School & Learning,Tự chọn
+8,Mở rộng,paragraph,noun,đoạn văn,12117,3095,"A1.9, A1.11",34,10,Language & Study Tools,Tự chọn
+8,Mở rộng,exam,noun,"kỳ thi, bài kiểm tra",3372,3919,"A1.9, A1.11",48,5,School & Learning,Tự chọn
+8,Mở rộng,worker,noun,"công nhân, người lao động",3449,4335,"A1.9, A1.11",60,14,Work & Career,Tự chọn
+8,Mở rộng,classroom,noun,"phòng học, lớp học",7223,3648,"A1.9, A1.11",48,2,School & Learning,Tự chọn
+8,Mở rộng,dancer,noun,"vũ công, người nhảy múa",3701,,"A1.9, A1.11",46,4,Professions,Tự chọn
+8,Mở rộng,scientist,noun,nhà khoa học,3731,6924,"A1.9, A1.11",46,10,Professions,Tự chọn
+8,Mở rộng,farmer,noun,nông dân,4093,5867,"A1.9, A1.11",60,6,Work & Career,Tự chọn
+8,Mở rộng,skill,noun,"kỹ năng, kỹ xảo",4318,4391,"A1.9, A1.11",1,13,Academic Skills,Tự chọn
+8,Mở rộng,geography,noun,địa lý,11690,5002,"A1.9, A1.11",1,3,Academic Skills,Tự chọn
+8,Mở rộng,phrase,noun,một nhóm từ có ý nghĩa nhưng không phải là một câu hoàn chỉnh,5426,5017,"A1.9, A1.11",34,12,Language & Study Tools,Tự chọn
+8,Mở rộng,dialogue,noun,"cuộc đối thoại, đoạn hội thoại",5549,5495,"A1.9, A1.11",34,3,Language & Study Tools,Tự chọn
+8,Mở rộng,practise,verb,"luyện tập, thực hành",9757,,"A1.9, A1.11",48,11,School & Learning,Tự chọn
+9,Ưu tiên,which,"determiner, pronoun","nào (dùng để hỏi hoặc chỉ định); cái nào, điều mà (dùng thay thế cho danh từ)",199,57,"A1.10, A1.12",29,16,Grammar Connectors,Nhận diện
+9,Ưu tiên,way,noun,"con đường, cách thức",112,203,"A1.10, A1.12",57,21,Travel & Movement,Cốt lõi
+9,Ưu tiên,into,preposition,"vào trong, thành",142,114,"A1.10, A1.12",10,6,Core Prepositions,Nhận diện
+9,Ưu tiên,wait,verb,"chờ đợi, đợi",159,2071,"A1.10, A1.12",2,22,Action Verbs,Cốt lõi
+9,Ưu tiên,stop,"verb, noun","dừng lại, ngừng; sự dừng lại, điểm dừng",160,1038,"A1.10, A1.12",57,13,Travel & Movement,Cốt lõi
+9,Ưu tiên,through,"adverb, preposition","xuyên qua, qua",216,166,"A1.10, A1.12",10,10,Core Prepositions,Nhận diện
+9,Ưu tiên,leave,verb,"rời đi, bỏ đi, để lại",184,1129,"A1.10, A1.12",2,10,Action Verbs,Cốt lõi
+9,Ưu tiên,ever,adverb,"đã từng, bao giờ (dùng trong câu hỏi hoặc phủ định)",191,799,"A1.10, A1.12",57,2,Travel & Movement,Nhận diện
+9,Ưu tiên,travel,"noun, verb","sự đi lại, chuyến đi; đi lại, du lịch",1548,220,"A1.10, A1.12",57,16,Travel & Movement,Cốt lõi
+9,Ưu tiên,car,noun,xe ô tô,249,244,"A1.10, A1.12",53,5,Sports,Cốt lõi
+9,Ưu tiên,return,"verb, noun","trở về, trả lại; sự trở về, sự hoàn lại",667,357,"A1.10, A1.12",57,11,Travel & Movement,Nhận diện
+9,Ưu tiên,park,verb,"đỗ xe, đậu xe",933,549,"A1.10, A1.12",53,9,Sports,Nhận diện
+9,Ưu tiên,road,noun,"con đường, đường bộ",684,590,"A1.10, A1.12",56,5,Transportation,Nhận diện
+9,Ưu tiên,drive,verb,"lái xe, điều khiển, xua đuổi",612,737,"A1.10, A1.12",53,6,Sports,Nhận diện
+9,Ưu tiên,land,noun,"đất đai, đất liền",701,773,"A1.10, A1.12",3,13,Arts & Music,Nhận diện
+9,Theo chủ đề,turn,noun,"lượt, sự rẽ",352,1007,"A1.10, A1.12",53,18,Sports,Cốt lõi
+9,Theo chủ đề,soon,adverb,"sớm, chẳng mấy chốc",360,1052,"A1.10, A1.12",16,14,Duration & Frequency,Nhận diện
+9,Theo chủ đề,late,"adjective, adverb","muộn, trễ",382,1231,"A1.13, A1.14",18,7,Evaluative Adjectives,Nhận diện
+9,Theo chủ đề,include,verb,"bao gồm, kể cả",4636,408,"A1.10, A1.12",57,6,Travel & Movement,Nhận diện
+9,Theo chủ đề,lose,verb,"mất, thua",557,3169,"A1.10, A1.12",57,8,Travel & Movement,Nhận diện
+9,Theo chủ đề,beach,noun,bãi biển,1378,757,"A1.10, A1.12",57,1,Travel & Movement,Nhận diện
+9,Theo chủ đề,ride,verb,"đi (xe đạp, ngựa, v.v.); cưỡi",768,2968,"A1.10, A1.12",53,12,Sports,Nhận diện
+9,Theo chủ đề,train,noun,"tàu hỏa, xe lửa",787,2505,"A1.10, A1.12",56,8,Transportation,Cốt lõi
+9,Theo chủ đề,boat,noun,"thuyền, tàu nhỏ",884,2360,"A1.10, A1.12",56,2,Transportation,Nhận diện
+9,Theo chủ đề,trip,noun,"chuyến đi, cuộc hành trình",918,1706,"A1.12, A1.14",57,17,Travel & Movement,Nhận diện
+9,Theo chủ đề,fly,verb,bay,964,2806,"A1.10, A1.12",49,5,Seasons & Natural World,Nhận diện
+9,Theo chủ đề,plane,noun,máy bay; mặt phẳng.,1064,4010,"A1.10, A1.12",56,4,Transportation,Nhận diện
+9,Theo chủ đề,bus,noun,xe buýt,1103,1982,"A1.10, A1.12",53,4,Sports,Cốt lõi
+9,Theo chủ đề,airport,noun,sân bay,1993,1187,"A1.10, A1.12",56,1,Transportation,Nhận diện
+9,Theo chủ đề,flight,noun,chuyến bay,1320,2061,"A1.10, A1.12",56,3,Transportation,Nhận diện
+9,Theo chủ đề,famous,adjective,nổi tiếng,1353,2717,"A1.10, A1.12",57,3,Travel & Movement,Nhận diện
+9,Theo chủ đề,traffic,noun,"giao thông, lưu lượng xe cộ",2130,1435,"A1.10, A1.12",57,15,Travel & Movement,Nhận diện
+9,Theo chủ đề,vacation,noun,"kỳ nghỉ, chuyến đi nghỉ mát",2184,1504,"A1.10, A1.12",57,18,Travel & Movement,Nhận diện
+9,Theo chủ đề,ticket,noun,"vé (giấy tờ cho phép vào cửa, đi lại)",1639,2771,"A1.10, A1.12",56,7,Transportation,Cốt lõi
+9,Theo chủ đề,journey,noun,"chuyến đi, cuộc hành trình",1836,3782,"A1.10, A1.12",57,7,Travel & Movement,Nhận diện
+9,Theo chủ đề,bike,noun,xe đạp,1919,3155,"A1.10, A1.12",53,3,Sports,Nhận diện
+9,Theo chủ đề,taxi,noun,"xe taxi, tắc xi",2211,7789,"A1.10, A1.12",56,6,Transportation,Nhận diện
+9,Theo chủ đề,arrive,verb,"đến, tới nơi",2293,5474,"A1.10, A1.12",45,3,Places & Directions,Cốt lõi
+9,Mở rộng,passport,noun,hộ chiếu,3506,6597,"A1.10, A1.12",57,9,Travel & Movement,Tự chọn
+9,Mở rộng,tourist,noun,khách du lịch,6726,4549,"A1.10, A1.12",57,14,Travel & Movement,Tự chọn
+9,Mở rộng,bicycle,noun,xe đạp,5633,7084,"A1.10, A1.12",53,2,Sports,Tự chọn
+10,Ưu tiên,let,verb,"cho phép, để cho",75,543,"A1.11, A1.13",7,8,Communication Basics,Nhận diện
+10,Ưu tiên,something,pronoun,"cái gì đó, một điều gì đó",108,589,"A1.11, A1.13",33,13,Indefinite Expressions,Nhận diện
+10,Ưu tiên,anything,pronoun,"bất cứ cái gì, bất cứ điều gì",143,1065,"A1.11, A1.13",33,1,Indefinite Expressions,Nhận diện
+10,Ưu tiên,nothing,pronoun,không có gì,147,1099,"A1.11, A1.13",33,10,Indefinite Expressions,Nhận diện
+10,Ưu tiên,message,noun,"tin nhắn, thông điệp",813,149,"A1.11, A1.13",35,6,Language Skills,Cốt lõi
+10,Ưu tiên,call,"noun, verb","cuộc gọi, tiếng kêu; gọi, kêu",161,374,"A1.11, A1.13",7,5,Communication Basics,Cốt lõi
+10,Ưu tiên,talk,verb,"Nói chuyện, trao đổi qua lại",164,816,"A1.11, A1.13",7,19,Communication Basics,Cốt lõi
+10,Ưu tiên,everything,pronoun,"mọi thứ, tất cả mọi vật",175,878,"A1.11, A1.13",33,6,Indefinite Expressions,Nhận diện
+10,Ưu tiên,someone,pronoun,"ai đó, một người nào đó",207,1062,"A1.11, A1.13",33,12,Indefinite Expressions,Cốt lõi
+10,Ưu tiên,send,verb,"gửi, phái đi",521,233,"A1.11, A1.13",7,15,Communication Basics,Cốt lõi
+10,Ưu tiên,hear,verb,nghe,236,1736,"A1.11, A1.13",31,16,Health,Cốt lõi
+10,Ưu tiên,check,verb,"kiểm tra, xem xét",410,272,"A1.11, A1.13",11,5,Daily Routines,Nhận diện
+10,Ưu tiên,later,adverb,"sau, lát nữa, sau này",363,944,"A1.12, A1.14",16,8,Duration & Frequency,Cốt lõi
+10,Ưu tiên,sound,"verb, noun","nghe có vẻ, phát ra âm thanh; âm thanh, tiếng động",601,803,"A1.11, A1.13",7,17,Communication Basics,Nhận diện
+10,Ưu tiên,share,verb,"chia sẻ, dùng chung",959,660,"A1.11, A1.13",7,16,Communication Basics,Nhận diện
+10,Theo chủ đề,everyone,pronoun,"mọi người, tất cả mọi người",321,1263,"A1.11, A1.13",33,5,Indefinite Expressions,Nhận diện
+10,Theo chủ đề,everybody,pronoun,mọi người,391,4657,"A1.11, A1.13",33,4,Indefinite Expressions,Nhận diện
+10,Theo chủ đề,somebody,pronoun,"ai đó, một người nào đó",420,5704,"A1.11, A1.13",33,11,Indefinite Expressions,Nhận diện
+10,Theo chủ đề,nobody,pronoun,"không một ai, không ai cả",457,4691,"A1.11, A1.13",33,9,Indefinite Expressions,Nhận diện
+10,Theo chủ đề,difference,noun,sự khác biệt,1063,1845,"A1.11, A1.13",7,6,Communication Basics,Nhận diện
+10,Theo chủ đề,opinion,noun,ý kiến; quan điểm,1632,1471,"A1.11, A1.13",7,11,Communication Basics,Nhận diện
+10,Mở rộng,no one,pronoun,"không ai, không một ai",,,"A1.11, A1.13",33,8,Indefinite Expressions,Tự chọn
+11,Ưu tiên,first,"determiner, adverb","đầu tiên, thứ nhất; trước tiên, đầu tiên",141,83,"A1.12, A1.14",55,5,Time Expressions,Nhận diện
+11,Ưu tiên,remember,verb,"nhớ, ghi nhớ",237,979,"A1.12, A1.14",2,14,Action Verbs,Cốt lõi
+11,Ưu tiên,once,adverb,một lần; đã từng,288,705,"A1.12, A1.14",55,8,Time Expressions,Cốt lõi
+11,Ưu tiên,end,"noun, verb","sự kết thúc, phần cuối; kết thúc, chấm dứt",331,317,"A1.12, A1.14",55,4,Time Expressions,Cốt lõi
+11,Ưu tiên,ago,adverb,trước đây,342,808,"A1.12, A1.14",16,1,Duration & Frequency,Cốt lõi
+11,Ưu tiên,until,"conjunction, preposition",cho đến khi (liên từ); cho đến (giới từ),348,694,"A1.12, A1.14",55,12,Time Expressions,Nhận diện
+11,Ưu tiên,story,noun,câu chuyện,441,563,"A1.12, A1.14",34,17,Language & Study Tools,Cốt lõi
+11,Ưu tiên,past,preposition,"qua, ngang qua",596,758,"A1.12, A1.14",14,10,Direction & Position Words,Nhận diện
+11,Ưu tiên,past,"adjective, noun","đã qua, đã trôi qua; quá khứ",596,758,"A1.12, A1.14",55,9,Time Expressions,Nhận diện
+11,Theo chủ đề,forget,verb,quên,390,3063,"A1.12, A1.14",2,7,Action Verbs,Nhận diện
+11,Theo chủ đề,happen,verb,"xảy ra, xảy đến",395,2877,"A1.12, A1.14",11,12,Daily Routines,Cốt lõi
+11,Theo chủ đề,born,verb,được sinh ra,776,1576,"A1.12, A1.14",55,3,Time Expressions,Nhận diện
+11,Theo chủ đề,beginning,noun,"sự bắt đầu, khởi điểm",1058,1674,"A1.12, A1.14",55,2,Time Expressions,Nhận diện
+11,Theo chủ đề,twice,adverb,"hai lần, gấp đôi",1238,3691,"A1.12, A1.14",55,11,Time Expressions,Nhận diện
+12,Ưu tiên,will,modal verb,sẽ (diễn tả tương lai hoặc ý định),64,32,"A1.13, A1.14",38,10,Modals & Auxiliaries,Nhận diện
+12,Ưu tiên,date,noun,ngày tháng,671,102,"A1.13, A1.14",5,3,Calendar & Dates,Nhận diện
+12,Ưu tiên,next,"adverb, adjective","sau đó, tiếp theo; kế tiếp, tiếp theo",246,121,"A1.13, A1.14",55,7,Time Expressions,Cốt lõi
+12,Ưu tiên,high,adjective,"Cao (về độ cao, mức độ)",499,164,"A1.13, A1.14",49,6,Seasons & Natural World,Nhận diện
+12,Ưu tiên,stay,verb,"ở lại, lưu lại",219,1001,"A1.13, A1.14",51,26,Social Life,Nhận diện
+12,Ưu tiên,together,adverb,"cùng nhau, chung với nhau",267,849,"A1.13, A1.14",28,16,Grammar Adverbs,Cốt lõi
+12,Ưu tiên,idea,noun,"Ý tưởng, ý kiến",293,1234,"A1.13, A1.14",17,13,Emotions,Nhận diện
+12,Ưu tiên,visit,"noun, verb","chuyến thăm, sự thăm viếng; thăm, ghé thăm",979,399,"A1.13, A1.14",57,19,Travel & Movement,Nhận diện
+12,Ưu tiên,party,noun,"bữa tiệc, đảng phái, bên (trong hợp đồng)",433,538,"A1.13, A1.14",51,20,Social Life,Cốt lõi
+12,Ưu tiên,fire,noun,"lửa, đám cháy",455,960,"A1.13, A1.14",49,4,Seasons & Natural World,Nhận diện
+12,Ưu tiên,air,noun,không khí,619,478,"A1.13, A1.14",59,1,Weather & Climate,Nhận diện
+12,Ưu tiên,plan,verb,"lên kế hoạch, dự định; thiết kế.",559,480,"A1.13, A1.14",46,8,Professions,Cốt lõi
+12,Ưu tiên,plan,noun,"kế hoạch, dự định; bản đồ, sơ đồ.",559,480,"A1.13, A1.14",57,10,Travel & Movement,Cốt lõi
+12,Ưu tiên,hot,adjective,nóng,547,487,"A1.13, A1.14",59,5,Weather & Climate,Nhận diện
+12,Ưu tiên,light,"adjective, noun",nhẹ; ánh sáng,535,613,"A1.13, A1.14",49,7,Seasons & Natural World,Nhận diện
+12,Ưu tiên,month,noun,tháng,784,637,"A1.13, A1.14",5,14,Calendar & Dates,Nhận diện
+12,Ưu tiên,future,noun,tương lai,680,641,"A1.13, A1.14",55,6,Time Expressions,Nhận diện
+12,Ưu tiên,sun,noun,mặt trời,842,645,"A1.13, A1.14",59,8,Weather & Climate,Nhận diện
+12,Ưu tiên,present,noun,món quà,865,805,"A1.13, A1.14",19,14,Everyday Concepts,Nhận diện
+12,Theo chủ đề,tomorrow,"adverb, noun",vào ngày mai,316,3565,"A1.13, A1.14",6,12,Clock & Time,Cốt lõi
+12,Theo chủ đề,tonight,"adverb, noun","tối nay, đêm nay; tối nay, đêm nay (như một khoảng thời gian)",320,3612,"A1.13, A1.14",6,13,Clock & Time,Nhận diện
+12,Theo chủ đề,hope,verb,"hy vọng, mong đợi",346,1086,"A1.13, A1.14",17,12,Emotions,Nhận diện
+12,Theo chủ đề,cool,adjective,"mát mẻ, lạnh",504,1457,"A1.13, A1.14",59,3,Weather & Climate,Nhận diện
+12,Theo chủ đề,event,noun,"sự kiện, biến cố",1973,624,"A1.13, A1.14",51,8,Social Life,Nhận diện
+12,Theo chủ đề,cold,adjective,"lạnh, rét",625,1986,"A1.13, A1.14",59,2,Weather & Climate,Cốt lõi
+12,Theo chủ đề,fall,verb,"ngã, rơi, rụng",673,1232,"A1.13, A1.14",49,3,Seasons & Natural World,Nhận diện
+12,Theo chủ đề,natural,adjective,"Tự nhiên, thuộc về tự nhiên; không nhân tạo",1489,759,"A1.13, A1.14",40,15,Nature & Wildlife,Nhận diện
+12,Theo chủ đề,dark,adjective,"tối, sẫm màu",762,1640,"A1.13, A1.14",59,4,Weather & Climate,Nhận diện
+12,Theo chủ đề,weather,noun,thời tiết,1773,771,"A1.13, A1.14",59,11,Weather & Climate,Cốt lõi
+12,Theo chủ đề,birthday,noun,ngày sinh nhật,773,2634,"A1.13, A1.14",51,2,Social Life,Nhận diện
+12,Theo chủ đề,horse,noun,con ngựa,869,1401,"A1.13, A1.14",40,11,Nature & Wildlife,Nhận diện
+12,Theo chủ đề,sea,noun,"biển, đại dương",902,1320,"A1.13, A1.14",49,8,Seasons & Natural World,Nhận diện
+12,Theo chủ đề,agree,verb,"đồng ý, tán thành",903,1734,"A1.13, A1.14",7,2,Communication Basics,Nhận diện
+12,Theo chủ đề,holiday,noun,"kỳ nghỉ, ngày lễ",2284,961,"A1.13, A1.14",57,5,Travel & Movement,Nhận diện
+12,Theo chủ đề,river,noun,sông,1124,1027,"A1.13, A1.14",40,18,Nature & Wildlife,Nhận diện
+12,Theo chủ đề,grow,verb,"lớn lên, phát triển, trồng",1122,2923,"A1.13, A1.14",40,10,Nature & Wildlife,Nhận diện
+12,Theo chủ đề,summer,noun,mùa hè,1133,1201,"A1.13, A1.14",49,10,Seasons & Natural World,Nhận diện
+12,Theo chủ đề,spring,noun,mùa xuân; lò xo; suối,1859,1249,"A1.13, A1.14",49,9,Seasons & Natural World,Nhận diện
+12,Theo chủ đề,animal,noun,động vật,1339,1294,"A1.13, A1.14",40,1,Nature & Wildlife,Nhận diện
+12,Theo chủ đề,warm,adjective,"ấm áp, ấm",1328,3359,"A1.13, A1.14",59,10,Weather & Climate,Nhận diện
+12,Theo chủ đề,bird,noun,con chim,1350,2707,"A1.13, A1.14",40,2,Nature & Wildlife,Nhận diện
+12,Theo chủ đề,rain,"noun, verb",mưa (hiện tượng thời tiết); mưa (hành động của trời),1358,2947,"A1.13, A1.14",59,6,Weather & Climate,Cốt lõi
+12,Theo chủ đề,weekend,noun,Cuối tuần.,1368,2281,"A1.13, A1.14",6,15,Clock & Time,Cốt lõi
+12,Theo chủ đề,mountain,noun,núi,1596,1521,"A1.13, A1.14",40,13,Nature & Wildlife,Nhận diện
+12,Theo chủ đề,plant,noun,"thực vật, cây cối",1959,1549,"A1.13, A1.14",40,17,Nature & Wildlife,Nhận diện
+12,Theo chủ đề,winter,noun,mùa đông,1935,1604,"A1.13, A1.14",49,11,Seasons & Natural World,Nhận diện
+12,Theo chủ đề,pig,noun,"Con lợn, con heo",1760,7993,"A1.13, A1.14",40,16,Nature & Wildlife,Nhận diện
+12,Theo chủ đề,snow,"noun, verb",tuyết; tuyết rơi,1792,2274,"A1.13, A1.14",59,7,Weather & Climate,Nhận diện
+12,Theo chủ đề,flower,noun,"bông hoa, đóa hoa",2305,2395,"A1.13, A1.14",40,8,Nature & Wildlife,Nhận diện
+12,Theo chủ đề,cow,noun,con bò (cái),2377,7132,"A1.13, A1.14",40,4,Nature & Wildlife,Nhận diện
+12,Theo chủ đề,mouse,noun,con chuột (động vật); chuột máy tính,3361,2382,"A1.13, A1.14",40,14,Nature & Wildlife,Nhận diện
+12,Theo chủ đề,snake,noun,con rắn,2496,7560,"A1.13, A1.14",40,20,Nature & Wildlife,Nhận diện
+12,Theo chủ đề,climb,verb,"leo, trèo",2578,9251,"A1.13, A1.14",49,2,Seasons & Natural World,Nhận diện
+12,Theo chủ đề,lion,noun,sư tử,2889,5552,"A1.13, A1.14",40,12,Nature & Wildlife,Nhận diện
+12,Mở rộng,sheep,noun,con cừu,3064,6717,"A1.13, A1.14",40,19,Nature & Wildlife,Tự chọn
+12,Mở rộng,elephant,noun,con voi,3774,8794,"A1.13, A1.14",40,6,Nature & Wildlife,Tự chọn
+12,Mở rộng,autumn,noun,mùa thu,5713,6341,"A1.13, A1.14",49,1,Seasons & Natural World,Tự chọn
+12,Mở rộng,umbrella,noun,"cái ô, cái dù",5827,,"A1.13, A1.14",59,9,Weather & Climate,Tự chọn
+13,Ưu tiên,well,adjective,"khỏe mạnh, tốt (về sức khỏe)",59,157,"A1.14, A2.1",31,27,Health,Nhận diện
+13,Ưu tiên,health,noun,sức khỏe,1449,117,"A1.14, A2.1",31,14,Health,Nhận diện
+13,Ưu tiên,should,modal verb,"nên, phải (diễn tả lời khuyên, nghĩa vụ)",124,134,"A1.14, A2.1",38,9,Modals & Auxiliaries,Nhận diện
+13,Ưu tiên,even,adverb,"thậm chí, ngay cả",134,270,"A1.14, A2.1",17,8,Emotions,Nhận diện
+13,Ưu tiên,better,adjective,"tốt hơn, khá hơn",174,495,"A1.14, A2.1",31,2,Health,Cốt lõi
+13,Ưu tiên,believe,verb,"tin tưởng, tin vào",205,1069,"A1.14, A2.1",17,5,Emotions,Nhận diện
+13,Ưu tiên,fine,adjective,"tốt, khỏe",208,1114,"A1.14, A2.1",31,8,Health,Nhận diện
+13,Ưu tiên,yourself,pronoun,chính bạn/chính anh/chị/ông/bà,268,1602,"A1.14, A2.1",31,28,Health,Nhận diện
+13,Ưu tiên,head,noun,"phần trên cùng của cơ thể người hoặc động vật, chứa não, mắt, mũi, miệng.",290,692,"A1.14, A2.1",31,13,Health,Cốt lõi
+13,Ưu tiên,hand,noun,Bàn tay (phần cuối của cánh tay),367,644,"A1.14, A2.1",31,12,Health,Cốt lõi
+13,Ưu tiên,body,noun,"cơ thể, thân thể",423,570,"A1.14, A2.1",4,2,Body & Fitness,Cốt lõi
+13,Theo chủ đề,die,verb,"chết, qua đời",358,1763,"A1.14, A2.1",31,6,Health,Nhận diện
+13,Theo chủ đề,doctor,noun,bác sĩ,371,2034,"A1.14, A2.1",31,7,Health,Cốt lõi
+13,Theo chủ đề,afraid,adjective,"sợ hãi, lo sợ",424,5795,"A1.14, A2.1",17,1,Emotions,Nhận diện
+13,Theo chủ đề,feeling,noun,"cảm giác, cảm xúc",553,2935,"A1.14, A2.1",17,11,Emotions,Nhận diện
+13,Theo chủ đề,sick,adjective,"ốm, bệnh, không khỏe",589,4358,"A1.14, A2.1",31,23,Health,Cốt lõi
+13,Theo chủ đề,cold,noun,bệnh cảm lạnh,625,1986,"A1.14, A2.1",31,3,Health,Cốt lõi
+13,Theo chủ đề,wonderful,adjective,"tuyệt vời, kỳ diệu",686,2767,"A1.14, A2.1",17,23,Emotions,Nhận diện
+13,Theo chủ đề,strong,adjective,"khỏe, mạnh mẽ, vững chắc",716,1340,"A1.14, A2.1",31,24,Health,Nhận diện
+13,Theo chủ đề,tired,adjective,"mệt mỏi, kiệt sức",742,5678,"A1.14, A2.1",17,22,Emotions,Cốt lõi
+13,Theo chủ đề,mouth,noun,miệng,771,3327,"A1.14, A2.1",31,19,Health,Nhận diện
+13,Theo chủ đề,imagine,verb,"tưởng tượng, hình dung",777,4090,"A1.14, A2.1",17,14,Emotions,Nhận diện
+13,Theo chủ đề,dangerous,adjective,nguy hiểm,834,4178,"A1.14, A2.1",31,5,Health,Nhận diện
+13,Theo chủ đề,angry,adjective,"tức giận, giận dữ",932,6547,"A1.14, A2.1",17,2,Emotions,Nhận diện
+13,Theo chủ đề,laugh,"noun, verb",tiếng cười,967,6263,"A1.14, A2.1",17,15,Emotions,Nhận diện
+13,Theo chủ đề,hungry,adjective,đói bụng,983,8710,"A1.14, A2.1",4,8,Body & Fitness,Nhận diện
+13,Theo chủ đề,advice,noun,lời khuyên,1450,1124,"A1.14, A2.1",31,1,Health,Nhận diện
+13,Theo chủ đề,foot,noun,bàn chân,1157,2008,"A1.14, A2.1",31,9,Health,Nhận diện
+13,Theo chủ đề,arm,noun,cánh tay,1234,3230,"A1.14, A2.1",4,1,Body & Fitness,Nhận diện
+13,Theo chủ đề,leg,noun,"chân (của người, động vật, đồ vật)",1271,4093,"A1.14, A2.1",4,9,Body & Fitness,Nhận diện
+13,Theo chủ đề,nose,noun,mũi (bộ phận cơ thể),1305,5959,"A1.14, A2.1",31,20,Health,Nhận diện
+13,Theo chủ đề,dancing,noun,"việc nhảy múa, khiêu vũ",1490,4728,"A1.14, A2.1",31,4,Health,Nhận diện
+13,Theo chủ đề,nurse,noun,"y tá, điều dưỡng viên",1564,4200,"A1.14, A2.1",31,21,Health,Nhận diện
+13,Theo chủ đề,diet,noun,chế độ ăn uống,3736,1839,"A1.14, A2.1",4,3,Body & Fitness,Nhận diện
+13,Theo chủ đề,exciting,adjective,"thú vị, gây phấn khích",1870,4180,"A1.14, A2.1",17,9,Emotions,Nhận diện
+13,Theo chủ đề,boring,adjective,"tẻ nhạt, nhàm chán",1955,8356,"A1.14, A2.1",17,7,Emotions,Nhận diện
+13,Theo chủ đề,exercise,"noun, verb","bài tập; sự tập luyện, thể dục; tập thể dục; thực hiện, sử dụng (quyền lực)",3083,2042,"A1.14, A2.1",4,5,Body & Fitness,Nhận diện
+13,Theo chủ đề,healthy,adjective,"khỏe mạnh, lành mạnh",2152,2615,"A1.14, A2.1",31,15,Health,Nhận diện
+13,Theo chủ đề,ear,noun,tai (bộ phận cơ thể),2235,4593,"A1.14, A2.1",4,4,Body & Fitness,Nhận diện
+13,Theo chủ đề,negative,adjective,"tiêu cực, âm tính, phủ định",2532,2605,"A1.14, A2.1",17,17,Emotions,Nhận diện
+13,Theo chủ đề,gym,noun,phòng tập thể dục,2992,6244,"A1.14, A2.1",31,10,Health,Nhận diện
+13,Mở rộng,thirsty,adjective,khát nước,3746,,"A1.14, A2.1",31,25,Health,Tự chọn
+13,Mở rộng,tooth,noun,răng,3968,9414,"A1.14, A2.1",31,26,Health,Tự chọn
+14,Ưu tiên,information,noun,"thông tin, tin tức",778,49,"A2.1, A2.2",34,4,Language & Study Tools,Cốt lõi
+14,Ưu tiên,list,"verb, noun","liệt kê, ghi vào danh sách",922,107,"A2.1, A2.2",34,6,Language & Study Tools,Cốt lõi
+14,Ưu tiên,group,noun,"nhóm, đội",852,181,"A2.1, A2.2",51,13,Social Life,Cốt lõi
+14,Ưu tiên,report,noun,"báo cáo, bản báo cáo",727,224,"A2.1, A2.2",1,9,Academic Skills,Nhận diện
+14,Ưu tiên,member,noun,thành viên,1752,226,"A2.1, A2.2",51,17,Social Life,Cốt lõi
+14,Ưu tiên,ready,adjective,sẵn sàng,289,1292,"A2.1, A2.2",9,10,Core Adjectives,Cốt lõi
+14,Theo chủ đề,police,noun,cảnh sát,350,1262,"A2.1, A2.2",43,8,People & Society,Nhận diện
+14,Theo chủ đề,form,"noun, verb","mẫu đơn, hình thức; hình thành, tạo thành",1260,368,"A2.1, A2.2",11,10,Daily Routines,Cốt lõi
+14,Theo chủ đề,customer,noun,khách hàng,2911,404,"A2.1, A2.2",60,3,Work & Career,Nhận diện
+14,Theo chủ đề,note,noun,"ghi chú, lời nhắn; nốt nhạc",1415,460,"A2.1, A2.2",35,7,Language Skills,Cốt lõi
+14,Theo chủ đề,fill,verb,"làm đầy, đổ đầy",1594,2291,"A2.1, A2.2",11,9,Daily Routines,Nhận diện
+14,Theo chủ đề,detail,noun,chi tiết,2678,1799,"A2.1, A2.2",34,2,Language & Study Tools,Cốt lõi
+14,Mở rộng,policeman,noun,cảnh sát (nam),3430,,"A2.1, A2.2",43,9,People & Society,Tự chọn
+14,Mở rộng,visitor,noun,"khách, người đến thăm",4703,3662,"A2.1, A2.2",43,10,People & Society,Cốt lõi

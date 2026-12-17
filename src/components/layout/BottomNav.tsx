@@ -1,65 +1,57 @@
-import React from 'react';
-import { NavLink, useLocation } from 'react-router-dom';
-import { Home, BookType, Sparkles, Headphones, Menu } from 'lucide-react';
+import { navigationFor } from '@/navigation';
+import { Link, useLocation } from 'react-router-dom';
+import { House, Map, Library, Layers, ChartNoAxesColumn } from 'lucide-react';
+import { cn } from '@/utils/cn';
 
-interface BottomNavProps {
-  onMenuClick: () => void;
-}
+const items = [
+  { to: '/', label: 'Today', icon: House },
+  { to: '/curriculum', label: 'Curriculum', icon: Map },
+  { to: '/library', label: 'Library', icon: Library },
+  { to: '/review', label: 'Review', icon: Layers },
+  { to: '/progress', label: 'Progress', icon: ChartNoAxesColumn },
+];
 
-export const BottomNav: React.FC<BottomNavProps> = ({ onMenuClick }) => {
-  const location = useLocation();
-  const navItems = [
-    { to: '/vocabulary', icon: <BookType className="w-5 h-5 md:w-6 md:h-6" />, label: 'Vocab' },
-    { to: '/listening', icon: <Headphones className="w-5 h-5 md:w-6 md:h-6" />, label: 'Listen' },
-    { to: '/', icon: <Home className="w-5 h-5 md:w-6 md:h-6" />, label: 'Home' },
-    { to: '/review', icon: <Sparkles className="w-5 h-5 md:w-6 md:h-6" />, label: 'Review' },
-    { to: '#', icon: <Menu className="w-5 h-5 md:w-6 md:h-6" />, label: 'Menu', isMenu: true },
-  ];
-
+export function Navigation({ mobile = false }: { mobile?: boolean }) {
+  const { pathname } = useLocation();
+  const { group } = navigationFor(pathname);
+  const style = (active: boolean) =>
+    cn(
+      'flex min-h-11 items-center justify-center rounded-control font-semibold hover:bg-soft',
+      mobile
+        ? 'min-w-0 flex-col gap-1 py-2 text-[clamp(.6875rem,3vw,.8125rem)]'
+        : 'gap-2 px-3 py-3',
+      active ? 'text-accent bg-soft' : 'text-muted',
+    );
   return (
-    <div className="md:hidden fixed bottom-[max(1rem,env(safe-area-inset-bottom))] left-1/2 -translate-x-1/2 w-[95%] max-w-md z-50">
-      <nav className="bg-white dark:bg-gray-950 border-4 border-black dark:border-white shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] dark:shadow-[4px_4px_0px_0px_rgba(255,255,255,1)] rounded-3xl p-1.5 overflow-hidden">
-        <div className="flex justify-around items-center h-14">
-          {navItems.map((item) => {
-            const isActive = location.pathname === item.to && !item.isMenu;
-
-            const content = (
-              <>
-                {item.icon}
-                <span className="text-[11px] font-black uppercase tracking-tighter mt-1 leading-none">
-                  {item.label}
-                </span>
-              </>
-            );
-
-            if (item.isMenu) {
-              return (
-                <button
-                  key="menu-trigger"
-                  onClick={onMenuClick}
-                  className="flex flex-col items-center justify-center flex-1 h-full rounded-xl transition-all duration-200 text-gray-500 hover:text-black dark:text-gray-400 dark:hover:text-white"
-                >
-                  {content}
-                </button>
-              );
-            }
-
-            return (
-              <NavLink
-                key={item.to}
-                to={item.to}
-                className={`flex flex-col items-center justify-center flex-1 h-full rounded-xl transition-all duration-200 ${
-                  isActive
-                    ? 'bg-black text-white dark:bg-white dark:text-black font-black scale-105'
-                    : 'text-gray-500 hover:text-black dark:text-gray-400 dark:hover:text-white'
-                }`}
-              >
-                {content}
-              </NavLink>
-            );
-          })}
-        </div>
-      </nav>
-    </div>
+    <nav
+      aria-label="Main navigation"
+      className={
+        mobile
+          ? 'fixed inset-x-0 bottom-0 z-40 grid grid-cols-5 border-t border-divider bg-surface px-1 pt-1 pb-[max(.5rem,env(safe-area-inset-bottom))] lg:hidden'
+          : 'hidden lg:flex gap-1'
+      }
+    >
+      {items.map(({ to, icon: Icon, label }) => {
+        const content = (
+          <>
+            <Icon size={21} aria-hidden />
+            <span>{label}</span>
+          </>
+        );
+        return (
+          <Link
+            key={to}
+            to={to}
+            aria-current={group === to ? 'page' : undefined}
+            className={style(group === to)}
+          >
+            {content}
+          </Link>
+        );
+      })}
+    </nav>
   );
-};
+}
+export function BottomNav() {
+  return <Navigation mobile />;
+}

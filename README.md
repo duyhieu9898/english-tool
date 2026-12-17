@@ -73,3 +73,7 @@ export default defineConfig([
   },
 ]);
 ```
+
+### Personal sign-in
+
+LingoMe stores app accounts and sessions in the same MongoDB database as the rest of the app. Create a login with `node backend/scripts/createAuthUser.mjs <username>`, supplying the password over stdin. Sign in at `/login` and sign out in Settings. In production, serve the app and API on the same HTTPS origin.

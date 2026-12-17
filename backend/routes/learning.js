@@ -1,3 +1,9 @@
+import { studyCalendar } from '../services/studyCalendar.js';
+import { revisePlan, assignPlan, readPlan, today } from '../services/dayPlan.js';
+import { recordTime,weekTime,getPosition,putPosition } from '../services/activityTime.js';
+import { readFile } from "node:fs/promises";
+import { studyHistory, guidedWork, submitStep, submitReview } from '../services/guidedLearning.js';
+import { curriculum, chapterDetail, completeUnit, updateSession } from '../services/curriculum.js';
 import { Router } from 'express';
 import { createHash, randomUUID } from 'node:crypto';
 import { LearningAssignment, LearningAttempt } from '../models/LearningModels.js';
@@ -32,6 +38,112 @@ function getProfile(req, res) {
   });
   return id;
 }
+
+router.get('/positions/:key',async(req,res)=>{
+ res.json(await getPosition(getProfile(req,res),req.params.key));
+});
+router.put('/positions/:key',async(req,res)=>{
+ res.sendStatus(await putPosition(getProfile(req,res),req.params.key,req.body??{}));
+});
+
+router.put('/activity-time',async(req,res)=>{
+ res.sendStatus(await recordTime(getProfile(req,res),req.body?.samples));
+});
+router.get('/activity-time',async(req,res)=>{
+ const profileId=readProfile(req);
+ res.json(profileId?await weekTime(profileId):{});
+});
+
+router.patch('/curriculum/day', async (req, res) => {
+  res.sendStatus(await revisePlan(getProfile(req, res), req.body ?? {}));
+});
+
+router.put('/curriculum/day', async (req, res) => {
+  res.sendStatus(await assignPlan(getProfile(req, res), req.body?.day, req.body?.minutes));
+});
+
+router.get('/curriculum', async (req, res) => {
+  const profileId = getProfile(req, res);
+  const day = today();
+  const plan = await curriculum(profileId);
+  if (!plan) return res.status(503).json({ error: 'A1 curriculum unavailable' });
+  res.json({ ...plan, day, dayPlan: await readPlan(profileId, plan, day) });
+});
+
+router.get('/curriculum/calendar', async (req, res) => {
+  res.json(await studyCalendar(getProfile(req, res)));
+});
+
+router.get('/curriculum/progress', async (req,res)=>{
+  res.json(await studyHistory(readProfile(req)));
+});
+
+router.get('/songs/:id', async (req,res) => {
+  const { id } = req.params;
+  if (!/^[a-zA-Z0-9_-]{11}$/.test(id)) return res.sendStatus(404);
+  try {
+    const file = new URL(`../../lyrloop.local/lessons/${id}.json`, import.meta.url);
+    const { videoId, title, artist, cues } = JSON.parse(await readFile(file, 'utf8'));
+    if (videoId !== id) return res.sendStatus(404);
+    res.json({ id, title, artist, cues: cues.map(({ start, end, en, vi, lineIpa, explanation }) =>
+      ({ start, end, en, vi, lineIpa, explanation })) });
+  } catch (error) {
+    if (error.code === 'ENOENT') return res.sendStatus(404);
+    throw error;
+  }
+});
+
+router.get('/songs',async (_req,res)=>{
+  try {
+    const songs=JSON.parse(await readFile(new URL('../../lyrloop.local/catalog.json',import.meta.url),'utf8'));
+    res.json(songs.map(({id,title,artist,estimatedMinutes,completionRule})=>({id,title,artist,estimatedMinutes,completionRule})));
+  } catch(error) {
+    if(error.code!=='ENOENT') throw error;
+    res.json([]);
+  }
+});
+
+router.get('/curriculum/chapters/:id', async (req, res) => {
+  const chapter = await chapterDetail(req.params.id);
+  if (!chapter) return res.sendStatus(404);
+  res.json(chapter);
+});
+
+router.put('/curriculum/sessions/:key', async (req, res) => {
+  const profileId = readProfile(req);
+  if (!profileId) return res.sendStatus(401);
+  const action = req.body?.action;
+  if (!['start', 'complete'].includes(action)) return res.sendStatus(400);
+  const status = await updateSession(profileId, req.params.key, action);
+  res.sendStatus(status);
+});
+
+router.put('/curriculum/sessions/:key/unit',async(req,res)=>{
+ const profileId=readProfile(req);
+ if(!profileId)return res.sendStatus(401);
+ res.sendStatus(await completeUnit(profileId,req.params.key,req.body??{}));
+});
+
+router.get('/curriculum/sessions/:key/work', async (req,res) => {
+  const profileId = readProfile(req);
+  if (!profileId) return res.sendStatus(401);
+  const work = await guidedWork(profileId, req.params.key);
+  if (!work) return res.sendStatus(404);
+  res.json(work);
+});
+
+router.put('/curriculum/sessions/:key/work', async (req,res) => {
+  const profileId = readProfile(req);
+  if (!profileId) return res.sendStatus(401);
+  if (typeof req.body?.attemptId !== 'string' || !attemptIdPattern.test(req.body.attemptId)) return res.sendStatus(400);
+  res.sendStatus(await submitStep(profileId, req.params.key, req.body));
+});
+
+router.put('/curriculum/reviews/:offset', async (req,res) => {
+  const profileId = readProfile(req);
+  if (!profileId) return res.sendStatus(401);
+  res.sendStatus(await submitReview(profileId, Number(req.params.offset), req.body ?? {}));
+});
 
 async function getOrInsert(Model, id, fields) {
   try {
@@ -187,6 +299,15 @@ async function previousPilotTask(profileId) {
   ]);
   return task?._id;
 }
+
+router.get('/curriculum/trials', async (req, res) => {
+  const profileId = readProfile(req);
+  if (!profileId) return res.json({ units: [] });
+  const [units, legacyTaskId] = await Promise.all([
+    getCurriculumUnits(profileId), previousPilotTask(profileId),
+  ]);
+  res.json({ units, legacyTaskId });
+});
 
 router.post('/plan', async (req, res) => {
   const profileId = getProfile(req, res);

@@ -5,13 +5,14 @@ test.describe('Listening Module (Smoke - Real Data)', () => {
   test('should navigate to listening level and lesson', async ({ page }) => {
     await test.step('navigate to level A1', async () => {
       await page.goto('/listening');
-      await page.getByTestId(E2E_SELECTORS.LEVEL_A1).click();
-      await expect(page).toHaveURL(/\/listening\/a1$/);
+      await page.getByRole('button', { name: /Level/ }).click();
+      await page.getByRole('option', { name: 'A1', exact: true }).click();
+      await expect(page).toHaveURL(/\/library\?tab=listen&mode=dictation&level=a1$/);
     });
 
     await test.step('select first lesson and verify session starts', async () => {
       await page.getByTestId(E2E_SELECTORS.START_PLAY_BTN).first().click();
-      await expect(page).toHaveURL(/\/listening\/a1\/.+$/);
+      await expect(page).toHaveURL(/\/library\/dictation\/a1\/.+$/);
       await expect(page.getByTestId(E2E_SELECTORS.LISTENING.INPUT)).toBeVisible();
     });
   });
